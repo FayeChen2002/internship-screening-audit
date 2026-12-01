@@ -4,6 +4,8 @@ import json
 from pathlib import Path
 import re
 import shutil
+import subprocess
+import sys
 from tempfile import TemporaryDirectory
 import unittest
 
@@ -16,22 +18,42 @@ class PowerBiTests(unittest.TestCase):
 
     def test_sample_jobs_and_source_evidence(self):
         postings = list(posting_records(self.report))
-        self.assertEqual(len({row["Job ID"] for row in postings}), 11)
+        self.assertEqual(len({row["Job ID"] for row in postings}), 18)
         self.assertEqual({row["Employer"] for row in postings}, {
-            "Aster Works", "Cedar Systems", "Harbor Research", "Juniper Studio", "Northline Labs",
+            "Cloud Platform A", "Regional Bank B", "Industrial Operations C", "Software Studio D",
+            "Public Research Lab E", "Commerce Platform F", "Analytics Consultancy G", "Insurance Group H",
         })
         self.assertEqual(Counter(row["Screening status"] for row in postings), {
-            "Meets checked conditions": 6, "Needs review": 2, "Hard mismatch": 3,
+            "Meets checked conditions": 8, "Needs review": 6, "Hard mismatch": 4,
         })
+        by_id = {row["Job ID"]: row for row in postings}
+        self.assertEqual(by_id["ca-02"]["Recommended graduation"], "2028-04")
+        self.assertIsNone(by_id["ca-06"]["Recommended graduation"])
         audit = list(audit_records(self.report))
-        self.assertEqual(len({row["Entry ID"] for row in audit}), 60)
-        self.assertLessEqual({row["Job ID"] for row in audit}, {row["Job ID"] for row in postings})
-        role_audit = [row for row in audit if row["Job ID"] == "demo-06"]
+        self.assertEqual(len({row["Entry ID"] for row in audit}), 87)
+        self.assertEqual({row["Job ID"] for row in audit}, set(by_id))
+        role_audit = [row for row in audit if row["Job ID"] == "ca-09"]
         correction = next(row for row in role_audit if row["Requirement"] == "Restored explicit term dates")
         self.assertEqual(correction["Source lines"], "L2, L3")
-        self.assertIn("August 13, 2031", correction["JD excerpt"])
-        self.assertTrue(any(row["Outcome"] == "Review" and "programmatically" in row["JD excerpt"]
+        self.assertIn("August 20, 2027", correction["JD excerpt"])
+        self.assertTrue(any(row["Outcome"] == "Review" and "prompt-driven" in row["JD excerpt"]
                             for row in role_audit if row["JD excerpt"]))
+        self.assertTrue(any(row["Job ID"] == "ca-14" and row["Entry type"] == "Screening note"
+                            and "conflicts" in row["Decision note"] for row in audit))
+
+    def test_offline_demo_matches_committed_reports(self):
+        root = PROJECT.parent
+        with TemporaryDirectory() as directory:
+            output = Path(directory)
+            subprocess.run([
+                sys.executable, str(root / "screen.py"), "--mode", "replay",
+                "--as-of", "2026-12-01", "--output", str(output),
+            ], cwd=root, check=True, capture_output=True, text=True)
+            self.assertEqual(json.loads((output / "screening-results.json").read_text(encoding="utf-8")),
+                             self.report)
+            markdown = (output / "screening-report.md").read_bytes()
+            self.assertEqual(markdown, (root / "docs" / "sample-report.md").read_bytes())
+            self.assertEqual(markdown, (root / "sample-report.md").read_bytes())
 
     def test_model_refresh_embeds_rows_without_changing_report(self):
         with TemporaryDirectory() as directory:
@@ -41,6 +63,7 @@ class PowerBiTests(unittest.TestCase):
                       if file.is_file() and file != project / MODEL}
             output = refresh_power_bi(self.report, project)
             self.assertEqual(output, project / MODEL)
+            self.assertEqual(output.read_bytes(), (PROJECT / MODEL).read_bytes())
             self.assertEqual({file: file.read_bytes() for file in before}, before)
             model = json.loads(output.read_text(encoding="utf-8"))["model"]
             for table, expected in zip(model["tables"], (posting_records(self.report), audit_records(self.report))):

@@ -1,45 +1,76 @@
 {
   "mode": "replay",
-  "as_of": "2030-11-30",
+  "as_of": "2026-12-01",
   "jobs": [
     {
-      "job_id": "demo-01",
-      "title": "Product Analytics Intern",
-      "source_url": "https://example.com/internships/demo-01",
-      "checked_on": "2030-11-30",
-      "coverage": "excerpts",
-      "employer": "Northline Labs",
-      "source_title": "Product Analytics Intern | Summer 2031 | 4 months",
-      "as_of": "2030-11-30",
+      "job_id": "ca-01",
+      "title": "Backend Engineering Intern",
+      "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L2-L27",
+      "checked_on": "2026-11-18",
+      "coverage": "full",
+      "employer": "Cloud Platform A",
+      "source_title": "Backend Engineering Intern — Summer 2027",
+      "as_of": "2026-12-01",
       "eligibility": "meets_checked_requirements",
       "resume": {
         "status": "missing_resume",
         "variant": "primary",
-        "graduation_month": "2032-12",
+        "graduation_month": "2028-12",
         "file_verified": false,
-        "window_status": "unrestricted",
-        "windows": [],
+        "window_status": "known",
+        "windows": [
+          {
+            "min": "2027-10",
+            "max": "2029-06"
+          }
+        ],
         "candidates": [
           {
             "variant": "primary",
-            "graduation_month": "2032-12",
+            "graduation_month": "2028-12",
             "eligibility": "eligible"
           },
           {
             "variant": "alternate",
-            "graduation_month": "2032-05",
+            "graduation_month": "2028-04",
             "eligibility": "eligible"
           }
         ],
-        "evidence": [],
-        "note": "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
+        "evidence": [
+          {
+            "line": 4,
+            "quote": "Expected degree completion must fall between October 2027 and June 2029.",
+            "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L2-L27",
+            "context": "graduation"
+          }
+        ]
       },
       "checks": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-06-07",
+          "end": "2027-08-27",
+          "months": null,
+          "outcome": "pass",
+          "reason": "2027-06-07 through 2027-08-27 falls within the availability window.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "Work term dates: June 7 to August 27, 2027 (12 weeks).",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L2-L27",
+              "context": "work_term"
+            }
+          ]
+        },
         {
           "kind": "postsecondary_current",
           "label": "Current post-secondary enrollment",
           "evidence_lines": [
-            2
+            3
           ],
           "start": null,
           "end": null,
@@ -48,19 +79,18 @@
           "reason": "The profile supports the required enrollment or recent graduation status.",
           "evidence": [
             {
-              "line": 2,
-              "quote": "Applicants must be enrolled in a post-secondary program.",
-              "source_url": "https://example.com/internships/demo-01",
+              "line": 3,
+              "quote": "Open to students currently enrolled in a bachelor's or graduate degree program.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L2-L27",
               "context": "enrollment"
             }
           ]
         },
         {
-          "kind": "return_to_studies_or_required_work_term",
-          "label": "Return to studies or mandatory work term",
+          "kind": "return_to_studies",
+          "label": "Return to studies after the placement",
           "evidence_lines": [
-            3,
-            4
+            5
           ],
           "start": null,
           "end": null,
@@ -69,152 +99,155 @@
           "reason": "The profile lists a degree program expected to continue after the internship.",
           "evidence": [
             {
-              "line": 3,
-              "quote": "Applicants must return to their studies after the placement,",
-              "source_url": "https://example.com/internships/demo-01",
-              "context": "requirements"
-            },
-            {
-              "line": 4,
-              "quote": "or complete this placement as a mandatory part of their degree.",
-              "source_url": "https://example.com/internships/demo-01",
+              "line": 5,
+              "quote": "You will need at least one academic term left when the internship ends.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L2-L27",
               "context": "requirements"
             }
           ]
         },
         {
-          "kind": "term_dates",
-          "label": "Internship start and end dates",
-          "start": "2031-05",
-          "end": "2031-08",
-          "months": null,
+          "kind": "work_authorization_required",
+          "label": "Authorization to work in Canada",
           "evidence_lines": [
-            1
+            6
           ],
-          "outcome": "pass",
-          "reason": "2031-05 through 2031-08 falls within the availability window.",
-          "evidence": [
-            {
-              "line": 1,
-              "quote": "4-month student placement (May–August 2031).",
-              "source_url": "https://example.com/internships/demo-01",
-              "context": "work_term"
-            }
-          ]
-        },
-        {
-          "kind": "term_months",
-          "label": "Stated internship duration",
           "start": null,
           "end": null,
-          "months": 4,
-          "evidence_lines": [
-            0,
-            1
-          ],
+          "months": null,
           "outcome": "pass",
-          "reason": "The posting states 4 months. The profile allows up to 8 months.",
+          "reason": "Checked against the profile's confirmed answer for Canada.",
           "evidence": [
             {
-              "line": 0,
-              "quote": "Product Analytics Intern | Summer 2031 | 4 months",
-              "source_url": "https://example.com/internships/demo-01",
-              "context": "job_title"
-            },
-            {
-              "line": 1,
-              "quote": "4-month student placement (May–August 2031).",
-              "source_url": "https://example.com/internships/demo-01",
-              "context": "work_term"
+              "line": 6,
+              "quote": "Applicants must already be authorized to work in Canada.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L2-L27",
+              "context": "requirements"
             }
           ]
         }
       ],
       "notes": [],
-      "source_adjustments": [
-        {
-          "kind": "restored_explicit_term_dates",
-          "evidence": [
-            {
-              "line": 1,
-              "quote": "4-month student placement (May–August 2031).",
-              "source_url": "https://example.com/internships/demo-01",
-              "context": "work_term"
-            }
-          ]
-        },
-        {
-          "kind": "restored_explicit_duration",
-          "evidence": [
-            {
-              "line": 0,
-              "quote": "Product Analytics Intern | Summer 2031 | 4 months",
-              "source_url": "https://example.com/internships/demo-01",
-              "context": "job_title"
-            },
-            {
-              "line": 1,
-              "quote": "4-month student placement (May–August 2031).",
-              "source_url": "https://example.com/internships/demo-01",
-              "context": "work_term"
-            }
-          ]
-        }
-      ]
+      "source_adjustments": [],
+      "extraction_provenance": {
+        "origin": "composite_fixture",
+        "source_hash": "0a9ffc025e011e375cd59ad47202e209ba9186d4c5b8db91016c946530aa3e3f"
+      }
     },
     {
-      "job_id": "demo-02",
-      "title": "Technical Operations Intern",
-      "source_url": "https://example.com/internships/demo-02",
-      "checked_on": "2030-11-30",
+      "job_id": "ca-02",
+      "title": "Site Reliability Intern",
+      "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L28-L48",
+      "checked_on": "2026-11-19",
       "coverage": "excerpts",
-      "employer": "Northline Labs",
-      "source_title": "Technical Operations Intern | Summer 2031",
-      "as_of": "2030-11-30",
-      "eligibility": "needs_review",
+      "employer": "Cloud Platform A",
+      "source_title": "Site Reliability Intern",
+      "as_of": "2026-12-01",
+      "eligibility": "meets_checked_requirements",
       "resume": {
         "status": "missing_resume",
-        "variant": "primary",
-        "graduation_month": "2032-12",
+        "variant": "alternate",
+        "graduation_month": "2028-04",
         "file_verified": false,
-        "window_status": "unrestricted",
-        "windows": [],
+        "window_status": "known",
+        "windows": [
+          {
+            "min": "2027-12",
+            "max": "2028-08"
+          }
+        ],
         "candidates": [
           {
             "variant": "primary",
-            "graduation_month": "2032-12",
-            "eligibility": "eligible"
+            "graduation_month": "2028-12",
+            "eligibility": "ineligible"
           },
           {
             "variant": "alternate",
-            "graduation_month": "2032-05",
+            "graduation_month": "2028-04",
             "eligibility": "eligible"
           }
         ],
-        "evidence": [],
-        "note": "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
+        "evidence": [
+          {
+            "line": 3,
+            "quote": "We are considering students graduating December 2027 through August 2028.",
+            "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L28-L48",
+            "context": "graduation"
+          }
+        ]
       },
       "checks": [
         {
           "kind": "term_dates",
-          "label": "Internship dates",
+          "label": "Work term dates",
           "evidence_lines": [
-            1
+            2
+          ],
+          "start": "2027-06-07",
+          "end": "2027-08-27",
+          "months": null,
+          "outcome": "pass",
+          "reason": "2027-06-07 through 2027-08-27 falls within the availability window.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "This cohort runs from June 7 to August 27, 2027.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L28-L48",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            4
           ],
           "start": null,
           "end": null,
           "months": null,
-          "outcome": "review",
-          "reason": "The source lacks a complete, verifiable date range.",
+          "outcome": "pass",
+          "reason": "The profile supports the required enrollment or recent graduation status.",
           "evidence": [
             {
-              "line": 1,
-              "quote": "Summer 2031",
-              "source_url": "https://example.com/internships/demo-02",
-              "context": "job_title"
+              "line": 4,
+              "quote": "Applicants must be enrolled in a post-secondary degree program at the time of application.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L28-L48",
+              "context": "enrollment"
             }
           ]
-        },
+        }
+      ],
+      "notes": [],
+      "source_adjustments": [],
+      "extraction_provenance": {
+        "origin": "composite_fixture",
+        "source_hash": "4051846954d6c83c44df04dc50cc38997b1fa7ba2776f378f65818e222f71a5f"
+      }
+    },
+    {
+      "job_id": "ca-03",
+      "title": "Cloud Support Intern",
+      "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L49-L66",
+      "checked_on": "2026-11-20",
+      "coverage": "excerpts",
+      "employer": "Cloud Platform A",
+      "source_title": "Cloud Support Intern | Summer 2027",
+      "as_of": "2026-12-01",
+      "eligibility": "needs_review",
+      "resume": {
+        "status": "needs_clarification",
+        "variant": null,
+        "graduation_month": null,
+        "file_verified": false,
+        "window_status": "unclear",
+        "windows": [],
+        "candidates": [],
+        "evidence": [],
+        "note": "The available source text does not establish the graduation window."
+      },
+      "checks": [
         {
           "kind": "postsecondary_current",
           "label": "Current post-secondary enrollment",
@@ -229,36 +262,29 @@
           "evidence": [
             {
               "line": 2,
-              "quote": "Applicants must be enrolled at a university or college.",
-              "source_url": "https://example.com/internships/demo-02",
+              "quote": "The opportunity is open to students enrolled at a college or university.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L49-L66",
               "context": "enrollment"
             }
           ]
         },
         {
-          "kind": "return_to_studies_or_required_work_term",
-          "label": "Return to studies or mandatory work term",
+          "kind": "term_dates",
+          "label": "Work term dates",
           "evidence_lines": [
-            3,
-            4
+            0
           ],
           "start": null,
           "end": null,
           "months": null,
           "outcome": "review",
-          "reason": "The internship end month is needed to check return to studies.",
+          "reason": "The source lacks a complete, verifiable date range.",
           "evidence": [
             {
-              "line": 3,
-              "quote": "Applicants must resume their studies after the placement,",
-              "source_url": "https://example.com/internships/demo-02",
-              "context": "requirements"
-            },
-            {
-              "line": 4,
-              "quote": "or use the placement to meet a mandatory program requirement.",
-              "source_url": "https://example.com/internships/demo-02",
-              "context": "requirements"
+              "line": 0,
+              "quote": "Cloud Support Intern | Summer 2027",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L49-L66",
+              "context": "job_title"
             }
           ]
         }
@@ -271,9 +297,9 @@
           "kind": "removed_misclassified_graduation_window",
           "evidence": [
             {
-              "line": 1,
-              "quote": "Summer 2031",
-              "source_url": "https://example.com/internships/demo-02",
+              "line": 0,
+              "quote": "Cloud Support Intern | Summer 2027",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L49-L66",
               "context": "job_title"
             }
           ]
@@ -282,41 +308,45 @@
           "kind": "kept_internship_season_without_dates",
           "evidence": [
             {
-              "line": 1,
-              "quote": "Summer 2031",
-              "source_url": "https://example.com/internships/demo-02",
+              "line": 0,
+              "quote": "Cloud Support Intern | Summer 2027",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L49-L66",
               "context": "job_title"
             }
           ]
         }
-      ]
+      ],
+      "extraction_provenance": {
+        "origin": "composite_fixture",
+        "source_hash": "cee166c438dac480deabca0f5d6929cd6a253eab0b14c50bb09a348ec19be79b"
+      }
     },
     {
-      "job_id": "demo-03",
-      "title": "Data Science Intern",
-      "source_url": "https://example.com/internships/demo-03",
-      "checked_on": "2030-11-30",
-      "coverage": "excerpts",
-      "employer": "Aster Works",
-      "source_title": "Data Science Intern | Summer 2031 | 4 months",
-      "as_of": "2030-11-30",
+      "job_id": "ca-04",
+      "title": "Risk Reporting Co-op",
+      "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L67-L92",
+      "checked_on": "2026-11-04",
+      "coverage": "full",
+      "employer": "Regional Bank B",
+      "source_title": "Risk Reporting Co-op (4 months)",
+      "as_of": "2026-12-01",
       "eligibility": "meets_checked_requirements",
       "resume": {
         "status": "missing_resume",
         "variant": "primary",
-        "graduation_month": "2032-12",
+        "graduation_month": "2028-12",
         "file_verified": false,
         "window_status": "unrestricted",
         "windows": [],
         "candidates": [
           {
             "variant": "primary",
-            "graduation_month": "2032-12",
+            "graduation_month": "2028-12",
             "eligibility": "eligible"
           },
           {
             "variant": "alternate",
-            "graduation_month": "2032-05",
+            "graduation_month": "2028-04",
             "eligibility": "eligible"
           }
         ],
@@ -325,10 +355,30 @@
       },
       "checks": [
         {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05",
+          "end": "2027-08",
+          "months": null,
+          "outcome": "pass",
+          "reason": "2027-05 through 2027-08 falls within the availability window.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "Four-month student placement (May–August 2027).",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L67-L92",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
           "kind": "postsecondary_current",
           "label": "Current post-secondary enrollment",
           "evidence_lines": [
-            1
+            3
           ],
           "start": null,
           "end": null,
@@ -337,18 +387,18 @@
           "reason": "The profile supports the required enrollment or recent graduation status.",
           "evidence": [
             {
-              "line": 1,
-              "quote": "Students must be enrolled and plan to resume classes after the placement.",
-              "source_url": "https://example.com/internships/demo-03",
+              "line": 3,
+              "quote": "The role is open to currently enrolled college and university students.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L67-L92",
               "context": "enrollment"
             }
           ]
         },
         {
-          "kind": "return_to_studies",
-          "label": "Return to studies",
+          "kind": "return_to_studies_or_required_work_term",
+          "label": "Return to studies or compulsory work term",
           "evidence_lines": [
-            1
+            4
           ],
           "start": null,
           "end": null,
@@ -357,404 +407,30 @@
           "reason": "The profile lists a degree program expected to continue after the internship.",
           "evidence": [
             {
-              "line": 1,
-              "quote": "Students must be enrolled and plan to resume classes after the placement.",
-              "source_url": "https://example.com/internships/demo-03",
-              "context": "enrollment"
-            }
-          ]
-        },
-        {
-          "kind": "term_dates",
-          "label": "Internship dates",
-          "evidence_lines": [
-            2
-          ],
-          "start": "2031-05-03",
-          "end": "2031-08-13",
-          "months": null,
-          "outcome": "pass",
-          "reason": "2031-05-03 through 2031-08-13 falls within the availability window.",
-          "evidence": [
-            {
-              "line": 2,
-              "quote": "The internship runs from May 3, 2031 to August 13, 2031.",
-              "source_url": "https://example.com/internships/demo-03",
-              "context": "work_term"
-            }
-          ]
-        },
-        {
-          "kind": "term_months",
-          "label": "Stated internship duration",
-          "start": null,
-          "end": null,
-          "months": 4,
-          "evidence_lines": [
-            0
-          ],
-          "outcome": "pass",
-          "reason": "The posting states 4 months. The profile allows up to 8 months.",
-          "evidence": [
-            {
-              "line": 0,
-              "quote": "Data Science Intern | Summer 2031 | 4 months",
-              "source_url": "https://example.com/internships/demo-03",
-              "context": "job_title"
-            }
-          ]
-        }
-      ],
-      "notes": [],
-      "source_adjustments": [
-        {
-          "kind": "restored_explicit_duration",
-          "evidence": [
-            {
-              "line": 0,
-              "quote": "Data Science Intern | Summer 2031 | 4 months",
-              "source_url": "https://example.com/internships/demo-03",
-              "context": "job_title"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "job_id": "demo-04",
-      "title": "Software Engineering Intern",
-      "source_url": "https://example.com/internships/demo-04",
-      "checked_on": "2030-11-30",
-      "coverage": "excerpts",
-      "employer": "Aster Works",
-      "source_title": "Software Engineering Intern | Summer 2031 | 4 months",
-      "as_of": "2030-11-30",
-      "eligibility": "meets_checked_requirements",
-      "resume": {
-        "status": "missing_resume",
-        "variant": "primary",
-        "graduation_month": "2032-12",
-        "file_verified": false,
-        "window_status": "unrestricted",
-        "windows": [],
-        "candidates": [
-          {
-            "variant": "primary",
-            "graduation_month": "2032-12",
-            "eligibility": "eligible"
-          },
-          {
-            "variant": "alternate",
-            "graduation_month": "2032-05",
-            "eligibility": "eligible"
-          }
-        ],
-        "evidence": [],
-        "note": "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
-      },
-      "checks": [
-        {
-          "kind": "postsecondary_current",
-          "label": "Current post-secondary enrollment",
-          "evidence_lines": [
-            1
-          ],
-          "start": null,
-          "end": null,
-          "months": null,
-          "outcome": "pass",
-          "reason": "The profile supports the required enrollment or recent graduation status.",
-          "evidence": [
-            {
-              "line": 1,
-              "quote": "A current student must return to their academic program after the internship.",
-              "source_url": "https://example.com/internships/demo-04",
-              "context": "enrollment"
-            }
-          ]
-        },
-        {
-          "kind": "return_to_studies",
-          "label": "Return to studies",
-          "evidence_lines": [
-            1
-          ],
-          "start": null,
-          "end": null,
-          "months": null,
-          "outcome": "pass",
-          "reason": "The profile lists a degree program expected to continue after the internship.",
-          "evidence": [
-            {
-              "line": 1,
-              "quote": "A current student must return to their academic program after the internship.",
-              "source_url": "https://example.com/internships/demo-04",
-              "context": "enrollment"
-            }
-          ]
-        },
-        {
-          "kind": "term_dates",
-          "label": "Internship dates",
-          "evidence_lines": [
-            2
-          ],
-          "start": "2031-05-03",
-          "end": "2031-08-13",
-          "months": null,
-          "outcome": "pass",
-          "reason": "2031-05-03 through 2031-08-13 falls within the availability window.",
-          "evidence": [
-            {
-              "line": 2,
-              "quote": "Work term dates: May 3, 2031 to August 13, 2031.",
-              "source_url": "https://example.com/internships/demo-04",
-              "context": "work_term"
-            }
-          ]
-        },
-        {
-          "kind": "term_months",
-          "label": "Stated internship duration",
-          "start": null,
-          "end": null,
-          "months": 4,
-          "evidence_lines": [
-            0
-          ],
-          "outcome": "pass",
-          "reason": "The posting states 4 months. The profile allows up to 8 months.",
-          "evidence": [
-            {
-              "line": 0,
-              "quote": "Software Engineering Intern | Summer 2031 | 4 months",
-              "source_url": "https://example.com/internships/demo-04",
-              "context": "job_title"
-            }
-          ]
-        }
-      ],
-      "notes": [],
-      "source_adjustments": [
-        {
-          "kind": "restored_explicit_duration",
-          "evidence": [
-            {
-              "line": 0,
-              "quote": "Software Engineering Intern | Summer 2031 | 4 months",
-              "source_url": "https://example.com/internships/demo-04",
-              "context": "job_title"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "job_id": "demo-05",
-      "title": "Data Analyst Intern",
-      "source_url": "https://example.com/internships/demo-05",
-      "checked_on": "2030-11-30",
-      "coverage": "excerpts",
-      "employer": "Aster Works",
-      "source_title": "Data Analyst Intern | Summer 2031 | 4 months",
-      "as_of": "2030-11-30",
-      "eligibility": "meets_checked_requirements",
-      "resume": {
-        "status": "missing_resume",
-        "variant": "primary",
-        "graduation_month": "2032-12",
-        "file_verified": false,
-        "window_status": "unrestricted",
-        "windows": [],
-        "candidates": [
-          {
-            "variant": "primary",
-            "graduation_month": "2032-12",
-            "eligibility": "eligible"
-          },
-          {
-            "variant": "alternate",
-            "graduation_month": "2032-05",
-            "eligibility": "eligible"
-          }
-        ],
-        "evidence": [],
-        "note": "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
-      },
-      "checks": [
-        {
-          "kind": "postsecondary_current",
-          "label": "Current post-secondary enrollment",
-          "evidence_lines": [
-            1
-          ],
-          "start": null,
-          "end": null,
-          "months": null,
-          "outcome": "pass",
-          "reason": "The profile supports the required enrollment or recent graduation status.",
-          "evidence": [
-            {
-              "line": 1,
-              "quote": "Only enrolled students who will continue their studies afterward are eligible.",
-              "source_url": "https://example.com/internships/demo-05",
-              "context": "enrollment"
-            }
-          ]
-        },
-        {
-          "kind": "return_to_studies",
-          "label": "Return to studies",
-          "evidence_lines": [
-            1
-          ],
-          "start": null,
-          "end": null,
-          "months": null,
-          "outcome": "pass",
-          "reason": "The profile lists a degree program expected to continue after the internship.",
-          "evidence": [
-            {
-              "line": 1,
-              "quote": "Only enrolled students who will continue their studies afterward are eligible.",
-              "source_url": "https://example.com/internships/demo-05",
-              "context": "enrollment"
-            }
-          ]
-        },
-        {
-          "kind": "term_dates",
-          "label": "Internship dates",
-          "evidence_lines": [
-            2
-          ],
-          "start": "2031-05-03",
-          "end": "2031-08-13",
-          "months": null,
-          "outcome": "pass",
-          "reason": "2031-05-03 through 2031-08-13 falls within the availability window.",
-          "evidence": [
-            {
-              "line": 2,
-              "quote": "The placement begins May 3, 2031 and ends on August 13, 2031.",
-              "source_url": "https://example.com/internships/demo-05",
-              "context": "work_term"
-            }
-          ]
-        },
-        {
-          "kind": "term_months",
-          "label": "Stated internship duration",
-          "start": null,
-          "end": null,
-          "months": 4,
-          "evidence_lines": [
-            0
-          ],
-          "outcome": "pass",
-          "reason": "The posting states 4 months. The profile allows up to 8 months.",
-          "evidence": [
-            {
-              "line": 0,
-              "quote": "Data Analyst Intern | Summer 2031 | 4 months",
-              "source_url": "https://example.com/internships/demo-05",
-              "context": "job_title"
-            }
-          ]
-        }
-      ],
-      "notes": [],
-      "source_adjustments": [
-        {
-          "kind": "restored_explicit_duration",
-          "evidence": [
-            {
-              "line": 0,
-              "quote": "Data Analyst Intern | Summer 2031 | 4 months",
-              "source_url": "https://example.com/internships/demo-05",
-              "context": "job_title"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "job_id": "demo-06",
-      "title": "Quality Analytics Intern",
-      "source_url": "https://example.com/internships/demo-06",
-      "checked_on": "2030-11-30",
-      "coverage": "excerpts",
-      "employer": "Aster Works",
-      "source_title": "Quality Analytics Intern | Summer 2031 | 4 months",
-      "as_of": "2030-11-30",
-      "eligibility": "needs_review",
-      "resume": {
-        "status": "missing_resume",
-        "variant": "primary",
-        "graduation_month": "2032-12",
-        "file_verified": false,
-        "window_status": "unrestricted",
-        "windows": [],
-        "candidates": [
-          {
-            "variant": "primary",
-            "graduation_month": "2032-12",
-            "eligibility": "eligible"
-          },
-          {
-            "variant": "alternate",
-            "graduation_month": "2032-05",
-            "eligibility": "eligible"
-          }
-        ],
-        "evidence": [],
-        "note": "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
-      },
-      "checks": [
-        {
-          "kind": "programmatic_ai_prompts",
-          "label": "Programmatic AI prompt experience",
-          "evidence_lines": [
-            1
-          ],
-          "start": null,
-          "end": null,
-          "months": null,
-          "outcome": "review",
-          "reason": "The profile has not confirmed experience integrating AI prompts into code.",
-          "evidence": [
-            {
-              "line": 1,
-              "quote": "Applicants must have experience using AI prompts programmatically to automate a workflow.",
-              "source_url": "https://example.com/internships/demo-06",
+              "line": 4,
+              "quote": "You must return to your studies afterward or use the placement to satisfy a compulsory work term for your program.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L67-L92",
               "context": "requirements"
             }
           ]
         },
         {
-          "kind": "term_dates",
-          "label": "Internship start and end dates",
-          "start": "2031-05-03",
-          "end": "2031-08-13",
-          "months": null,
+          "kind": "supporting_material",
+          "label": "Résumé and unofficial transcript",
           "evidence_lines": [
-            2,
-            3
+            5
           ],
-          "outcome": "pass",
-          "reason": "2031-05-03 through 2031-08-13 falls within the availability window.",
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "info",
+          "reason": "Application material.",
           "evidence": [
             {
-              "line": 2,
-              "quote": "Internship start date: May 3, 2031",
-              "source_url": "https://example.com/internships/demo-06",
-              "context": "work_term"
-            },
-            {
-              "line": 3,
-              "quote": "End date: August 13, 2031",
-              "source_url": "https://example.com/internships/demo-06",
-              "context": "work_term"
+              "line": 5,
+              "quote": "Upload a résumé and an unofficial transcript as separate files.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L67-L92",
+              "context": "requirements"
             }
           ]
         },
@@ -772,8 +448,8 @@
           "evidence": [
             {
               "line": 0,
-              "quote": "Quality Analytics Intern | Summer 2031 | 4 months",
-              "source_url": "https://example.com/internships/demo-06",
+              "quote": "Risk Reporting Co-op (4 months)",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L67-L92",
               "context": "job_title"
             }
           ]
@@ -782,61 +458,48 @@
       "notes": [],
       "source_adjustments": [
         {
-          "kind": "restored_explicit_term_dates",
-          "evidence": [
-            {
-              "line": 2,
-              "quote": "Internship start date: May 3, 2031",
-              "source_url": "https://example.com/internships/demo-06",
-              "context": "work_term"
-            },
-            {
-              "line": 3,
-              "quote": "End date: August 13, 2031",
-              "source_url": "https://example.com/internships/demo-06",
-              "context": "work_term"
-            }
-          ]
-        },
-        {
           "kind": "restored_explicit_duration",
           "evidence": [
             {
               "line": 0,
-              "quote": "Quality Analytics Intern | Summer 2031 | 4 months",
-              "source_url": "https://example.com/internships/demo-06",
+              "quote": "Risk Reporting Co-op (4 months)",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L67-L92",
               "context": "job_title"
             }
           ]
         }
-      ]
+      ],
+      "extraction_provenance": {
+        "origin": "composite_fixture",
+        "source_hash": "fac3df5223fe37918f487a47f3499ece0690ff1b1d5b9e8242504247f23489e7"
+      }
     },
     {
-      "job_id": "demo-07",
-      "title": "Business Intelligence Intern",
-      "source_url": "https://example.com/internships/demo-07",
-      "checked_on": "2030-11-30",
+      "job_id": "ca-05",
+      "title": "Data Governance Co-op",
+      "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L93-L114",
+      "checked_on": "2026-10-22",
       "coverage": "excerpts",
-      "employer": "Aster Works",
-      "source_title": "Business Intelligence Intern | Summer 2031 | 4 months",
-      "as_of": "2030-11-30",
-      "eligibility": "meets_checked_requirements",
+      "employer": "Regional Bank B",
+      "source_title": "Data Governance Co-op",
+      "as_of": "2026-12-01",
+      "eligibility": "ineligible",
       "resume": {
         "status": "missing_resume",
         "variant": "primary",
-        "graduation_month": "2032-12",
+        "graduation_month": "2028-12",
         "file_verified": false,
         "window_status": "unrestricted",
         "windows": [],
         "candidates": [
           {
             "variant": "primary",
-            "graduation_month": "2032-12",
+            "graduation_month": "2028-12",
             "eligibility": "eligible"
           },
           {
             "variant": "alternate",
-            "graduation_month": "2032-05",
+            "graduation_month": "2028-04",
             "eligibility": "eligible"
           }
         ],
@@ -845,10 +508,50 @@
       },
       "checks": [
         {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-01",
+          "end": "2027-04",
+          "months": null,
+          "outcome": "fail",
+          "reason": "Starts before the earliest available month (2027-05).",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "January to April 2027. The successful applicant must be available for the full 4 months.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L93-L114",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
+          "kind": "term_months",
+          "label": "Required placement duration",
+          "evidence_lines": [
+            2
+          ],
+          "start": null,
+          "end": null,
+          "months": 4,
+          "outcome": "pass",
+          "reason": "The posting states 4 months. The profile allows up to 8 months.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "January to April 2027. The successful applicant must be available for the full 4 months.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L93-L114",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
           "kind": "postsecondary_current",
           "label": "Current post-secondary enrollment",
           "evidence_lines": [
-            1
+            3
           ],
           "start": null,
           "end": null,
@@ -857,18 +560,18 @@
           "reason": "The profile supports the required enrollment or recent graduation status.",
           "evidence": [
             {
-              "line": 1,
-              "quote": "Candidates must be current students and return to their studies after the term.",
-              "source_url": "https://example.com/internships/demo-07",
+              "line": 3,
+              "quote": "Applicants must be enrolled at a college or university and plan to return to class after the placement.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L93-L114",
               "context": "enrollment"
             }
           ]
         },
         {
           "kind": "return_to_studies",
-          "label": "Return to studies",
+          "label": "Return to studies after the placement",
           "evidence_lines": [
-            1
+            3
           ],
           "start": null,
           "end": null,
@@ -877,305 +580,82 @@
           "reason": "The profile lists a degree program expected to continue after the internship.",
           "evidence": [
             {
-              "line": 1,
-              "quote": "Candidates must be current students and return to their studies after the term.",
-              "source_url": "https://example.com/internships/demo-07",
+              "line": 3,
+              "quote": "Applicants must be enrolled at a college or university and plan to return to class after the placement.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L93-L114",
               "context": "enrollment"
-            }
-          ]
-        },
-        {
-          "kind": "term_dates",
-          "label": "Internship dates",
-          "evidence_lines": [
-            2
-          ],
-          "start": "2031-05-03",
-          "end": "2031-08-13",
-          "months": null,
-          "outcome": "pass",
-          "reason": "2031-05-03 through 2031-08-13 falls within the availability window.",
-          "evidence": [
-            {
-              "line": 2,
-              "quote": "The placement is scheduled for May 3, 2031 through August 13, 2031.",
-              "source_url": "https://example.com/internships/demo-07",
-              "context": "work_term"
-            }
-          ]
-        },
-        {
-          "kind": "term_months",
-          "label": "Stated internship duration",
-          "start": null,
-          "end": null,
-          "months": 4,
-          "evidence_lines": [
-            0
-          ],
-          "outcome": "pass",
-          "reason": "The posting states 4 months. The profile allows up to 8 months.",
-          "evidence": [
-            {
-              "line": 0,
-              "quote": "Business Intelligence Intern | Summer 2031 | 4 months",
-              "source_url": "https://example.com/internships/demo-07",
-              "context": "job_title"
             }
           ]
         }
       ],
       "notes": [],
-      "source_adjustments": [
-        {
-          "kind": "restored_explicit_duration",
-          "evidence": [
-            {
-              "line": 0,
-              "quote": "Business Intelligence Intern | Summer 2031 | 4 months",
-              "source_url": "https://example.com/internships/demo-07",
-              "context": "job_title"
-            }
-          ]
-        }
-      ]
+      "source_adjustments": [],
+      "extraction_provenance": {
+        "origin": "composite_fixture",
+        "source_hash": "1be1b8f4cf6607efe328a1e43461dbb894fbe971375a7c96d810b77aef37888c"
+      }
     },
     {
-      "job_id": "demo-08",
-      "title": "Research Analytics Intern",
-      "source_url": "https://example.com/internships/demo-08",
-      "checked_on": "2030-11-30",
+      "job_id": "ca-06",
+      "title": "Treasury Analytics Intern",
+      "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L115-L136",
+      "checked_on": "2026-11-24",
       "coverage": "excerpts",
-      "employer": "Aster Works",
-      "source_title": "Research Analytics Intern | Summer 2031 | 4 months",
-      "as_of": "2030-11-30",
+      "employer": "Regional Bank B",
+      "source_title": "Treasury Analytics Intern",
+      "as_of": "2026-12-01",
       "eligibility": "ineligible",
       "resume": {
-        "status": "missing_resume",
-        "variant": "primary",
-        "graduation_month": "2032-12",
-        "file_verified": false,
-        "window_status": "unrestricted",
-        "windows": [],
-        "candidates": [
-          {
-            "variant": "primary",
-            "graduation_month": "2032-12",
-            "eligibility": "eligible"
-          },
-          {
-            "variant": "alternate",
-            "graduation_month": "2032-05",
-            "eligibility": "eligible"
-          }
-        ],
-        "evidence": [],
-        "note": "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
-      },
-      "checks": [
-        {
-          "kind": "graduate_current_or_recent",
-          "label": "Current or recent graduate study",
-          "evidence_lines": [
-            1
-          ],
-          "start": null,
-          "end": null,
-          "months": null,
-          "outcome": "fail",
-          "reason": "The profile does not meet the required enrollment or recent graduation status on the screening date.",
-          "evidence": [
-            {
-              "line": 1,
-              "quote": "Applicants must be enrolled in or have recently completed a master’s or doctoral program.",
-              "source_url": "https://example.com/internships/demo-08",
-              "context": "enrollment"
-            }
-          ]
-        },
-        {
-          "kind": "term_months",
-          "label": "Stated internship duration",
-          "evidence_lines": [
-            2
-          ],
-          "start": null,
-          "end": null,
-          "months": 4,
-          "outcome": "pass",
-          "reason": "The posting states 4 months. The profile allows up to 8 months.",
-          "evidence": [
-            {
-              "line": 2,
-              "quote": "Expected duration: 4 months.",
-              "source_url": "https://example.com/internships/demo-08",
-              "context": "job_title"
-            }
-          ]
-        }
-      ],
-      "notes": [
-        "The available text did not establish a complete internship date range."
-      ],
-      "source_adjustments": []
-    },
-    {
-      "job_id": "demo-09",
-      "title": "Market Research Intern",
-      "source_url": "https://example.com/internships/demo-09",
-      "checked_on": "2030-11-30",
-      "coverage": "excerpts",
-      "employer": "Harbor Research",
-      "source_title": "Market Research Intern | Summer 2031",
-      "as_of": "2030-11-30",
-      "eligibility": "ineligible",
-      "resume": {
-        "status": "missing_resume",
-        "variant": "primary",
-        "graduation_month": "2032-12",
+        "status": "ineligible",
+        "variant": null,
+        "graduation_month": null,
         "file_verified": false,
         "window_status": "known",
         "windows": [
           {
-            "min": "2031-12",
-            "max": null
+            "min": null,
+            "max": "2027-12"
           }
         ],
         "candidates": [
           {
             "variant": "primary",
-            "graduation_month": "2032-12",
-            "eligibility": "eligible"
+            "graduation_month": "2028-12",
+            "eligibility": "ineligible"
           },
           {
             "variant": "alternate",
-            "graduation_month": "2032-05",
-            "eligibility": "eligible"
+            "graduation_month": "2028-04",
+            "eligibility": "ineligible"
           }
         ],
         "evidence": [
           {
-            "line": 1,
-            "quote": "Applicants must currently be enrolled in a master’s program and graduate no earlier than December 2031.",
-            "source_url": "https://example.com/internships/demo-09",
+            "line": 3,
+            "quote": "For this intake, applicants must be on track to graduate by December 2027.",
+            "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L115-L136",
             "context": "graduation"
           }
-        ]
+        ],
+        "note": "No supplied graduation month satisfies the verified posting windows."
       },
       "checks": [
         {
-          "kind": "masters_current",
-          "label": "Current master’s enrollment",
-          "evidence_lines": [
-            1
-          ],
-          "start": null,
-          "end": null,
-          "months": null,
-          "outcome": "fail",
-          "reason": "The profile does not meet the required enrollment or recent graduation status on the screening date.",
-          "evidence": [
-            {
-              "line": 1,
-              "quote": "Applicants must currently be enrolled in a master’s program and graduate no earlier than December 2031.",
-              "source_url": "https://example.com/internships/demo-09",
-              "context": "graduation"
-            }
-          ]
-        },
-        {
           "kind": "term_dates",
-          "label": "Internship dates",
+          "label": "Work term dates",
           "evidence_lines": [
             2
           ],
-          "start": "2031-05",
-          "end": "2031-08",
+          "start": "2027-05-03",
+          "end": "2027-08-20",
           "months": null,
           "outcome": "pass",
-          "reason": "2031-05 through 2031-08 falls within the availability window.",
+          "reason": "2027-05-03 through 2027-08-20 falls within the availability window.",
           "evidence": [
             {
               "line": 2,
-              "quote": "Work term dates: May 2031 to August 2031.",
-              "source_url": "https://example.com/internships/demo-09",
-              "context": "work_term"
-            }
-          ]
-        }
-      ],
-      "notes": [],
-      "source_adjustments": []
-    },
-    {
-      "job_id": "demo-10",
-      "title": "Applied Engineering Intern",
-      "source_url": "https://example.com/internships/demo-10",
-      "checked_on": "2030-11-30",
-      "coverage": "excerpts",
-      "employer": "Cedar Systems",
-      "source_title": "Applied Engineering Intern | Summer 2031 | 12 months",
-      "as_of": "2030-11-30",
-      "eligibility": "ineligible",
-      "resume": {
-        "status": "missing_resume",
-        "variant": "primary",
-        "graduation_month": "2032-12",
-        "file_verified": false,
-        "window_status": "unrestricted",
-        "windows": [],
-        "candidates": [
-          {
-            "variant": "primary",
-            "graduation_month": "2032-12",
-            "eligibility": "eligible"
-          },
-          {
-            "variant": "alternate",
-            "graduation_month": "2032-05",
-            "eligibility": "eligible"
-          }
-        ],
-        "evidence": [],
-        "note": "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
-      },
-      "checks": [
-        {
-          "kind": "term_months",
-          "label": "Stated internship duration",
-          "evidence_lines": [
-            1
-          ],
-          "start": null,
-          "end": null,
-          "months": 12,
-          "outcome": "fail",
-          "reason": "The posting states 12 months. The profile allows up to 8 months.",
-          "evidence": [
-            {
-              "line": 1,
-              "quote": "This student placement is listed as 12 months.",
-              "source_url": "https://example.com/internships/demo-10",
-              "context": "job_title"
-            }
-          ]
-        },
-        {
-          "kind": "term_dates",
-          "label": "Internship dates",
-          "evidence_lines": [
-            2
-          ],
-          "start": "2031-05",
-          "end": "2032-08",
-          "months": null,
-          "outcome": "fail",
-          "reason": "Ends after the latest available month (2031-12). Exceeds the 8-month availability limit.",
-          "evidence": [
-            {
-              "line": 2,
-              "quote": "Term: May 2031 to August 2032.",
-              "source_url": "https://example.com/internships/demo-10",
+              "quote": "The student placement runs from May 3 to August 20, 2027.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L115-L136",
               "context": "work_term"
             }
           ]
@@ -1184,7 +664,7 @@
           "kind": "postsecondary_current",
           "label": "Current post-secondary enrollment",
           "evidence_lines": [
-            3
+            4
           ],
           "start": null,
           "end": null,
@@ -1193,16 +673,278 @@
           "reason": "The profile supports the required enrollment or recent graduation status.",
           "evidence": [
             {
-              "line": 3,
-              "quote": "Candidates must be enrolled at a post-secondary institution.",
-              "source_url": "https://example.com/internships/demo-10",
+              "line": 4,
+              "quote": "You must be registered as a post-secondary student when you apply.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L115-L136",
               "context": "enrollment"
             }
           ]
         },
         {
           "kind": "supporting_material",
-          "label": "Resume and academic transcript",
+          "label": "Unofficial transcript",
+          "evidence_lines": [
+            5
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "info",
+          "reason": "Application material.",
+          "evidence": [
+            {
+              "line": 5,
+              "quote": "Include an unofficial transcript with the application.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L115-L136",
+              "context": "requirements"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "source_adjustments": [],
+      "extraction_provenance": {
+        "origin": "composite_fixture",
+        "source_hash": "3bffc86b1a6a33cd3bf41efb4a51cb84699f5aa7a75961009bd81ad0b3e65315"
+      }
+    },
+    {
+      "job_id": "ca-07",
+      "title": "Supply Chain Analytics Co-op",
+      "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L137-L160",
+      "checked_on": "2026-11-13",
+      "coverage": "full",
+      "employer": "Industrial Operations C",
+      "source_title": "Supply Chain Analytics Co-op — 8 months",
+      "as_of": "2026-12-01",
+      "eligibility": "needs_review",
+      "resume": {
+        "status": "missing_resume",
+        "variant": "primary",
+        "graduation_month": "2028-12",
+        "file_verified": false,
+        "window_status": "unrestricted",
+        "windows": [],
+        "candidates": [
+          {
+            "variant": "primary",
+            "graduation_month": "2028-12",
+            "eligibility": "eligible"
+          },
+          {
+            "variant": "alternate",
+            "graduation_month": "2028-04",
+            "eligibility": "eligible"
+          }
+        ],
+        "evidence": [],
+        "note": "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
+      },
+      "checks": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05",
+          "end": "2027-12",
+          "months": null,
+          "outcome": "pass",
+          "reason": "2027-05 through 2027-12 falls within the availability window.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "The May–December 2027 placement is full-time and runs for 8 months.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L137-L160",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
+          "kind": "term_months",
+          "label": "Required placement duration",
+          "evidence_lines": [
+            2
+          ],
+          "start": null,
+          "end": null,
+          "months": 8,
+          "outcome": "pass",
+          "reason": "The posting states 8 months. The profile allows up to 8 months.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "The May–December 2027 placement is full-time and runs for 8 months.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L137-L160",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "The profile supports the required enrollment or recent graduation status.",
+          "evidence": [
+            {
+              "line": 3,
+              "quote": "You must be a current student and return to studies after the term.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L137-L160",
+              "context": "enrollment"
+            }
+          ]
+        },
+        {
+          "kind": "return_to_studies",
+          "label": "Return to studies after the placement",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "The profile lists a degree program expected to continue after the internship.",
+          "evidence": [
+            {
+              "line": 3,
+              "quote": "You must be a current student and return to studies after the term.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L137-L160",
+              "context": "enrollment"
+            }
+          ]
+        },
+        {
+          "kind": "other_hard_requirement",
+          "label": "School approval through a registered co-op program",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "review",
+          "reason": "This hard condition needs a manual check.",
+          "evidence": [
+            {
+              "line": 4,
+              "quote": "Your university or college must approve the placement through its registered co-op program.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L137-L160",
+              "context": "requirements"
+            }
+          ]
+        },
+        {
+          "kind": "work_authorization_required",
+          "label": "Authorization to work in Canada",
+          "evidence_lines": [
+            5
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "Checked against the profile's confirmed answer for Canada.",
+          "evidence": [
+            {
+              "line": 5,
+              "quote": "Canadian work authorization is required for the full placement.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L137-L160",
+              "context": "requirements"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "source_adjustments": [],
+      "extraction_provenance": {
+        "origin": "composite_fixture",
+        "source_hash": "b59350177d09efbdb8440beedeb4dc6bdff172b29366b10734e997bf14d4d9b1"
+      }
+    },
+    {
+      "job_id": "ca-08",
+      "title": "Quality Systems Co-op",
+      "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L161-L184",
+      "checked_on": "2026-11-25",
+      "coverage": "excerpts",
+      "employer": "Industrial Operations C",
+      "source_title": "Quality Systems Co-op",
+      "as_of": "2026-12-01",
+      "eligibility": "meets_checked_requirements",
+      "resume": {
+        "status": "missing_resume",
+        "variant": "primary",
+        "graduation_month": "2028-12",
+        "file_verified": false,
+        "window_status": "unrestricted",
+        "windows": [],
+        "candidates": [
+          {
+            "variant": "primary",
+            "graduation_month": "2028-12",
+            "eligibility": "eligible"
+          },
+          {
+            "variant": "alternate",
+            "graduation_month": "2028-04",
+            "eligibility": "eligible"
+          }
+        ],
+        "evidence": [],
+        "note": "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
+      },
+      "checks": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05-10",
+          "end": "2027-08-27",
+          "months": null,
+          "outcome": "pass",
+          "reason": "2027-05-10 through 2027-08-27 falls within the availability window.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "Placement scheduled for May 10 through August 27, 2027.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L161-L184",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "The profile supports the required enrollment or recent graduation status.",
+          "evidence": [
+            {
+              "line": 3,
+              "quote": "Applicants must be enrolled at a post-secondary institution.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L161-L184",
+              "context": "enrollment"
+            }
+          ]
+        },
+        {
+          "kind": "supporting_material",
+          "label": "Co-op eligibility letter",
           "evidence_lines": [
             4
           ],
@@ -1214,44 +956,172 @@
           "evidence": [
             {
               "line": 4,
-              "quote": "Please provide a resume and academic transcript with your application.",
-              "source_url": "https://example.com/internships/demo-10",
+              "quote": "Please attach a co-op eligibility letter with the application.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L161-L184",
               "context": "requirements"
             }
           ]
         }
       ],
-      "notes": [
-        "The stated duration conflicts with the calendar range. Both source excerpts are retained."
-      ],
-      "source_adjustments": []
+      "notes": [],
+      "source_adjustments": [],
+      "extraction_provenance": {
+        "origin": "composite_fixture",
+        "source_hash": "56b6f4a2019a8fd2f03110d7af43ad50d3703fbf7a7238dad78e4c3830be2bbb"
+      }
     },
     {
-      "job_id": "demo-11",
-      "title": "Product Operations Intern",
-      "source_url": "https://example.com/internships/demo-11",
-      "checked_on": "2030-11-30",
-      "coverage": "excerpts",
-      "employer": "Juniper Studio",
-      "source_title": "Product Operations Intern | Summer 2031",
-      "as_of": "2030-11-30",
-      "eligibility": "meets_checked_requirements",
+      "job_id": "ca-09",
+      "title": "Workflow Automation Intern",
+      "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L185-L208",
+      "checked_on": "2026-11-27",
+      "coverage": "full",
+      "employer": "Software Studio D",
+      "source_title": "Workflow Automation Intern (Summer 2027)",
+      "as_of": "2026-12-01",
+      "eligibility": "needs_review",
       "resume": {
         "status": "missing_resume",
         "variant": "primary",
-        "graduation_month": "2032-12",
+        "graduation_month": "2028-12",
         "file_verified": false,
         "window_status": "unrestricted",
         "windows": [],
         "candidates": [
           {
             "variant": "primary",
-            "graduation_month": "2032-12",
+            "graduation_month": "2028-12",
             "eligibility": "eligible"
           },
           {
             "variant": "alternate",
-            "graduation_month": "2032-05",
+            "graduation_month": "2028-04",
+            "eligibility": "eligible"
+          }
+        ],
+        "evidence": [],
+        "note": "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
+      },
+      "checks": [
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "The profile supports the required enrollment or recent graduation status.",
+          "evidence": [
+            {
+              "line": 4,
+              "quote": "Open to students currently enrolled in a college or university program.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L185-L208",
+              "context": "enrollment"
+            }
+          ]
+        },
+        {
+          "kind": "programmatic_ai_prompts",
+          "label": "Programmatic prompt automation experience",
+          "evidence_lines": [
+            5
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "review",
+          "reason": "The profile has not confirmed experience integrating AI prompts into code.",
+          "evidence": [
+            {
+              "line": 5,
+              "quote": "A required qualification is hands-on experience calling language models from code and building prompt-driven automation.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L185-L208",
+              "context": "requirements"
+            }
+          ]
+        },
+        {
+          "kind": "term_dates",
+          "label": "Internship start and end dates",
+          "start": "2027-05-17",
+          "end": "2027-08-20",
+          "months": null,
+          "evidence_lines": [
+            2,
+            3
+          ],
+          "outcome": "pass",
+          "reason": "2027-05-17 through 2027-08-20 falls within the availability window.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "Internship start date: May 17, 2027",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L185-L208",
+              "context": "work_term"
+            },
+            {
+              "line": 3,
+              "quote": "End date: August 20, 2027",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L185-L208",
+              "context": "work_term"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "source_adjustments": [
+        {
+          "kind": "restored_explicit_term_dates",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "Internship start date: May 17, 2027",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L185-L208",
+              "context": "work_term"
+            },
+            {
+              "line": 3,
+              "quote": "End date: August 20, 2027",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L185-L208",
+              "context": "work_term"
+            }
+          ]
+        }
+      ],
+      "extraction_provenance": {
+        "origin": "composite_fixture",
+        "source_hash": "3b373c02e52c9b6b6c6b3716f581a47d0feed8165369c89842126a1786be95f2"
+      }
+    },
+    {
+      "job_id": "ca-10",
+      "title": "Release Engineering Co-op",
+      "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L209-L229",
+      "checked_on": "2026-12-01",
+      "coverage": "full",
+      "employer": "Software Studio D",
+      "source_title": "Release Engineering Co-op",
+      "as_of": "2026-12-01",
+      "eligibility": "meets_checked_requirements",
+      "resume": {
+        "status": "missing_resume",
+        "variant": "primary",
+        "graduation_month": "2028-12",
+        "file_verified": false,
+        "window_status": "unrestricted",
+        "windows": [],
+        "candidates": [
+          {
+            "variant": "primary",
+            "graduation_month": "2028-12",
+            "eligibility": "eligible"
+          },
+          {
+            "variant": "alternate",
+            "graduation_month": "2028-04",
             "eligibility": "eligible"
           }
         ],
@@ -1261,48 +1131,945 @@
       "checks": [
         {
           "kind": "term_dates",
-          "label": "Internship dates",
+          "label": "Work term dates",
           "evidence_lines": [
-            1
+            2
           ],
-          "start": "2031-05-03",
-          "end": "2031-08-27",
+          "start": "2027-09",
+          "end": "2027-12",
           "months": null,
           "outcome": "pass",
-          "reason": "2031-05-03 through 2031-08-27 falls within the availability window.",
+          "reason": "2027-09 through 2027-12 falls within the availability window.",
           "evidence": [
             {
-              "line": 1,
-              "quote": "Work term dates: May 3, 2031 to August 27, 2031.",
-              "source_url": "https://example.com/internships/demo-11",
+              "line": 2,
+              "quote": "Work term dates: September–December 2027. This is a 4-month placement.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L209-L229",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
+          "kind": "term_months",
+          "label": "Required placement duration",
+          "evidence_lines": [
+            2
+          ],
+          "start": null,
+          "end": null,
+          "months": 4,
+          "outcome": "pass",
+          "reason": "The posting states 4 months. The profile allows up to 8 months.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "Work term dates: September–December 2027. This is a 4-month placement.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L209-L229",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "The profile supports the required enrollment or recent graduation status.",
+          "evidence": [
+            {
+              "line": 3,
+              "quote": "You must be enrolled in a post-secondary program.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L209-L229",
+              "context": "enrollment"
+            }
+          ]
+        },
+        {
+          "kind": "work_authorization_required",
+          "label": "Authorization to work in Canada",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "Checked against the profile's confirmed answer for Canada.",
+          "evidence": [
+            {
+              "line": 4,
+              "quote": "Applicants must be eligible to work in Canada.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L209-L229",
+              "context": "requirements"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "source_adjustments": [],
+      "extraction_provenance": {
+        "origin": "composite_fixture",
+        "source_hash": "87cc12f401e28a8658254b239fc82697ab6197c05bb6acb9595240d9287bccc1"
+      }
+    },
+    {
+      "job_id": "ca-11",
+      "title": "Applied ML Research Intern",
+      "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L230-L250",
+      "checked_on": "2026-11-26",
+      "coverage": "full",
+      "employer": "Public Research Lab E",
+      "source_title": "Applied ML Research Intern",
+      "as_of": "2026-12-01",
+      "eligibility": "ineligible",
+      "resume": {
+        "status": "missing_resume",
+        "variant": "primary",
+        "graduation_month": "2028-12",
+        "file_verified": false,
+        "window_status": "unrestricted",
+        "windows": [],
+        "candidates": [
+          {
+            "variant": "primary",
+            "graduation_month": "2028-12",
+            "eligibility": "eligible"
+          },
+          {
+            "variant": "alternate",
+            "graduation_month": "2028-04",
+            "eligibility": "eligible"
+          }
+        ],
+        "evidence": [],
+        "note": "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
+      },
+      "checks": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05-25",
+          "end": "2027-08-27",
+          "months": null,
+          "outcome": "pass",
+          "reason": "2027-05-25 through 2027-08-27 falls within the availability window.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "Lab placement: May 25 to August 27, 2027.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L230-L250",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
+          "kind": "graduate_current",
+          "label": "Current graduate-level enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "fail",
+          "reason": "The profile does not meet the required enrollment or recent graduation status on the screening date.",
+          "evidence": [
+            {
+              "line": 3,
+              "quote": "This call is restricted to students currently enrolled in a master's or doctoral program.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L230-L250",
+              "context": "enrollment"
+            }
+          ]
+        },
+        {
+          "kind": "supporting_material",
+          "label": "CV and research statement",
+          "evidence_lines": [
+            5
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "info",
+          "reason": "Application material.",
+          "evidence": [
+            {
+              "line": 5,
+              "quote": "Submit a two-page CV and a short statement of research interests.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L230-L250",
+              "context": "requirements"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "source_adjustments": [],
+      "extraction_provenance": {
+        "origin": "composite_fixture",
+        "source_hash": "e266adbcb5785677266cd6022a3f7f924180f6923364046fb7e1d260cbf19dea"
+      }
+    },
+    {
+      "job_id": "ca-12",
+      "title": "Research Software Intern",
+      "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L251-L271",
+      "checked_on": "2026-11-28",
+      "coverage": "full",
+      "employer": "Public Research Lab E",
+      "source_title": "Research Software Intern",
+      "as_of": "2026-12-01",
+      "eligibility": "meets_checked_requirements",
+      "resume": {
+        "status": "missing_resume",
+        "variant": "primary",
+        "graduation_month": "2028-12",
+        "file_verified": false,
+        "window_status": "unrestricted",
+        "windows": [],
+        "candidates": [
+          {
+            "variant": "primary",
+            "graduation_month": "2028-12",
+            "eligibility": "eligible"
+          },
+          {
+            "variant": "alternate",
+            "graduation_month": "2028-04",
+            "eligibility": "eligible"
+          }
+        ],
+        "evidence": [],
+        "note": "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
+      },
+      "checks": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-06-01",
+          "end": "2027-08-31",
+          "months": null,
+          "outcome": "pass",
+          "reason": "2027-06-01 through 2027-08-31 falls within the availability window.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "Internship dates: June 1 to August 31, 2027.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L251-L271",
               "context": "work_term"
             }
           ]
         },
         {
           "kind": "enrolled_or_recent",
-          "label": "Current enrollment or recent graduation",
+          "label": "Current student or degree completed within 12 months",
           "evidence_lines": [
-            2
+            3
           ],
           "start": null,
           "end": null,
-          "months": 6,
+          "months": 12,
           "outcome": "pass",
           "reason": "The profile supports the required enrollment or recent graduation status.",
           "evidence": [
             {
+              "line": 3,
+              "quote": "Applicants must be current post-secondary students or have completed a degree within 12 months before the placement starts.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L251-L271",
+              "context": "enrollment"
+            }
+          ]
+        },
+        {
+          "kind": "work_authorization_required",
+          "label": "Authorization to work in Canada",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "Checked against the profile's confirmed answer for Canada.",
+          "evidence": [
+            {
+              "line": 4,
+              "quote": "Applicants must be authorized to work in Canada.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L251-L271",
+              "context": "requirements"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "source_adjustments": [],
+      "extraction_provenance": {
+        "origin": "composite_fixture",
+        "source_hash": "d8a216779c5d4e2768d1768e5b37219c8741f8f09f6b41314476c0c58368ad54"
+      }
+    },
+    {
+      "job_id": "ca-13",
+      "title": "Product Analytics Intern",
+      "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L272-L292",
+      "checked_on": "2026-11-30",
+      "coverage": "excerpts",
+      "employer": "Commerce Platform F",
+      "source_title": "Product Analytics Intern",
+      "as_of": "2026-12-01",
+      "eligibility": "needs_review",
+      "resume": {
+        "status": "needs_clarification",
+        "variant": null,
+        "graduation_month": null,
+        "file_verified": false,
+        "window_status": "unclear",
+        "windows": [],
+        "candidates": [],
+        "evidence": [],
+        "note": "The available source text does not establish the graduation window."
+      },
+      "checks": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05",
+          "end": null,
+          "months": null,
+          "outcome": "review",
+          "reason": "The source lacks a complete, verifiable date range.",
+          "evidence": [
+            {
               "line": 2,
-              "quote": "Applicants must be enrolled or have graduated within six months of the start date.",
-              "source_url": "https://example.com/internships/demo-11",
+              "quote": "Start date: May 2027.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L272-L292",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
+          "kind": "other_hard_requirement",
+          "label": "Commit to one of the offered term lengths",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "review",
+          "reason": "This hard condition needs a manual check.",
+          "evidence": [
+            {
+              "line": 3,
+              "quote": "Applicants must be available for either 4 months or 8 months. We will confirm the length during interviews.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L272-L292",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "The profile supports the required enrollment or recent graduation status.",
+          "evidence": [
+            {
+              "line": 4,
+              "quote": "You must be a current student at a post-secondary institution.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L272-L292",
+              "context": "enrollment"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "The available text did not establish a complete internship date range."
+      ],
+      "source_adjustments": [],
+      "extraction_provenance": {
+        "origin": "composite_fixture",
+        "source_hash": "cc72e0eda322ca994058a1a646d7ba1628285dd9dce22ff904d800a40dfdf003"
+      }
+    },
+    {
+      "job_id": "ca-14",
+      "title": "Business Operations Intern",
+      "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L293-L315",
+      "checked_on": "2026-12-01",
+      "coverage": "excerpts",
+      "employer": "Commerce Platform F",
+      "source_title": "Business Operations Intern | May 2027 | 4 months",
+      "as_of": "2026-12-01",
+      "eligibility": "needs_review",
+      "resume": {
+        "status": "missing_resume",
+        "variant": "primary",
+        "graduation_month": "2028-12",
+        "file_verified": false,
+        "window_status": "unrestricted",
+        "windows": [],
+        "candidates": [
+          {
+            "variant": "primary",
+            "graduation_month": "2028-12",
+            "eligibility": "eligible"
+          },
+          {
+            "variant": "alternate",
+            "graduation_month": "2028-04",
+            "eligibility": "eligible"
+          }
+        ],
+        "evidence": [],
+        "note": "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
+      },
+      "checks": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05-03",
+          "end": "2027-09-30",
+          "months": null,
+          "outcome": "pass",
+          "reason": "2027-05-03 through 2027-09-30 falls within the availability window.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "Work term dates: May 3 to September 30, 2027.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L293-L315",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "The profile supports the required enrollment or recent graduation status.",
+          "evidence": [
+            {
+              "line": 3,
+              "quote": "Current post-secondary enrollment is required.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L293-L315",
+              "context": "enrollment"
+            }
+          ]
+        },
+        {
+          "kind": "term_months",
+          "label": "Required placement duration",
+          "evidence_lines": [
+            0
+          ],
+          "start": null,
+          "end": null,
+          "months": 4,
+          "outcome": "pass",
+          "reason": "The posting states 4 months. The profile allows up to 8 months.",
+          "evidence": [
+            {
+              "line": 0,
+              "quote": "Business Operations Intern | May 2027 | 4 months",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L293-L315",
+              "context": "job_title"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "The stated duration conflicts with the calendar range. Both source excerpts are retained."
+      ],
+      "source_adjustments": [],
+      "extraction_provenance": {
+        "origin": "composite_fixture",
+        "source_hash": "09b80a232147152fb79b48faf7fb68a42e95c87b29f1c2f95f5175b3ca17dc12"
+      }
+    },
+    {
+      "job_id": "ca-15",
+      "title": "Mobile Engineering Intern",
+      "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L316-L336",
+      "checked_on": "2026-11-30",
+      "coverage": "full",
+      "employer": "Commerce Platform F",
+      "source_title": "Mobile Engineering Intern",
+      "as_of": "2026-12-01",
+      "eligibility": "meets_checked_requirements",
+      "resume": {
+        "status": "missing_resume",
+        "variant": "primary",
+        "graduation_month": "2028-12",
+        "file_verified": false,
+        "window_status": "known",
+        "windows": [
+          {
+            "min": "2027-09",
+            "max": null
+          }
+        ],
+        "candidates": [
+          {
+            "variant": "primary",
+            "graduation_month": "2028-12",
+            "eligibility": "eligible"
+          },
+          {
+            "variant": "alternate",
+            "graduation_month": "2028-04",
+            "eligibility": "eligible"
+          }
+        ],
+        "evidence": [
+          {
+            "line": 3,
+            "quote": "Applicants must have an expected graduation date of September 2027 or later.",
+            "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L316-L336",
+            "context": "graduation"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-06-14",
+          "end": "2027-08-27",
+          "months": null,
+          "outcome": "pass",
+          "reason": "2027-06-14 through 2027-08-27 falls within the availability window.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "The summer placement runs June 14 to August 27, 2027.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L316-L336",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "The profile supports the required enrollment or recent graduation status.",
+          "evidence": [
+            {
+              "line": 4,
+              "quote": "You must be enrolled in a post-secondary program when you apply.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L316-L336",
               "context": "enrollment"
             }
           ]
         }
       ],
       "notes": [],
-      "source_adjustments": []
+      "source_adjustments": [],
+      "extraction_provenance": {
+        "origin": "composite_fixture",
+        "source_hash": "6485d256ac0a47e07609f7ebb3f0687b9b31ee94f0374e66c035354161bb3ae0"
+      }
+    },
+    {
+      "job_id": "ca-16",
+      "title": "BI Developer Intern",
+      "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L337-L357",
+      "checked_on": "2026-11-23",
+      "coverage": "full",
+      "employer": "Analytics Consultancy G",
+      "source_title": "BI Developer Intern",
+      "as_of": "2026-12-01",
+      "eligibility": "meets_checked_requirements",
+      "resume": {
+        "status": "missing_resume",
+        "variant": "primary",
+        "graduation_month": "2028-12",
+        "file_verified": false,
+        "window_status": "unrestricted",
+        "windows": [],
+        "candidates": [
+          {
+            "variant": "primary",
+            "graduation_month": "2028-12",
+            "eligibility": "eligible"
+          },
+          {
+            "variant": "alternate",
+            "graduation_month": "2028-04",
+            "eligibility": "eligible"
+          }
+        ],
+        "evidence": [],
+        "note": "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
+      },
+      "checks": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05",
+          "end": "2027-08",
+          "months": null,
+          "outcome": "pass",
+          "reason": "2027-05 through 2027-08 falls within the availability window.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "May to August 2027, with the first week reserved for remote onboarding.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L337-L357",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "The profile supports the required enrollment or recent graduation status.",
+          "evidence": [
+            {
+              "line": 3,
+              "quote": "This placement is open to students who are currently enrolled at a post-secondary institution.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L337-L357",
+              "context": "enrollment"
+            }
+          ]
+        },
+        {
+          "kind": "work_authorization_required",
+          "label": "Authorization to work in Canada",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "Checked against the profile's confirmed answer for Canada.",
+          "evidence": [
+            {
+              "line": 4,
+              "quote": "You must already hold authorization to work in Canada. Employer sponsorship is unavailable for this placement.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L337-L357",
+              "context": "requirements"
+            }
+          ]
+        },
+        {
+          "kind": "sponsorship_unavailable",
+          "label": "Employer sponsorship unavailable",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "Checked against the profile's confirmed answer for Canada.",
+          "evidence": [
+            {
+              "line": 4,
+              "quote": "You must already hold authorization to work in Canada. Employer sponsorship is unavailable for this placement.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L337-L357",
+              "context": "requirements"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "source_adjustments": [],
+      "extraction_provenance": {
+        "origin": "composite_fixture",
+        "source_hash": "119bcf39711287601da9f89c9372a50525fb93a14be1b32faa639e0663a2b371"
+      }
+    },
+    {
+      "job_id": "ca-17",
+      "title": "Customer Data Intern",
+      "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L358-L378",
+      "checked_on": "2026-11-27",
+      "coverage": "full",
+      "employer": "Analytics Consultancy G",
+      "source_title": "Customer Data Intern",
+      "as_of": "2026-12-01",
+      "eligibility": "needs_review",
+      "resume": {
+        "status": "missing_resume",
+        "variant": "primary",
+        "graduation_month": "2028-12",
+        "file_verified": false,
+        "window_status": "unrestricted",
+        "windows": [],
+        "candidates": [
+          {
+            "variant": "primary",
+            "graduation_month": "2028-12",
+            "eligibility": "eligible"
+          },
+          {
+            "variant": "alternate",
+            "graduation_month": "2028-04",
+            "eligibility": "eligible"
+          }
+        ],
+        "evidence": [],
+        "note": "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
+      },
+      "checks": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05-18",
+          "end": "2027-08-26",
+          "months": null,
+          "outcome": "pass",
+          "reason": "2027-05-18 through 2027-08-26 falls within the availability window.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "Internship dates: May 18 to August 26, 2027.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L358-L378",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "The profile supports the required enrollment or recent graduation status.",
+          "evidence": [
+            {
+              "line": 3,
+              "quote": "This role is for students currently enrolled at a college or university.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L358-L378",
+              "context": "enrollment"
+            }
+          ]
+        },
+        {
+          "kind": "other_hard_requirement",
+          "label": "Working proficiency in French and English",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "review",
+          "reason": "This hard condition needs a manual check.",
+          "evidence": [
+            {
+              "line": 4,
+              "quote": "Working proficiency in both French and English is required for client calls and written follow-up.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L358-L378",
+              "context": "requirements"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "source_adjustments": [],
+      "extraction_provenance": {
+        "origin": "composite_fixture",
+        "source_hash": "5dee0a5c5e42395e7f3bc295ad47c9e53957799efa272426f8616d3de07e453b"
+      }
+    },
+    {
+      "job_id": "ca-18",
+      "title": "Actuarial Data Co-op",
+      "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L379-L400",
+      "checked_on": "2026-11-10",
+      "coverage": "full",
+      "employer": "Insurance Group H",
+      "source_title": "Actuarial Data Co-op (12 months)",
+      "as_of": "2026-12-01",
+      "eligibility": "ineligible",
+      "resume": {
+        "status": "missing_resume",
+        "variant": "primary",
+        "graduation_month": "2028-12",
+        "file_verified": false,
+        "window_status": "unrestricted",
+        "windows": [],
+        "candidates": [
+          {
+            "variant": "primary",
+            "graduation_month": "2028-12",
+            "eligibility": "eligible"
+          },
+          {
+            "variant": "alternate",
+            "graduation_month": "2028-04",
+            "eligibility": "eligible"
+          }
+        ],
+        "evidence": [],
+        "note": "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
+      },
+      "checks": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05",
+          "end": "2028-04",
+          "months": null,
+          "outcome": "fail",
+          "reason": "Ends after the latest available month (2027-12). Exceeds the 8-month availability limit.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "This is a 12-month work term from May 2027 to April 2028.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L379-L400",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
+          "kind": "term_months",
+          "label": "Required placement duration",
+          "evidence_lines": [
+            2
+          ],
+          "start": null,
+          "end": null,
+          "months": 12,
+          "outcome": "fail",
+          "reason": "The posting states 12 months. The profile allows up to 8 months.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "This is a 12-month work term from May 2027 to April 2028.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L379-L400",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "The profile supports the required enrollment or recent graduation status.",
+          "evidence": [
+            {
+              "line": 3,
+              "quote": "Students must be currently enrolled and intend to return to their program after the term.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L379-L400",
+              "context": "enrollment"
+            }
+          ]
+        },
+        {
+          "kind": "return_to_studies",
+          "label": "Return to studies after the placement",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "The profile lists a degree program expected to continue after the internship.",
+          "evidence": [
+            {
+              "line": 3,
+              "quote": "Students must be currently enrolled and intend to return to their program after the term.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L379-L400",
+              "context": "enrollment"
+            }
+          ]
+        },
+        {
+          "kind": "supporting_material",
+          "label": "Résumé and transcript",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "info",
+          "reason": "Application material.",
+          "evidence": [
+            {
+              "line": 4,
+              "quote": "Upload a résumé and a transcript with your application.",
+              "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L379-L400",
+              "context": "requirements"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "source_adjustments": [],
+      "extraction_provenance": {
+        "origin": "composite_fixture",
+        "source_hash": "5808f1578547b2e78a1480f2c1cdd7e101fe8708da29e13e452e62aaa1980aa0"
+      }
     }
   ],
-  "assume_masters_enrolled": false
+  "assume_masters_enrolled": false,
+  "demo_postings": true
 }

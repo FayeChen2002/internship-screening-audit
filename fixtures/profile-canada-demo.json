@@ -1,0 +1,38 @@
+{
+  "resume_priority": [
+    "primary",
+    "alternate"
+  ],
+  "resumes": {
+    "primary": {
+      "graduation_month": "2028-12",
+      "path": "demo-canada-resume-primary.pdf"
+    },
+    "alternate": {
+      "graduation_month": "2028-04",
+      "path": "demo-canada-resume-alternate.pdf"
+    }
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Science",
+      "start_month": "2024-09",
+      "end_month": "Use JD-selected resume"
+    }
+  ],
+  "availability": {
+    "earliest_start": "2027-05",
+    "latest_end": "2027-12",
+    "maximum_months": 8
+  },
+  "work_authorization": {
+    "Canada": {
+      "authorized_user_answer": true,
+      "employer_sponsorship_required": false
+    }
+  },
+  "screening": {
+    "programmatic_ai_prompts": null,
+    "mandatory_work_term": null
+  }
+}

@@ -1,0 +1,1728 @@
+{
+  "ca-01": {
+    "origin": "composite_fixture",
+    "source_hash": "0a9ffc025e011e375cd59ad47202e209ba9186d4c5b8db91016c946530aa3e3f",
+    "model_extraction": {
+      "graduation": {
+        "status": "known",
+        "windows": [
+          {
+            "min": "2027-10",
+            "max": "2029-06"
+          }
+        ],
+        "evidence_lines": [
+          4
+        ]
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-06-07",
+          "end": "2027-08-27",
+          "months": null
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "return_to_studies",
+          "label": "Return to studies after the placement",
+          "evidence_lines": [
+            5
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "work_authorization_required",
+          "label": "Authorization to work in Canada",
+          "evidence_lines": [
+            6
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "known",
+        "windows": [
+          {
+            "min": "2027-10",
+            "max": "2029-06"
+          }
+        ],
+        "evidence_lines": [
+          4
+        ]
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-06-07",
+          "end": "2027-08-27",
+          "months": null
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "return_to_studies",
+          "label": "Return to studies after the placement",
+          "evidence_lines": [
+            5
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "work_authorization_required",
+          "label": "Authorization to work in Canada",
+          "evidence_lines": [
+            6
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "source_adjustments": []
+  },
+  "ca-02": {
+    "origin": "composite_fixture",
+    "source_hash": "4051846954d6c83c44df04dc50cc38997b1fa7ba2776f378f65818e222f71a5f",
+    "model_extraction": {
+      "graduation": {
+        "status": "known",
+        "windows": [
+          {
+            "min": "2027-12",
+            "max": "2028-08"
+          }
+        ],
+        "evidence_lines": [
+          3
+        ]
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-06-07",
+          "end": "2027-08-27",
+          "months": null
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "known",
+        "windows": [
+          {
+            "min": "2027-12",
+            "max": "2028-08"
+          }
+        ],
+        "evidence_lines": [
+          3
+        ]
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-06-07",
+          "end": "2027-08-27",
+          "months": null
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "source_adjustments": []
+  },
+  "ca-03": {
+    "origin": "composite_fixture",
+    "source_hash": "cee166c438dac480deabca0f5d6929cd6a253eab0b14c50bb09a348ec19be79b",
+    "model_extraction": {
+      "graduation": {
+        "status": "known",
+        "windows": [
+          {
+            "min": "2027-06",
+            "max": "2027-08"
+          }
+        ],
+        "evidence_lines": [
+          0
+        ]
+      },
+      "requirements": [
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            2
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            0
+          ],
+          "start": "2027-06",
+          "end": "2027-08",
+          "months": null
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            2
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            0
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "source_adjustments": [
+      {
+        "kind": "removed_misclassified_graduation_window",
+        "evidence_lines": [
+          0
+        ]
+      },
+      {
+        "kind": "kept_internship_season_without_dates",
+        "evidence_lines": [
+          0
+        ]
+      }
+    ]
+  },
+  "ca-04": {
+    "origin": "composite_fixture",
+    "source_hash": "fac3df5223fe37918f487a47f3499ece0690ff1b1d5b9e8242504247f23489e7",
+    "model_extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05",
+          "end": "2027-08",
+          "months": null
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "return_to_studies_or_required_work_term",
+          "label": "Return to studies or compulsory work term",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "supporting_material",
+          "label": "Résumé and unofficial transcript",
+          "evidence_lines": [
+            5
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05",
+          "end": "2027-08",
+          "months": null
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "return_to_studies_or_required_work_term",
+          "label": "Return to studies or compulsory work term",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "supporting_material",
+          "label": "Résumé and unofficial transcript",
+          "evidence_lines": [
+            5
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "term_months",
+          "label": "Stated internship duration",
+          "start": null,
+          "end": null,
+          "months": 4,
+          "evidence_lines": [
+            0
+          ]
+        }
+      ]
+    },
+    "source_adjustments": [
+      {
+        "kind": "restored_explicit_duration",
+        "evidence_lines": [
+          0
+        ]
+      }
+    ]
+  },
+  "ca-05": {
+    "origin": "composite_fixture",
+    "source_hash": "1be1b8f4cf6607efe328a1e43461dbb894fbe971375a7c96d810b77aef37888c",
+    "model_extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-01",
+          "end": "2027-04",
+          "months": null
+        },
+        {
+          "kind": "term_months",
+          "label": "Required placement duration",
+          "evidence_lines": [
+            2
+          ],
+          "start": null,
+          "end": null,
+          "months": 4
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "return_to_studies",
+          "label": "Return to studies after the placement",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-01",
+          "end": "2027-04",
+          "months": null
+        },
+        {
+          "kind": "term_months",
+          "label": "Required placement duration",
+          "evidence_lines": [
+            2
+          ],
+          "start": null,
+          "end": null,
+          "months": 4
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "return_to_studies",
+          "label": "Return to studies after the placement",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "source_adjustments": []
+  },
+  "ca-06": {
+    "origin": "composite_fixture",
+    "source_hash": "3bffc86b1a6a33cd3bf41efb4a51cb84699f5aa7a75961009bd81ad0b3e65315",
+    "model_extraction": {
+      "graduation": {
+        "status": "known",
+        "windows": [
+          {
+            "min": null,
+            "max": "2027-12"
+          }
+        ],
+        "evidence_lines": [
+          3
+        ]
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05-03",
+          "end": "2027-08-20",
+          "months": null
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "supporting_material",
+          "label": "Unofficial transcript",
+          "evidence_lines": [
+            5
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "known",
+        "windows": [
+          {
+            "min": null,
+            "max": "2027-12"
+          }
+        ],
+        "evidence_lines": [
+          3
+        ]
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05-03",
+          "end": "2027-08-20",
+          "months": null
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "supporting_material",
+          "label": "Unofficial transcript",
+          "evidence_lines": [
+            5
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "source_adjustments": []
+  },
+  "ca-07": {
+    "origin": "composite_fixture",
+    "source_hash": "b59350177d09efbdb8440beedeb4dc6bdff172b29366b10734e997bf14d4d9b1",
+    "model_extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05",
+          "end": "2027-12",
+          "months": null
+        },
+        {
+          "kind": "term_months",
+          "label": "Required placement duration",
+          "evidence_lines": [
+            2
+          ],
+          "start": null,
+          "end": null,
+          "months": 8
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "return_to_studies",
+          "label": "Return to studies after the placement",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "other_hard_requirement",
+          "label": "School approval through a registered co-op program",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "work_authorization_required",
+          "label": "Authorization to work in Canada",
+          "evidence_lines": [
+            5
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05",
+          "end": "2027-12",
+          "months": null
+        },
+        {
+          "kind": "term_months",
+          "label": "Required placement duration",
+          "evidence_lines": [
+            2
+          ],
+          "start": null,
+          "end": null,
+          "months": 8
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "return_to_studies",
+          "label": "Return to studies after the placement",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "other_hard_requirement",
+          "label": "School approval through a registered co-op program",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "work_authorization_required",
+          "label": "Authorization to work in Canada",
+          "evidence_lines": [
+            5
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "source_adjustments": []
+  },
+  "ca-08": {
+    "origin": "composite_fixture",
+    "source_hash": "56b6f4a2019a8fd2f03110d7af43ad50d3703fbf7a7238dad78e4c3830be2bbb",
+    "model_extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05-10",
+          "end": "2027-08-27",
+          "months": null
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "supporting_material",
+          "label": "Co-op eligibility letter",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05-10",
+          "end": "2027-08-27",
+          "months": null
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "supporting_material",
+          "label": "Co-op eligibility letter",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "source_adjustments": []
+  },
+  "ca-09": {
+    "origin": "composite_fixture",
+    "source_hash": "3b373c02e52c9b6b6c6b3716f581a47d0feed8165369c89842126a1786be95f2",
+    "model_extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "programmatic_ai_prompts",
+          "label": "Programmatic prompt automation experience",
+          "evidence_lines": [
+            5
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "programmatic_ai_prompts",
+          "label": "Programmatic prompt automation experience",
+          "evidence_lines": [
+            5
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "term_dates",
+          "label": "Internship start and end dates",
+          "start": "2027-05-17",
+          "end": "2027-08-20",
+          "months": null,
+          "evidence_lines": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "source_adjustments": [
+      {
+        "kind": "restored_explicit_term_dates",
+        "evidence_lines": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "ca-10": {
+    "origin": "composite_fixture",
+    "source_hash": "87cc12f401e28a8658254b239fc82697ab6197c05bb6acb9595240d9287bccc1",
+    "model_extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-09",
+          "end": "2027-12",
+          "months": null
+        },
+        {
+          "kind": "term_months",
+          "label": "Required placement duration",
+          "evidence_lines": [
+            2
+          ],
+          "start": null,
+          "end": null,
+          "months": 4
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "work_authorization_required",
+          "label": "Authorization to work in Canada",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-09",
+          "end": "2027-12",
+          "months": null
+        },
+        {
+          "kind": "term_months",
+          "label": "Required placement duration",
+          "evidence_lines": [
+            2
+          ],
+          "start": null,
+          "end": null,
+          "months": 4
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "work_authorization_required",
+          "label": "Authorization to work in Canada",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "source_adjustments": []
+  },
+  "ca-11": {
+    "origin": "composite_fixture",
+    "source_hash": "e266adbcb5785677266cd6022a3f7f924180f6923364046fb7e1d260cbf19dea",
+    "model_extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05-25",
+          "end": "2027-08-27",
+          "months": null
+        },
+        {
+          "kind": "graduate_current",
+          "label": "Current graduate-level enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "supporting_material",
+          "label": "CV and research statement",
+          "evidence_lines": [
+            5
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05-25",
+          "end": "2027-08-27",
+          "months": null
+        },
+        {
+          "kind": "graduate_current",
+          "label": "Current graduate-level enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "supporting_material",
+          "label": "CV and research statement",
+          "evidence_lines": [
+            5
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "source_adjustments": []
+  },
+  "ca-12": {
+    "origin": "composite_fixture",
+    "source_hash": "d8a216779c5d4e2768d1768e5b37219c8741f8f09f6b41314476c0c58368ad54",
+    "model_extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-06-01",
+          "end": "2027-08-31",
+          "months": null
+        },
+        {
+          "kind": "enrolled_or_recent",
+          "label": "Current student or degree completed within 12 months",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": 12
+        },
+        {
+          "kind": "work_authorization_required",
+          "label": "Authorization to work in Canada",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-06-01",
+          "end": "2027-08-31",
+          "months": null
+        },
+        {
+          "kind": "enrolled_or_recent",
+          "label": "Current student or degree completed within 12 months",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": 12
+        },
+        {
+          "kind": "work_authorization_required",
+          "label": "Authorization to work in Canada",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "source_adjustments": []
+  },
+  "ca-13": {
+    "origin": "composite_fixture",
+    "source_hash": "cc72e0eda322ca994058a1a646d7ba1628285dd9dce22ff904d800a40dfdf003",
+    "model_extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05",
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "other_hard_requirement",
+          "label": "Commit to one of the offered term lengths",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05",
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "other_hard_requirement",
+          "label": "Commit to one of the offered term lengths",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "source_adjustments": []
+  },
+  "ca-14": {
+    "origin": "composite_fixture",
+    "source_hash": "09b80a232147152fb79b48faf7fb68a42e95c87b29f1c2f95f5175b3ca17dc12",
+    "model_extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05-03",
+          "end": "2027-09-30",
+          "months": null
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "term_months",
+          "label": "Required placement duration",
+          "evidence_lines": [
+            0
+          ],
+          "start": null,
+          "end": null,
+          "months": 4
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05-03",
+          "end": "2027-09-30",
+          "months": null
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "term_months",
+          "label": "Required placement duration",
+          "evidence_lines": [
+            0
+          ],
+          "start": null,
+          "end": null,
+          "months": 4
+        }
+      ]
+    },
+    "source_adjustments": []
+  },
+  "ca-15": {
+    "origin": "composite_fixture",
+    "source_hash": "6485d256ac0a47e07609f7ebb3f0687b9b31ee94f0374e66c035354161bb3ae0",
+    "model_extraction": {
+      "graduation": {
+        "status": "known",
+        "windows": [
+          {
+            "min": "2027-09",
+            "max": null
+          }
+        ],
+        "evidence_lines": [
+          3
+        ]
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-06-14",
+          "end": "2027-08-27",
+          "months": null
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "known",
+        "windows": [
+          {
+            "min": "2027-09",
+            "max": null
+          }
+        ],
+        "evidence_lines": [
+          3
+        ]
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-06-14",
+          "end": "2027-08-27",
+          "months": null
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "source_adjustments": []
+  },
+  "ca-16": {
+    "origin": "composite_fixture",
+    "source_hash": "119bcf39711287601da9f89c9372a50525fb93a14be1b32faa639e0663a2b371",
+    "model_extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05",
+          "end": "2027-08",
+          "months": null
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "work_authorization_required",
+          "label": "Authorization to work in Canada",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "sponsorship_unavailable",
+          "label": "Employer sponsorship unavailable",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05",
+          "end": "2027-08",
+          "months": null
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "work_authorization_required",
+          "label": "Authorization to work in Canada",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "sponsorship_unavailable",
+          "label": "Employer sponsorship unavailable",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "source_adjustments": []
+  },
+  "ca-17": {
+    "origin": "composite_fixture",
+    "source_hash": "5dee0a5c5e42395e7f3bc295ad47c9e53957799efa272426f8616d3de07e453b",
+    "model_extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05-18",
+          "end": "2027-08-26",
+          "months": null
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "other_hard_requirement",
+          "label": "Working proficiency in French and English",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05-18",
+          "end": "2027-08-26",
+          "months": null
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "other_hard_requirement",
+          "label": "Working proficiency in French and English",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "source_adjustments": []
+  },
+  "ca-18": {
+    "origin": "composite_fixture",
+    "source_hash": "5808f1578547b2e78a1480f2c1cdd7e101fe8708da29e13e452e62aaa1980aa0",
+    "model_extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05",
+          "end": "2028-04",
+          "months": null
+        },
+        {
+          "kind": "term_months",
+          "label": "Required placement duration",
+          "evidence_lines": [
+            2
+          ],
+          "start": null,
+          "end": null,
+          "months": 12
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "return_to_studies",
+          "label": "Return to studies after the placement",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "supporting_material",
+          "label": "Résumé and transcript",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Work term dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2027-05",
+          "end": "2028-04",
+          "months": null
+        },
+        {
+          "kind": "term_months",
+          "label": "Required placement duration",
+          "evidence_lines": [
+            2
+          ],
+          "start": null,
+          "end": null,
+          "months": 12
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "return_to_studies",
+          "label": "Return to studies after the placement",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "supporting_material",
+          "label": "Résumé and transcript",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "source_adjustments": []
+  }
+}

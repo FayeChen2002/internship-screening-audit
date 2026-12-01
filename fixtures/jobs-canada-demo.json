@@ -1,0 +1,401 @@
+[
+  {
+    "job_id": "ca-01",
+    "title": "Backend Engineering Intern",
+    "employer": "Cloud Platform A",
+    "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L2-L27",
+    "checked_on": "2026-11-18",
+    "country": "Canada",
+    "coverage": "full",
+    "source_title": "Backend Engineering Intern — Summer 2027",
+    "lines": [
+      "The storage team is hiring a summer intern in Metro Vancouver to add service metrics and improve integration tests.",
+      "Work term dates: June 7 to August 27, 2027 (12 weeks).",
+      "Open to students currently enrolled in a bachelor's or graduate degree program.",
+      "Expected degree completion must fall between October 2027 and June 2029.",
+      "You will need at least one academic term left when the internship ends.",
+      "Applicants must already be authorized to work in Canada.",
+      "Experience with a distributed systems course or an open-source project is welcome."
+    ],
+    "line_context": {
+      "2": "work_term",
+      "3": "enrollment",
+      "4": "graduation",
+      "5": "requirements",
+      "6": "requirements"
+    }
+  },
+  {
+    "job_id": "ca-02",
+    "title": "Site Reliability Intern",
+    "employer": "Cloud Platform A",
+    "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L28-L48",
+    "checked_on": "2026-11-19",
+    "country": "Canada",
+    "coverage": "excerpts",
+    "lines": [
+      "Help the reliability team turn recurring incident follow-ups into checks that can run in CI.",
+      "This cohort runs from June 7 to August 27, 2027.",
+      "We are considering students graduating December 2027 through August 2028.",
+      "Applicants must be enrolled in a post-secondary degree program at the time of application.",
+      "The team is based in the Greater Toronto Area. A class project using Linux or containers is useful."
+    ],
+    "line_context": {
+      "2": "work_term",
+      "3": "graduation",
+      "4": "enrollment"
+    }
+  },
+  {
+    "job_id": "ca-03",
+    "title": "Cloud Support Intern",
+    "employer": "Cloud Platform A",
+    "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L49-L66",
+    "checked_on": "2026-11-20",
+    "country": "Canada",
+    "coverage": "excerpts",
+    "source_title": "Cloud Support Intern | Summer 2027",
+    "lines": [
+      "The intern will reproduce customer issues and document how to diagnose common deployment failures.",
+      "The opportunity is open to students enrolled at a college or university.",
+      "Placements are confirmed after team matching."
+    ],
+    "line_context": {
+      "2": "enrollment"
+    }
+  },
+  {
+    "job_id": "ca-04",
+    "title": "Risk Reporting Co-op",
+    "employer": "Regional Bank B",
+    "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L67-L92",
+    "checked_on": "2026-11-04",
+    "country": "Canada",
+    "coverage": "full",
+    "source_title": "Risk Reporting Co-op (4 months)",
+    "lines": [
+      "Help the consumer risk team reconcile monthly portfolio reports and investigate data quality exceptions.",
+      "Four-month student placement (May–August 2027).",
+      "The role is open to currently enrolled college and university students.",
+      "You must return to your studies afterward or use the placement to satisfy a compulsory work term for your program.",
+      "Upload a résumé and an unofficial transcript as separate files.",
+      "Submit the application by December 14, 2026.",
+      "SQL coursework is an asset. The team works on a hybrid schedule in the Greater Toronto Area."
+    ],
+    "line_context": {
+      "2": "work_term",
+      "3": "enrollment",
+      "4": "requirements",
+      "5": "requirements",
+      "6": "application_deadline"
+    }
+  },
+  {
+    "job_id": "ca-05",
+    "title": "Data Governance Co-op",
+    "employer": "Regional Bank B",
+    "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L93-L114",
+    "checked_on": "2026-10-22",
+    "country": "Canada",
+    "coverage": "excerpts",
+    "lines": [
+      "The student will update the data catalogue and work with analysts to document how key fields are used.",
+      "January to April 2027. The successful applicant must be available for the full 4 months.",
+      "Applicants must be enrolled at a college or university and plan to return to class after the placement.",
+      "The team is based in Atlantic Canada and will discuss office days during interviews."
+    ],
+    "line_context": {
+      "2": "work_term",
+      "3": "enrollment"
+    },
+    "source_review": {
+      "graduation_window": "not_stated"
+    }
+  },
+  {
+    "job_id": "ca-06",
+    "title": "Treasury Analytics Intern",
+    "employer": "Regional Bank B",
+    "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L115-L136",
+    "checked_on": "2026-11-24",
+    "country": "Canada",
+    "coverage": "excerpts",
+    "lines": [
+      "The treasury analytics team is looking for a student to reconcile funding reports and document recurring adjustments.",
+      "The student placement runs from May 3 to August 20, 2027.",
+      "For this intake, applicants must be on track to graduate by December 2027.",
+      "You must be registered as a post-secondary student when you apply.",
+      "Include an unofficial transcript with the application."
+    ],
+    "line_context": {
+      "2": "work_term",
+      "3": "graduation",
+      "4": "enrollment",
+      "5": "requirements"
+    }
+  },
+  {
+    "job_id": "ca-07",
+    "title": "Supply Chain Analytics Co-op",
+    "employer": "Industrial Operations C",
+    "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L137-L160",
+    "checked_on": "2026-11-13",
+    "country": "Canada",
+    "coverage": "full",
+    "source_title": "Supply Chain Analytics Co-op — 8 months",
+    "lines": [
+      "Maintain the operations team's weekly inventory dashboard and investigate discrepancies with site planners.",
+      "The May–December 2027 placement is full-time and runs for 8 months.",
+      "You must be a current student and return to studies after the term.",
+      "Your university or college must approve the placement through its registered co-op program.",
+      "Canadian work authorization is required for the full placement.",
+      "Experience with Power BI is welcome. The team can teach the tools used on site."
+    ],
+    "line_context": {
+      "2": "work_term",
+      "3": "enrollment",
+      "4": "requirements",
+      "5": "requirements"
+    }
+  },
+  {
+    "job_id": "ca-08",
+    "title": "Quality Systems Co-op",
+    "employer": "Industrial Operations C",
+    "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L161-L184",
+    "checked_on": "2026-11-25",
+    "country": "Canada",
+    "coverage": "excerpts",
+    "lines": [
+      "Track corrective actions and help the plant team move paper inspection records into its reporting system.",
+      "Placement scheduled for May 10 through August 27, 2027.",
+      "Applicants must be enrolled at a post-secondary institution.",
+      "Please attach a co-op eligibility letter with the application.",
+      "Prior experience with manufacturing data is an asset. Training is provided during the first week."
+    ],
+    "line_context": {
+      "2": "work_term",
+      "3": "enrollment",
+      "4": "requirements"
+    },
+    "source_review": {
+      "graduation_window": "not_stated"
+    }
+  },
+  {
+    "job_id": "ca-09",
+    "title": "Workflow Automation Intern",
+    "employer": "Software Studio D",
+    "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L185-L208",
+    "checked_on": "2026-11-27",
+    "country": "Canada",
+    "coverage": "full",
+    "source_title": "Workflow Automation Intern (Summer 2027)",
+    "lines": [
+      "Join the internal tools team to automate ticket triage and build evaluation scripts for workflow changes.",
+      "Internship start date: May 17, 2027",
+      "End date: August 20, 2027",
+      "Open to students currently enrolled in a college or university program.",
+      "A required qualification is hands-on experience calling language models from code and building prompt-driven automation.",
+      "We welcome course or side projects as examples of that experience."
+    ],
+    "line_context": {
+      "2": "work_term",
+      "3": "work_term",
+      "4": "enrollment",
+      "5": "requirements"
+    }
+  },
+  {
+    "job_id": "ca-10",
+    "title": "Release Engineering Co-op",
+    "employer": "Software Studio D",
+    "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L209-L229",
+    "checked_on": "2026-12-01",
+    "country": "Canada",
+    "coverage": "full",
+    "lines": [
+      "The release team needs help migrating integration tests and cleaning up flaky build jobs.",
+      "Work term dates: September–December 2027. This is a 4-month placement.",
+      "You must be enrolled in a post-secondary program.",
+      "Applicants must be eligible to work in Canada.",
+      "Formal co-op registration and experience with test automation are assets."
+    ],
+    "line_context": {
+      "2": "work_term",
+      "3": "enrollment",
+      "4": "requirements"
+    }
+  },
+  {
+    "job_id": "ca-11",
+    "title": "Applied ML Research Intern",
+    "employer": "Public Research Lab E",
+    "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L230-L250",
+    "checked_on": "2026-11-26",
+    "country": "Canada",
+    "coverage": "full",
+    "lines": [
+      "The intern will run experiments on small forecasting models and compare error patterns across datasets.",
+      "Lab placement: May 25 to August 27, 2027.",
+      "This call is restricted to students currently enrolled in a master's or doctoral program.",
+      "A paper draft or prior lab experience is helpful.",
+      "Submit a two-page CV and a short statement of research interests."
+    ],
+    "line_context": {
+      "2": "work_term",
+      "3": "enrollment",
+      "5": "requirements"
+    }
+  },
+  {
+    "job_id": "ca-12",
+    "title": "Research Software Intern",
+    "employer": "Public Research Lab E",
+    "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L251-L271",
+    "checked_on": "2026-11-28",
+    "country": "Canada",
+    "coverage": "full",
+    "lines": [
+      "Build utilities that let lab staff validate and rerun data processing pipelines.",
+      "Internship dates: June 1 to August 31, 2027.",
+      "Applicants must be current post-secondary students or have completed a degree within 12 months before the placement starts.",
+      "Applicants must be authorized to work in Canada.",
+      "A repository or short code sample is welcome if you have one."
+    ],
+    "line_context": {
+      "2": "work_term",
+      "3": "enrollment",
+      "4": "requirements"
+    }
+  },
+  {
+    "job_id": "ca-13",
+    "title": "Product Analytics Intern",
+    "employer": "Commerce Platform F",
+    "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L272-L292",
+    "checked_on": "2026-11-30",
+    "country": "Canada",
+    "coverage": "excerpts",
+    "lines": [
+      "Support product analysts with checkout metrics and experiment readouts.",
+      "Start date: May 2027.",
+      "Applicants must be available for either 4 months or 8 months. We will confirm the length during interviews.",
+      "You must be a current student at a post-secondary institution.",
+      "Comfort with spreadsheets is useful. We can teach our experiment tooling."
+    ],
+    "line_context": {
+      "2": "work_term",
+      "3": "work_term",
+      "4": "enrollment"
+    }
+  },
+  {
+    "job_id": "ca-14",
+    "title": "Business Operations Intern",
+    "employer": "Commerce Platform F",
+    "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L293-L315",
+    "checked_on": "2026-12-01",
+    "country": "Canada",
+    "coverage": "excerpts",
+    "source_title": "Business Operations Intern | May 2027 | 4 months",
+    "lines": [
+      "Support the seller operations team by maintaining onboarding reports and documenting common support handoffs.",
+      "Work term dates: May 3 to September 30, 2027.",
+      "Current post-secondary enrollment is required.",
+      "Office days are typically Tuesday and Thursday. The team will confirm the schedule before offers."
+    ],
+    "line_context": {
+      "2": "work_term",
+      "3": "enrollment"
+    },
+    "source_review": {
+      "graduation_window": "not_stated"
+    }
+  },
+  {
+    "job_id": "ca-15",
+    "title": "Mobile Engineering Intern",
+    "employer": "Commerce Platform F",
+    "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L316-L336",
+    "checked_on": "2026-11-30",
+    "country": "Canada",
+    "coverage": "full",
+    "lines": [
+      "Improve notification delivery and write tests for a small part of the mobile checkout flow.",
+      "The summer placement runs June 14 to August 27, 2027.",
+      "Applicants must have an expected graduation date of September 2027 or later.",
+      "You must be enrolled in a post-secondary program when you apply.",
+      "Please mention a mobile app or class project if you have shipped one."
+    ],
+    "line_context": {
+      "2": "work_term",
+      "3": "graduation",
+      "4": "enrollment"
+    }
+  },
+  {
+    "job_id": "ca-16",
+    "title": "BI Developer Intern",
+    "employer": "Analytics Consultancy G",
+    "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L337-L357",
+    "checked_on": "2026-11-23",
+    "country": "Canada",
+    "coverage": "full",
+    "lines": [
+      "Build client-facing dashboards and document the checks behind weekly metrics. The team works remotely within Canada.",
+      "May to August 2027, with the first week reserved for remote onboarding.",
+      "This placement is open to students who are currently enrolled at a post-secondary institution.",
+      "You must already hold authorization to work in Canada. Employer sponsorship is unavailable for this placement.",
+      "Experience in Tableau or Power BI is preferred. Equivalent coursework is welcome."
+    ],
+    "line_context": {
+      "2": "work_term",
+      "3": "enrollment",
+      "4": "requirements"
+    }
+  },
+  {
+    "job_id": "ca-17",
+    "title": "Customer Data Intern",
+    "employer": "Analytics Consultancy G",
+    "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L358-L378",
+    "checked_on": "2026-11-27",
+    "country": "Canada",
+    "coverage": "full",
+    "lines": [
+      "The Montréal team needs part-time help cleaning CRM exports and preparing client summaries, roughly 16 hours a week.",
+      "Internship dates: May 18 to August 26, 2027.",
+      "This role is for students currently enrolled at a college or university.",
+      "Working proficiency in both French and English is required for client calls and written follow-up.",
+      "Previous work with a CRM is an asset."
+    ],
+    "line_context": {
+      "2": "work_term",
+      "3": "enrollment",
+      "4": "requirements"
+    }
+  },
+  {
+    "job_id": "ca-18",
+    "title": "Actuarial Data Co-op",
+    "employer": "Insurance Group H",
+    "source_url": "https://github.com/FayeChen2002/internship-screening-audit/blob/main/fixtures/jobs-canada-demo.json#L379-L400",
+    "checked_on": "2026-11-10",
+    "country": "Canada",
+    "coverage": "full",
+    "source_title": "Actuarial Data Co-op (12 months)",
+    "lines": [
+      "The pricing team needs a student to validate policy and claims summaries and document data changes between releases.",
+      "This is a 12-month work term from May 2027 to April 2028.",
+      "Students must be currently enrolled and intend to return to their program after the term.",
+      "Upload a résumé and a transcript with your application.",
+      "Statistics or actuarial coursework is an asset. One day a week is usually remote."
+    ],
+    "line_context": {
+      "2": "work_term",
+      "3": "enrollment",
+      "4": "requirements"
+    }
+  }
+]
