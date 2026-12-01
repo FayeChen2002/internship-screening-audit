@@ -15,6 +15,8 @@ from source_context import CONTEXTS
 
 
 ROOT = Path(__file__).resolve().parent
+FIXTURES = ROOT / "fixtures"
+DEMO_JOBS = FIXTURES / "jobs-canada-demo.json"
 LABELS = {
     "meets_checked_requirements": "Meets checked conditions",
     "needs_review": "Needs review",
@@ -87,6 +89,15 @@ def markdown(report):
         "# Internship screening report", "",
         f"Screening date {report['as_of']} · {origin}.", "",
     ]
+    source_label = "Source posting"
+    if report.get("demo_postings"):
+        text.extend([
+            "This demo ships with composite Canadian postings and a fictional applicant profile. "
+            "The posting links open the demo inputs in the project.", "",
+        ])
+        if report["mode"] == "replay":
+            text.extend(["The bundled replay records were authored for this demonstration.", ""])
+        source_label = "Demo excerpt"
     if report.get("assume_masters_enrolled"):
         text.extend(["This scenario assumes current master's enrollment.", ""])
     if report["mode"] == "live":
@@ -108,7 +119,7 @@ def markdown(report):
         text.append(f"| [{title}]({row['source_url']}) | {LABELS[row['eligibility']]} | {month} |")
     for row in report["jobs"]:
         text.extend(["", f"## {row['title']}", "",
-                     f"{LABELS[row['eligibility']]} · [Source posting]({row['source_url']})"])
+                     f"{LABELS[row['eligibility']]} · [{source_label}]({row['source_url']})"])
         if row["eligibility"] == "error":
             text.extend(["", f"- {row['error']}"])
             continue
@@ -137,11 +148,11 @@ def markdown(report):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path)
-    parser.add_argument("--profile", type=Path, default=ROOT / "fixtures" / "profile-example.json")
+    parser.add_argument("--profile", type=Path)
     parser.add_argument("--as-of", required=True, help="Screening date, YYYY-MM-DD")
     parser.add_argument("--mode", choices=("live", "replay"), default="live")
     parser.add_argument("--model", default=os.environ.get("OPENAI_MODEL", DEFAULT_MODEL))
-    parser.add_argument("--replay", type=Path, default=ROOT / "fixtures" / "extractions-contextual.json")
+    parser.add_argument("--replay", type=Path)
     parser.add_argument("--job", help="Optional single posting ID")
     parser.add_argument("--assume-masters-enrolled", action="store_true",
                         help="Treat an offered Master's program as current for this screening scenario")
@@ -151,15 +162,19 @@ def main():
     args = parser.parse_args()
     try:
         date.fromisoformat(args.as_of)
-        jobs = validate_jobs(load(args.input or ROOT / "fixtures" / "jobs-contextual.json"))
+        input_path = args.input or DEMO_JOBS
+        demo_postings = input_path.resolve() == DEMO_JOBS
+        default_profile = "profile-canada-demo.json" if demo_postings else "profile-example.json"
+        default_replay = "extractions-canada-demo.json" if demo_postings else "extractions-contextual.json"
+        jobs = validate_jobs(load(input_path))
         if args.job:
             jobs = [job for job in jobs if job["job_id"] == args.job]
         if not jobs:
             raise ValueError("No matching postings")
-        profile = load(args.profile)
+        profile = load(args.profile or FIXTURES / default_profile)
         if args.mode == "live" and not os.environ.get("OPENAI_API_KEY"):
             raise ValueError("Set OPENAI_API_KEY for live extraction, or use --mode replay")
-        stored = load(args.replay) if args.mode == "replay" else {}
+        stored = load(args.replay or FIXTURES / default_replay) if args.mode == "replay" else {}
     except (OSError, ValueError, KeyError, TypeError) as exc:
         parser.exit(2, f"Screening configuration error: {exc}\n")
 
@@ -197,6 +212,8 @@ def main():
     args.output.mkdir(parents=True, exist_ok=True)
     report = {"mode": args.mode, "as_of": args.as_of, "jobs": rows,
               "assume_masters_enrolled": args.assume_masters_enrolled}
+    if demo_postings:
+        report["demo_postings"] = True
     if args.mode == "live":
         report["usage"] = batch_usage(rows)
     put_json(args.output / "screening-results.json", report)

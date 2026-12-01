@@ -99,8 +99,10 @@ def graduation_check(job, extraction, profile):
     }
     if status == "unrestricted":
         details["note"] = "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
-    if status == "unclear":
+    elif status == "unclear":
         details["note"] = "The available source text does not establish the graduation window."
+    elif result["status"] == "ineligible":
+        details["note"] = result["reason"] + "."
     return details
 
 
