@@ -1,0 +1,36 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "00000000000000000002",
+  "position": {
+    "x": 24,
+    "y": 64,
+    "width": 1232,
+    "height": 31,
+    "z": 2000,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Filter the batch by employer or screening status. Open Audit evidence to review the original job posting text.",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#475B6A"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

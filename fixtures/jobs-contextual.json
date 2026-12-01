@@ -1,0 +1,244 @@
+[
+  {
+    "job_id": "demo-01",
+    "title": "Product Analytics Intern",
+    "employer": "Northline Labs",
+    "source_url": "https://example.com/internships/demo-01",
+    "checked_on": "2030-11-30",
+    "country": "Canada",
+    "coverage": "excerpts",
+    "lines": [
+      "4-month student placement (May–August 2031).",
+      "Applicants must be enrolled in a post-secondary program.",
+      "Applicants must return to their studies after the placement,",
+      "or complete this placement as a mandatory part of their degree."
+    ],
+    "source_review": {
+      "graduation_window": "not_stated"
+    },
+    "source_title": "Product Analytics Intern | Summer 2031 | 4 months",
+    "line_context": {
+      "1": "work_term",
+      "2": "enrollment",
+      "3": "requirements",
+      "4": "requirements"
+    }
+  },
+  {
+    "job_id": "demo-02",
+    "title": "Technical Operations Intern",
+    "employer": "Northline Labs",
+    "source_url": "https://example.com/internships/demo-02",
+    "checked_on": "2030-11-30",
+    "country": "Canada",
+    "coverage": "excerpts",
+    "lines": [
+      "Summer 2031",
+      "Applicants must be enrolled at a university or college.",
+      "Applicants must resume their studies after the placement,",
+      "or use the placement to meet a mandatory program requirement."
+    ],
+    "source_review": {
+      "graduation_window": "not_stated"
+    },
+    "source_title": "Technical Operations Intern | Summer 2031",
+    "line_context": {
+      "1": "job_title",
+      "2": "enrollment",
+      "3": "requirements",
+      "4": "requirements"
+    }
+  },
+  {
+    "job_id": "demo-03",
+    "title": "Data Science Intern",
+    "employer": "Aster Works",
+    "source_url": "https://example.com/internships/demo-03",
+    "checked_on": "2030-11-30",
+    "country": "Canada",
+    "coverage": "excerpts",
+    "lines": [
+      "Students must be enrolled and plan to resume classes after the placement.",
+      "The internship runs from May 3, 2031 to August 13, 2031."
+    ],
+    "source_review": {
+      "graduation_window": "not_stated"
+    },
+    "source_title": "Data Science Intern | Summer 2031 | 4 months",
+    "line_context": {
+      "1": "enrollment",
+      "2": "work_term"
+    }
+  },
+  {
+    "job_id": "demo-04",
+    "title": "Software Engineering Intern",
+    "employer": "Aster Works",
+    "source_url": "https://example.com/internships/demo-04",
+    "checked_on": "2030-11-30",
+    "country": "Canada",
+    "coverage": "excerpts",
+    "lines": [
+      "A current student must return to their academic program after the internship.",
+      "Work term dates: May 3, 2031 to August 13, 2031."
+    ],
+    "source_review": {
+      "graduation_window": "not_stated"
+    },
+    "source_title": "Software Engineering Intern | Summer 2031 | 4 months",
+    "line_context": {
+      "1": "enrollment",
+      "2": "work_term"
+    }
+  },
+  {
+    "job_id": "demo-05",
+    "title": "Data Analyst Intern",
+    "employer": "Aster Works",
+    "source_url": "https://example.com/internships/demo-05",
+    "checked_on": "2030-11-30",
+    "country": "Canada",
+    "coverage": "excerpts",
+    "lines": [
+      "Only enrolled students who will continue their studies afterward are eligible.",
+      "The placement begins May 3, 2031 and ends on August 13, 2031."
+    ],
+    "source_review": {
+      "graduation_window": "not_stated"
+    },
+    "source_title": "Data Analyst Intern | Summer 2031 | 4 months",
+    "line_context": {
+      "1": "enrollment",
+      "2": "work_term"
+    }
+  },
+  {
+    "job_id": "demo-06",
+    "title": "Quality Analytics Intern",
+    "employer": "Aster Works",
+    "source_url": "https://example.com/internships/demo-06",
+    "checked_on": "2030-11-30",
+    "country": "Canada",
+    "coverage": "excerpts",
+    "lines": [
+      "Applicants must have experience using AI prompts programmatically to automate a workflow.",
+      "Internship start date: May 3, 2031",
+      "End date: August 13, 2031"
+    ],
+    "source_review": {
+      "graduation_window": "not_stated"
+    },
+    "source_title": "Quality Analytics Intern | Summer 2031 | 4 months",
+    "line_context": {
+      "1": "requirements",
+      "2": "work_term",
+      "3": "work_term"
+    }
+  },
+  {
+    "job_id": "demo-07",
+    "title": "Business Intelligence Intern",
+    "employer": "Aster Works",
+    "source_url": "https://example.com/internships/demo-07",
+    "checked_on": "2030-11-30",
+    "country": "Canada",
+    "coverage": "excerpts",
+    "lines": [
+      "Candidates must be current students and return to their studies after the term.",
+      "The placement is scheduled for May 3, 2031 through August 13, 2031."
+    ],
+    "source_review": {
+      "graduation_window": "not_stated"
+    },
+    "source_title": "Business Intelligence Intern | Summer 2031 | 4 months",
+    "line_context": {
+      "1": "enrollment",
+      "2": "work_term"
+    }
+  },
+  {
+    "job_id": "demo-08",
+    "title": "Research Analytics Intern",
+    "employer": "Aster Works",
+    "source_url": "https://example.com/internships/demo-08",
+    "checked_on": "2030-11-30",
+    "country": "Canada",
+    "coverage": "excerpts",
+    "lines": [
+      "Applicants must be enrolled in or have recently completed a master’s or doctoral program.",
+      "Expected duration: 4 months."
+    ],
+    "source_review": {
+      "graduation_window": "not_stated"
+    },
+    "source_title": "Research Analytics Intern | Summer 2031 | 4 months",
+    "line_context": {
+      "1": "enrollment",
+      "2": "job_title"
+    }
+  },
+  {
+    "job_id": "demo-09",
+    "title": "Market Research Intern",
+    "employer": "Harbor Research",
+    "source_url": "https://example.com/internships/demo-09",
+    "checked_on": "2030-11-30",
+    "country": "Canada",
+    "coverage": "excerpts",
+    "lines": [
+      "Applicants must currently be enrolled in a master’s program and graduate no earlier than December 2031.",
+      "Work term dates: May 2031 to August 2031."
+    ],
+    "source_title": "Market Research Intern | Summer 2031",
+    "line_context": {
+      "1": "graduation",
+      "2": "work_term"
+    }
+  },
+  {
+    "job_id": "demo-10",
+    "title": "Applied Engineering Intern",
+    "employer": "Cedar Systems",
+    "source_url": "https://example.com/internships/demo-10",
+    "checked_on": "2030-11-30",
+    "country": "Canada",
+    "coverage": "excerpts",
+    "lines": [
+      "This student placement is listed as 12 months.",
+      "Term: May 2031 to August 2032.",
+      "Candidates must be enrolled at a post-secondary institution.",
+      "Please provide a resume and academic transcript with your application."
+    ],
+    "source_review": {
+      "graduation_window": "not_stated"
+    },
+    "source_title": "Applied Engineering Intern | Summer 2031 | 12 months",
+    "line_context": {
+      "1": "job_title",
+      "2": "work_term",
+      "3": "enrollment",
+      "4": "requirements"
+    }
+  },
+  {
+    "job_id": "demo-11",
+    "title": "Product Operations Intern",
+    "employer": "Juniper Studio",
+    "source_url": "https://example.com/internships/demo-11",
+    "checked_on": "2030-11-30",
+    "country": "Canada",
+    "coverage": "excerpts",
+    "lines": [
+      "Work term dates: May 3, 2031 to August 27, 2031.",
+      "Applicants must be enrolled or have graduated within six months of the start date."
+    ],
+    "source_review": {
+      "graduation_window": "not_stated"
+    },
+    "source_title": "Product Operations Intern | Summer 2031",
+    "line_context": {
+      "1": "work_term",
+      "2": "enrollment"
+    }
+  }
+]

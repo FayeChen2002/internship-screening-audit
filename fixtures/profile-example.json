@@ -1,0 +1,46 @@
+{
+  "resume_priority": [
+    "primary",
+    "alternate"
+  ],
+  "resumes": {
+    "primary": {
+      "graduation_month": "2032-12",
+      "path": "demo-resume-primary.pdf"
+    },
+    "alternate": {
+      "graduation_month": "2032-05",
+      "path": "demo-resume-alternate.pdf"
+    }
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Arts",
+      "start_month": "2027-09",
+      "expected_end_month": "2030-12"
+    },
+    {
+      "degree": "Master of Science",
+      "start_month": "2031-01",
+      "end_month": "Use JD-selected resume"
+    }
+  ],
+  "availability": {
+    "earliest_start": "2031-05",
+    "latest_end": "2031-12",
+    "maximum_months": 8
+  },
+  "work_authorization": {
+    "Canada": {
+      "authorized_user_answer": true,
+      "employer_sponsorship_required": false
+    },
+    "USA": {
+      "authorized_user_answer": false,
+      "employer_sponsorship_required": true
+    }
+  },
+  "screening": {
+    "programmatic_ai_prompts": null
+  }
+}

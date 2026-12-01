@@ -1,0 +1,986 @@
+{
+  "demo-01": {
+    "origin": "synthetic_fixture",
+    "source_hash": "8554b9be97ae4f1b0a0760d7d7c190b25d1105087bac73c34f27603c251178a9",
+    "model_extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            2
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "return_to_studies_or_required_work_term",
+          "label": "Return to studies or mandatory work term",
+          "evidence_lines": [
+            3,
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            2
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "return_to_studies_or_required_work_term",
+          "label": "Return to studies or mandatory work term",
+          "evidence_lines": [
+            3,
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "term_dates",
+          "label": "Internship start and end dates",
+          "start": "2031-05",
+          "end": "2031-08",
+          "months": null,
+          "evidence_lines": [
+            1
+          ]
+        },
+        {
+          "kind": "term_months",
+          "label": "Stated internship duration",
+          "start": null,
+          "end": null,
+          "months": 4,
+          "evidence_lines": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    "source_adjustments": [
+      {
+        "kind": "restored_explicit_term_dates",
+        "evidence_lines": [
+          1
+        ]
+      },
+      {
+        "kind": "restored_explicit_duration",
+        "evidence_lines": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "demo-02": {
+    "origin": "synthetic_fixture",
+    "source_hash": "300aceb7ed002ed3e6dfde1b2ded24b00e4225572646fb095cad652a33ed57c1",
+    "model_extraction": {
+      "graduation": {
+        "status": "unclear",
+        "windows": [],
+        "evidence_lines": [
+          1
+        ]
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Internship dates",
+          "evidence_lines": [
+            1
+          ],
+          "start": "2031-06",
+          "end": "2031-08",
+          "months": null
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            2
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "return_to_studies_or_required_work_term",
+          "label": "Return to studies or mandatory work term",
+          "evidence_lines": [
+            3,
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Internship dates",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            2
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "return_to_studies_or_required_work_term",
+          "label": "Return to studies or mandatory work term",
+          "evidence_lines": [
+            3,
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "source_adjustments": [
+      {
+        "kind": "removed_misclassified_graduation_window",
+        "evidence_lines": [
+          1
+        ]
+      },
+      {
+        "kind": "kept_internship_season_without_dates",
+        "evidence_lines": [
+          1
+        ]
+      }
+    ]
+  },
+  "demo-03": {
+    "origin": "synthetic_fixture",
+    "source_hash": "16e99b4c31f6cd16ebf359e63c7b268c3ea94d09e03f57324991301459cd187b",
+    "model_extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "return_to_studies",
+          "label": "Return to studies",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "term_dates",
+          "label": "Internship dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2031-05-03",
+          "end": "2031-08-13",
+          "months": null
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "return_to_studies",
+          "label": "Return to studies",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "term_dates",
+          "label": "Internship dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2031-05-03",
+          "end": "2031-08-13",
+          "months": null
+        },
+        {
+          "kind": "term_months",
+          "label": "Stated internship duration",
+          "start": null,
+          "end": null,
+          "months": 4,
+          "evidence_lines": [
+            0
+          ]
+        }
+      ]
+    },
+    "source_adjustments": [
+      {
+        "kind": "restored_explicit_duration",
+        "evidence_lines": [
+          0
+        ]
+      }
+    ]
+  },
+  "demo-04": {
+    "origin": "synthetic_fixture",
+    "source_hash": "0cd00687dde9c127eec44a19691129f6bd7527d0c320d1d316ecb326ca3a5191",
+    "model_extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "return_to_studies",
+          "label": "Return to studies",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "term_dates",
+          "label": "Internship dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2031-05-03",
+          "end": "2031-08-13",
+          "months": null
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "return_to_studies",
+          "label": "Return to studies",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "term_dates",
+          "label": "Internship dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2031-05-03",
+          "end": "2031-08-13",
+          "months": null
+        },
+        {
+          "kind": "term_months",
+          "label": "Stated internship duration",
+          "start": null,
+          "end": null,
+          "months": 4,
+          "evidence_lines": [
+            0
+          ]
+        }
+      ]
+    },
+    "source_adjustments": [
+      {
+        "kind": "restored_explicit_duration",
+        "evidence_lines": [
+          0
+        ]
+      }
+    ]
+  },
+  "demo-05": {
+    "origin": "synthetic_fixture",
+    "source_hash": "c0ff7c5d62e97df4dc6c6bb0a96c81c474fde6de537e7c11442d645052ae98a8",
+    "model_extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "return_to_studies",
+          "label": "Return to studies",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "term_dates",
+          "label": "Internship dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2031-05-03",
+          "end": "2031-08-13",
+          "months": null
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "return_to_studies",
+          "label": "Return to studies",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "term_dates",
+          "label": "Internship dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2031-05-03",
+          "end": "2031-08-13",
+          "months": null
+        },
+        {
+          "kind": "term_months",
+          "label": "Stated internship duration",
+          "start": null,
+          "end": null,
+          "months": 4,
+          "evidence_lines": [
+            0
+          ]
+        }
+      ]
+    },
+    "source_adjustments": [
+      {
+        "kind": "restored_explicit_duration",
+        "evidence_lines": [
+          0
+        ]
+      }
+    ]
+  },
+  "demo-06": {
+    "origin": "synthetic_fixture",
+    "source_hash": "5d71b2982a06b322ec1287a73812c61b13a7d2e1a4f011182f8250d479bd35df",
+    "model_extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "programmatic_ai_prompts",
+          "label": "Programmatic AI prompt experience",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "programmatic_ai_prompts",
+          "label": "Programmatic AI prompt experience",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "term_dates",
+          "label": "Internship start and end dates",
+          "start": "2031-05-03",
+          "end": "2031-08-13",
+          "months": null,
+          "evidence_lines": [
+            2,
+            3
+          ]
+        },
+        {
+          "kind": "term_months",
+          "label": "Stated internship duration",
+          "start": null,
+          "end": null,
+          "months": 4,
+          "evidence_lines": [
+            0
+          ]
+        }
+      ]
+    },
+    "source_adjustments": [
+      {
+        "kind": "restored_explicit_term_dates",
+        "evidence_lines": [
+          2,
+          3
+        ]
+      },
+      {
+        "kind": "restored_explicit_duration",
+        "evidence_lines": [
+          0
+        ]
+      }
+    ]
+  },
+  "demo-07": {
+    "origin": "synthetic_fixture",
+    "source_hash": "a006f5659b9cac3b04e889ba1afdbffb97ef1052751d2b25a0d62a151a28b8a4",
+    "model_extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "return_to_studies",
+          "label": "Return to studies",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "term_dates",
+          "label": "Internship dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2031-05-03",
+          "end": "2031-08-13",
+          "months": null
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "return_to_studies",
+          "label": "Return to studies",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "term_dates",
+          "label": "Internship dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2031-05-03",
+          "end": "2031-08-13",
+          "months": null
+        },
+        {
+          "kind": "term_months",
+          "label": "Stated internship duration",
+          "start": null,
+          "end": null,
+          "months": 4,
+          "evidence_lines": [
+            0
+          ]
+        }
+      ]
+    },
+    "source_adjustments": [
+      {
+        "kind": "restored_explicit_duration",
+        "evidence_lines": [
+          0
+        ]
+      }
+    ]
+  },
+  "demo-08": {
+    "origin": "synthetic_fixture",
+    "source_hash": "bb326d1003a849d86cd71e320fc45a0215fbfe11f22e64be8bc7da714d86221c",
+    "model_extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "graduate_current_or_recent",
+          "label": "Current or recent graduate study",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "term_months",
+          "label": "Stated internship duration",
+          "evidence_lines": [
+            2
+          ],
+          "start": null,
+          "end": null,
+          "months": 4
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "graduate_current_or_recent",
+          "label": "Current or recent graduate study",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "term_months",
+          "label": "Stated internship duration",
+          "evidence_lines": [
+            2
+          ],
+          "start": null,
+          "end": null,
+          "months": 4
+        }
+      ]
+    },
+    "source_adjustments": []
+  },
+  "demo-09": {
+    "origin": "synthetic_fixture",
+    "source_hash": "cb44021751c3596ee1269252ab885a8254b5e1cdb1096d33719f49af4d150d7f",
+    "model_extraction": {
+      "graduation": {
+        "status": "known",
+        "windows": [
+          {
+            "min": "2031-12",
+            "max": null
+          }
+        ],
+        "evidence_lines": [
+          1
+        ]
+      },
+      "requirements": [
+        {
+          "kind": "masters_current",
+          "label": "Current master’s enrollment",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "term_dates",
+          "label": "Internship dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2031-05",
+          "end": "2031-08",
+          "months": null
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "known",
+        "windows": [
+          {
+            "min": "2031-12",
+            "max": null
+          }
+        ],
+        "evidence_lines": [
+          1
+        ]
+      },
+      "requirements": [
+        {
+          "kind": "masters_current",
+          "label": "Current master’s enrollment",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "term_dates",
+          "label": "Internship dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2031-05",
+          "end": "2031-08",
+          "months": null
+        }
+      ]
+    },
+    "source_adjustments": []
+  },
+  "demo-10": {
+    "origin": "synthetic_fixture",
+    "source_hash": "c98c643e273b455083c035a64f70f411e9c32f232bd93d7acd2373e0425a9794",
+    "model_extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_months",
+          "label": "Stated internship duration",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": 12
+        },
+        {
+          "kind": "term_dates",
+          "label": "Internship dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2031-05",
+          "end": "2032-08",
+          "months": null
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "supporting_material",
+          "label": "Resume and academic transcript",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_months",
+          "label": "Stated internship duration",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": 12
+        },
+        {
+          "kind": "term_dates",
+          "label": "Internship dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2031-05",
+          "end": "2032-08",
+          "months": null
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        },
+        {
+          "kind": "supporting_material",
+          "label": "Resume and academic transcript",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null
+        }
+      ]
+    },
+    "source_adjustments": []
+  },
+  "demo-11": {
+    "origin": "synthetic_fixture",
+    "source_hash": "72b67b1efcf86040871c165b1b373727668d1c92e1632d2f558deadc6a488e0b",
+    "model_extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Internship dates",
+          "evidence_lines": [
+            1
+          ],
+          "start": "2031-05-03",
+          "end": "2031-08-27",
+          "months": null
+        },
+        {
+          "kind": "enrolled_or_recent",
+          "label": "Current enrollment or recent graduation",
+          "evidence_lines": [
+            2
+          ],
+          "start": null,
+          "end": null,
+          "months": 6
+        }
+      ]
+    },
+    "extraction": {
+      "graduation": {
+        "status": "not_stated",
+        "windows": [],
+        "evidence_lines": []
+      },
+      "requirements": [
+        {
+          "kind": "term_dates",
+          "label": "Internship dates",
+          "evidence_lines": [
+            1
+          ],
+          "start": "2031-05-03",
+          "end": "2031-08-27",
+          "months": null
+        },
+        {
+          "kind": "enrolled_or_recent",
+          "label": "Current enrollment or recent graduation",
+          "evidence_lines": [
+            2
+          ],
+          "start": null,
+          "end": null,
+          "months": 6
+        }
+      ]
+    },
+    "source_adjustments": []
+  }
+}

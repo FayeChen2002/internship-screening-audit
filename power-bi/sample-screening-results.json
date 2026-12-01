@@ -1,0 +1,1308 @@
+{
+  "mode": "replay",
+  "as_of": "2030-11-30",
+  "jobs": [
+    {
+      "job_id": "demo-01",
+      "title": "Product Analytics Intern",
+      "source_url": "https://example.com/internships/demo-01",
+      "checked_on": "2030-11-30",
+      "coverage": "excerpts",
+      "employer": "Northline Labs",
+      "source_title": "Product Analytics Intern | Summer 2031 | 4 months",
+      "as_of": "2030-11-30",
+      "eligibility": "meets_checked_requirements",
+      "resume": {
+        "status": "missing_resume",
+        "variant": "primary",
+        "graduation_month": "2032-12",
+        "file_verified": false,
+        "window_status": "unrestricted",
+        "windows": [],
+        "candidates": [
+          {
+            "variant": "primary",
+            "graduation_month": "2032-12",
+            "eligibility": "eligible"
+          },
+          {
+            "variant": "alternate",
+            "graduation_month": "2032-05",
+            "eligibility": "eligible"
+          }
+        ],
+        "evidence": [],
+        "note": "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
+      },
+      "checks": [
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            2
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "The profile supports the required enrollment or recent graduation status.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "Applicants must be enrolled in a post-secondary program.",
+              "source_url": "https://example.com/internships/demo-01",
+              "context": "enrollment"
+            }
+          ]
+        },
+        {
+          "kind": "return_to_studies_or_required_work_term",
+          "label": "Return to studies or mandatory work term",
+          "evidence_lines": [
+            3,
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "The profile lists a degree program expected to continue after the internship.",
+          "evidence": [
+            {
+              "line": 3,
+              "quote": "Applicants must return to their studies after the placement,",
+              "source_url": "https://example.com/internships/demo-01",
+              "context": "requirements"
+            },
+            {
+              "line": 4,
+              "quote": "or complete this placement as a mandatory part of their degree.",
+              "source_url": "https://example.com/internships/demo-01",
+              "context": "requirements"
+            }
+          ]
+        },
+        {
+          "kind": "term_dates",
+          "label": "Internship start and end dates",
+          "start": "2031-05",
+          "end": "2031-08",
+          "months": null,
+          "evidence_lines": [
+            1
+          ],
+          "outcome": "pass",
+          "reason": "2031-05 through 2031-08 falls within the availability window.",
+          "evidence": [
+            {
+              "line": 1,
+              "quote": "4-month student placement (May–August 2031).",
+              "source_url": "https://example.com/internships/demo-01",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
+          "kind": "term_months",
+          "label": "Stated internship duration",
+          "start": null,
+          "end": null,
+          "months": 4,
+          "evidence_lines": [
+            0,
+            1
+          ],
+          "outcome": "pass",
+          "reason": "The posting states 4 months. The profile allows up to 8 months.",
+          "evidence": [
+            {
+              "line": 0,
+              "quote": "Product Analytics Intern | Summer 2031 | 4 months",
+              "source_url": "https://example.com/internships/demo-01",
+              "context": "job_title"
+            },
+            {
+              "line": 1,
+              "quote": "4-month student placement (May–August 2031).",
+              "source_url": "https://example.com/internships/demo-01",
+              "context": "work_term"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "source_adjustments": [
+        {
+          "kind": "restored_explicit_term_dates",
+          "evidence": [
+            {
+              "line": 1,
+              "quote": "4-month student placement (May–August 2031).",
+              "source_url": "https://example.com/internships/demo-01",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
+          "kind": "restored_explicit_duration",
+          "evidence": [
+            {
+              "line": 0,
+              "quote": "Product Analytics Intern | Summer 2031 | 4 months",
+              "source_url": "https://example.com/internships/demo-01",
+              "context": "job_title"
+            },
+            {
+              "line": 1,
+              "quote": "4-month student placement (May–August 2031).",
+              "source_url": "https://example.com/internships/demo-01",
+              "context": "work_term"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "job_id": "demo-02",
+      "title": "Technical Operations Intern",
+      "source_url": "https://example.com/internships/demo-02",
+      "checked_on": "2030-11-30",
+      "coverage": "excerpts",
+      "employer": "Northline Labs",
+      "source_title": "Technical Operations Intern | Summer 2031",
+      "as_of": "2030-11-30",
+      "eligibility": "needs_review",
+      "resume": {
+        "status": "missing_resume",
+        "variant": "primary",
+        "graduation_month": "2032-12",
+        "file_verified": false,
+        "window_status": "unrestricted",
+        "windows": [],
+        "candidates": [
+          {
+            "variant": "primary",
+            "graduation_month": "2032-12",
+            "eligibility": "eligible"
+          },
+          {
+            "variant": "alternate",
+            "graduation_month": "2032-05",
+            "eligibility": "eligible"
+          }
+        ],
+        "evidence": [],
+        "note": "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
+      },
+      "checks": [
+        {
+          "kind": "term_dates",
+          "label": "Internship dates",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "review",
+          "reason": "The source lacks a complete, verifiable date range.",
+          "evidence": [
+            {
+              "line": 1,
+              "quote": "Summer 2031",
+              "source_url": "https://example.com/internships/demo-02",
+              "context": "job_title"
+            }
+          ]
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            2
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "The profile supports the required enrollment or recent graduation status.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "Applicants must be enrolled at a university or college.",
+              "source_url": "https://example.com/internships/demo-02",
+              "context": "enrollment"
+            }
+          ]
+        },
+        {
+          "kind": "return_to_studies_or_required_work_term",
+          "label": "Return to studies or mandatory work term",
+          "evidence_lines": [
+            3,
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "review",
+          "reason": "The internship end month is needed to check return to studies.",
+          "evidence": [
+            {
+              "line": 3,
+              "quote": "Applicants must resume their studies after the placement,",
+              "source_url": "https://example.com/internships/demo-02",
+              "context": "requirements"
+            },
+            {
+              "line": 4,
+              "quote": "or use the placement to meet a mandatory program requirement.",
+              "source_url": "https://example.com/internships/demo-02",
+              "context": "requirements"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "The available text did not establish a complete internship date range."
+      ],
+      "source_adjustments": [
+        {
+          "kind": "removed_misclassified_graduation_window",
+          "evidence": [
+            {
+              "line": 1,
+              "quote": "Summer 2031",
+              "source_url": "https://example.com/internships/demo-02",
+              "context": "job_title"
+            }
+          ]
+        },
+        {
+          "kind": "kept_internship_season_without_dates",
+          "evidence": [
+            {
+              "line": 1,
+              "quote": "Summer 2031",
+              "source_url": "https://example.com/internships/demo-02",
+              "context": "job_title"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "job_id": "demo-03",
+      "title": "Data Science Intern",
+      "source_url": "https://example.com/internships/demo-03",
+      "checked_on": "2030-11-30",
+      "coverage": "excerpts",
+      "employer": "Aster Works",
+      "source_title": "Data Science Intern | Summer 2031 | 4 months",
+      "as_of": "2030-11-30",
+      "eligibility": "meets_checked_requirements",
+      "resume": {
+        "status": "missing_resume",
+        "variant": "primary",
+        "graduation_month": "2032-12",
+        "file_verified": false,
+        "window_status": "unrestricted",
+        "windows": [],
+        "candidates": [
+          {
+            "variant": "primary",
+            "graduation_month": "2032-12",
+            "eligibility": "eligible"
+          },
+          {
+            "variant": "alternate",
+            "graduation_month": "2032-05",
+            "eligibility": "eligible"
+          }
+        ],
+        "evidence": [],
+        "note": "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
+      },
+      "checks": [
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "The profile supports the required enrollment or recent graduation status.",
+          "evidence": [
+            {
+              "line": 1,
+              "quote": "Students must be enrolled and plan to resume classes after the placement.",
+              "source_url": "https://example.com/internships/demo-03",
+              "context": "enrollment"
+            }
+          ]
+        },
+        {
+          "kind": "return_to_studies",
+          "label": "Return to studies",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "The profile lists a degree program expected to continue after the internship.",
+          "evidence": [
+            {
+              "line": 1,
+              "quote": "Students must be enrolled and plan to resume classes after the placement.",
+              "source_url": "https://example.com/internships/demo-03",
+              "context": "enrollment"
+            }
+          ]
+        },
+        {
+          "kind": "term_dates",
+          "label": "Internship dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2031-05-03",
+          "end": "2031-08-13",
+          "months": null,
+          "outcome": "pass",
+          "reason": "2031-05-03 through 2031-08-13 falls within the availability window.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "The internship runs from May 3, 2031 to August 13, 2031.",
+              "source_url": "https://example.com/internships/demo-03",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
+          "kind": "term_months",
+          "label": "Stated internship duration",
+          "start": null,
+          "end": null,
+          "months": 4,
+          "evidence_lines": [
+            0
+          ],
+          "outcome": "pass",
+          "reason": "The posting states 4 months. The profile allows up to 8 months.",
+          "evidence": [
+            {
+              "line": 0,
+              "quote": "Data Science Intern | Summer 2031 | 4 months",
+              "source_url": "https://example.com/internships/demo-03",
+              "context": "job_title"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "source_adjustments": [
+        {
+          "kind": "restored_explicit_duration",
+          "evidence": [
+            {
+              "line": 0,
+              "quote": "Data Science Intern | Summer 2031 | 4 months",
+              "source_url": "https://example.com/internships/demo-03",
+              "context": "job_title"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "job_id": "demo-04",
+      "title": "Software Engineering Intern",
+      "source_url": "https://example.com/internships/demo-04",
+      "checked_on": "2030-11-30",
+      "coverage": "excerpts",
+      "employer": "Aster Works",
+      "source_title": "Software Engineering Intern | Summer 2031 | 4 months",
+      "as_of": "2030-11-30",
+      "eligibility": "meets_checked_requirements",
+      "resume": {
+        "status": "missing_resume",
+        "variant": "primary",
+        "graduation_month": "2032-12",
+        "file_verified": false,
+        "window_status": "unrestricted",
+        "windows": [],
+        "candidates": [
+          {
+            "variant": "primary",
+            "graduation_month": "2032-12",
+            "eligibility": "eligible"
+          },
+          {
+            "variant": "alternate",
+            "graduation_month": "2032-05",
+            "eligibility": "eligible"
+          }
+        ],
+        "evidence": [],
+        "note": "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
+      },
+      "checks": [
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "The profile supports the required enrollment or recent graduation status.",
+          "evidence": [
+            {
+              "line": 1,
+              "quote": "A current student must return to their academic program after the internship.",
+              "source_url": "https://example.com/internships/demo-04",
+              "context": "enrollment"
+            }
+          ]
+        },
+        {
+          "kind": "return_to_studies",
+          "label": "Return to studies",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "The profile lists a degree program expected to continue after the internship.",
+          "evidence": [
+            {
+              "line": 1,
+              "quote": "A current student must return to their academic program after the internship.",
+              "source_url": "https://example.com/internships/demo-04",
+              "context": "enrollment"
+            }
+          ]
+        },
+        {
+          "kind": "term_dates",
+          "label": "Internship dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2031-05-03",
+          "end": "2031-08-13",
+          "months": null,
+          "outcome": "pass",
+          "reason": "2031-05-03 through 2031-08-13 falls within the availability window.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "Work term dates: May 3, 2031 to August 13, 2031.",
+              "source_url": "https://example.com/internships/demo-04",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
+          "kind": "term_months",
+          "label": "Stated internship duration",
+          "start": null,
+          "end": null,
+          "months": 4,
+          "evidence_lines": [
+            0
+          ],
+          "outcome": "pass",
+          "reason": "The posting states 4 months. The profile allows up to 8 months.",
+          "evidence": [
+            {
+              "line": 0,
+              "quote": "Software Engineering Intern | Summer 2031 | 4 months",
+              "source_url": "https://example.com/internships/demo-04",
+              "context": "job_title"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "source_adjustments": [
+        {
+          "kind": "restored_explicit_duration",
+          "evidence": [
+            {
+              "line": 0,
+              "quote": "Software Engineering Intern | Summer 2031 | 4 months",
+              "source_url": "https://example.com/internships/demo-04",
+              "context": "job_title"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "job_id": "demo-05",
+      "title": "Data Analyst Intern",
+      "source_url": "https://example.com/internships/demo-05",
+      "checked_on": "2030-11-30",
+      "coverage": "excerpts",
+      "employer": "Aster Works",
+      "source_title": "Data Analyst Intern | Summer 2031 | 4 months",
+      "as_of": "2030-11-30",
+      "eligibility": "meets_checked_requirements",
+      "resume": {
+        "status": "missing_resume",
+        "variant": "primary",
+        "graduation_month": "2032-12",
+        "file_verified": false,
+        "window_status": "unrestricted",
+        "windows": [],
+        "candidates": [
+          {
+            "variant": "primary",
+            "graduation_month": "2032-12",
+            "eligibility": "eligible"
+          },
+          {
+            "variant": "alternate",
+            "graduation_month": "2032-05",
+            "eligibility": "eligible"
+          }
+        ],
+        "evidence": [],
+        "note": "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
+      },
+      "checks": [
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "The profile supports the required enrollment or recent graduation status.",
+          "evidence": [
+            {
+              "line": 1,
+              "quote": "Only enrolled students who will continue their studies afterward are eligible.",
+              "source_url": "https://example.com/internships/demo-05",
+              "context": "enrollment"
+            }
+          ]
+        },
+        {
+          "kind": "return_to_studies",
+          "label": "Return to studies",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "The profile lists a degree program expected to continue after the internship.",
+          "evidence": [
+            {
+              "line": 1,
+              "quote": "Only enrolled students who will continue their studies afterward are eligible.",
+              "source_url": "https://example.com/internships/demo-05",
+              "context": "enrollment"
+            }
+          ]
+        },
+        {
+          "kind": "term_dates",
+          "label": "Internship dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2031-05-03",
+          "end": "2031-08-13",
+          "months": null,
+          "outcome": "pass",
+          "reason": "2031-05-03 through 2031-08-13 falls within the availability window.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "The placement begins May 3, 2031 and ends on August 13, 2031.",
+              "source_url": "https://example.com/internships/demo-05",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
+          "kind": "term_months",
+          "label": "Stated internship duration",
+          "start": null,
+          "end": null,
+          "months": 4,
+          "evidence_lines": [
+            0
+          ],
+          "outcome": "pass",
+          "reason": "The posting states 4 months. The profile allows up to 8 months.",
+          "evidence": [
+            {
+              "line": 0,
+              "quote": "Data Analyst Intern | Summer 2031 | 4 months",
+              "source_url": "https://example.com/internships/demo-05",
+              "context": "job_title"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "source_adjustments": [
+        {
+          "kind": "restored_explicit_duration",
+          "evidence": [
+            {
+              "line": 0,
+              "quote": "Data Analyst Intern | Summer 2031 | 4 months",
+              "source_url": "https://example.com/internships/demo-05",
+              "context": "job_title"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "job_id": "demo-06",
+      "title": "Quality Analytics Intern",
+      "source_url": "https://example.com/internships/demo-06",
+      "checked_on": "2030-11-30",
+      "coverage": "excerpts",
+      "employer": "Aster Works",
+      "source_title": "Quality Analytics Intern | Summer 2031 | 4 months",
+      "as_of": "2030-11-30",
+      "eligibility": "needs_review",
+      "resume": {
+        "status": "missing_resume",
+        "variant": "primary",
+        "graduation_month": "2032-12",
+        "file_verified": false,
+        "window_status": "unrestricted",
+        "windows": [],
+        "candidates": [
+          {
+            "variant": "primary",
+            "graduation_month": "2032-12",
+            "eligibility": "eligible"
+          },
+          {
+            "variant": "alternate",
+            "graduation_month": "2032-05",
+            "eligibility": "eligible"
+          }
+        ],
+        "evidence": [],
+        "note": "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
+      },
+      "checks": [
+        {
+          "kind": "programmatic_ai_prompts",
+          "label": "Programmatic AI prompt experience",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "review",
+          "reason": "The profile has not confirmed experience integrating AI prompts into code.",
+          "evidence": [
+            {
+              "line": 1,
+              "quote": "Applicants must have experience using AI prompts programmatically to automate a workflow.",
+              "source_url": "https://example.com/internships/demo-06",
+              "context": "requirements"
+            }
+          ]
+        },
+        {
+          "kind": "term_dates",
+          "label": "Internship start and end dates",
+          "start": "2031-05-03",
+          "end": "2031-08-13",
+          "months": null,
+          "evidence_lines": [
+            2,
+            3
+          ],
+          "outcome": "pass",
+          "reason": "2031-05-03 through 2031-08-13 falls within the availability window.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "Internship start date: May 3, 2031",
+              "source_url": "https://example.com/internships/demo-06",
+              "context": "work_term"
+            },
+            {
+              "line": 3,
+              "quote": "End date: August 13, 2031",
+              "source_url": "https://example.com/internships/demo-06",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
+          "kind": "term_months",
+          "label": "Stated internship duration",
+          "start": null,
+          "end": null,
+          "months": 4,
+          "evidence_lines": [
+            0
+          ],
+          "outcome": "pass",
+          "reason": "The posting states 4 months. The profile allows up to 8 months.",
+          "evidence": [
+            {
+              "line": 0,
+              "quote": "Quality Analytics Intern | Summer 2031 | 4 months",
+              "source_url": "https://example.com/internships/demo-06",
+              "context": "job_title"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "source_adjustments": [
+        {
+          "kind": "restored_explicit_term_dates",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "Internship start date: May 3, 2031",
+              "source_url": "https://example.com/internships/demo-06",
+              "context": "work_term"
+            },
+            {
+              "line": 3,
+              "quote": "End date: August 13, 2031",
+              "source_url": "https://example.com/internships/demo-06",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
+          "kind": "restored_explicit_duration",
+          "evidence": [
+            {
+              "line": 0,
+              "quote": "Quality Analytics Intern | Summer 2031 | 4 months",
+              "source_url": "https://example.com/internships/demo-06",
+              "context": "job_title"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "job_id": "demo-07",
+      "title": "Business Intelligence Intern",
+      "source_url": "https://example.com/internships/demo-07",
+      "checked_on": "2030-11-30",
+      "coverage": "excerpts",
+      "employer": "Aster Works",
+      "source_title": "Business Intelligence Intern | Summer 2031 | 4 months",
+      "as_of": "2030-11-30",
+      "eligibility": "meets_checked_requirements",
+      "resume": {
+        "status": "missing_resume",
+        "variant": "primary",
+        "graduation_month": "2032-12",
+        "file_verified": false,
+        "window_status": "unrestricted",
+        "windows": [],
+        "candidates": [
+          {
+            "variant": "primary",
+            "graduation_month": "2032-12",
+            "eligibility": "eligible"
+          },
+          {
+            "variant": "alternate",
+            "graduation_month": "2032-05",
+            "eligibility": "eligible"
+          }
+        ],
+        "evidence": [],
+        "note": "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
+      },
+      "checks": [
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "The profile supports the required enrollment or recent graduation status.",
+          "evidence": [
+            {
+              "line": 1,
+              "quote": "Candidates must be current students and return to their studies after the term.",
+              "source_url": "https://example.com/internships/demo-07",
+              "context": "enrollment"
+            }
+          ]
+        },
+        {
+          "kind": "return_to_studies",
+          "label": "Return to studies",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "The profile lists a degree program expected to continue after the internship.",
+          "evidence": [
+            {
+              "line": 1,
+              "quote": "Candidates must be current students and return to their studies after the term.",
+              "source_url": "https://example.com/internships/demo-07",
+              "context": "enrollment"
+            }
+          ]
+        },
+        {
+          "kind": "term_dates",
+          "label": "Internship dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2031-05-03",
+          "end": "2031-08-13",
+          "months": null,
+          "outcome": "pass",
+          "reason": "2031-05-03 through 2031-08-13 falls within the availability window.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "The placement is scheduled for May 3, 2031 through August 13, 2031.",
+              "source_url": "https://example.com/internships/demo-07",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
+          "kind": "term_months",
+          "label": "Stated internship duration",
+          "start": null,
+          "end": null,
+          "months": 4,
+          "evidence_lines": [
+            0
+          ],
+          "outcome": "pass",
+          "reason": "The posting states 4 months. The profile allows up to 8 months.",
+          "evidence": [
+            {
+              "line": 0,
+              "quote": "Business Intelligence Intern | Summer 2031 | 4 months",
+              "source_url": "https://example.com/internships/demo-07",
+              "context": "job_title"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "source_adjustments": [
+        {
+          "kind": "restored_explicit_duration",
+          "evidence": [
+            {
+              "line": 0,
+              "quote": "Business Intelligence Intern | Summer 2031 | 4 months",
+              "source_url": "https://example.com/internships/demo-07",
+              "context": "job_title"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "job_id": "demo-08",
+      "title": "Research Analytics Intern",
+      "source_url": "https://example.com/internships/demo-08",
+      "checked_on": "2030-11-30",
+      "coverage": "excerpts",
+      "employer": "Aster Works",
+      "source_title": "Research Analytics Intern | Summer 2031 | 4 months",
+      "as_of": "2030-11-30",
+      "eligibility": "ineligible",
+      "resume": {
+        "status": "missing_resume",
+        "variant": "primary",
+        "graduation_month": "2032-12",
+        "file_verified": false,
+        "window_status": "unrestricted",
+        "windows": [],
+        "candidates": [
+          {
+            "variant": "primary",
+            "graduation_month": "2032-12",
+            "eligibility": "eligible"
+          },
+          {
+            "variant": "alternate",
+            "graduation_month": "2032-05",
+            "eligibility": "eligible"
+          }
+        ],
+        "evidence": [],
+        "note": "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
+      },
+      "checks": [
+        {
+          "kind": "graduate_current_or_recent",
+          "label": "Current or recent graduate study",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "fail",
+          "reason": "The profile does not meet the required enrollment or recent graduation status on the screening date.",
+          "evidence": [
+            {
+              "line": 1,
+              "quote": "Applicants must be enrolled in or have recently completed a master’s or doctoral program.",
+              "source_url": "https://example.com/internships/demo-08",
+              "context": "enrollment"
+            }
+          ]
+        },
+        {
+          "kind": "term_months",
+          "label": "Stated internship duration",
+          "evidence_lines": [
+            2
+          ],
+          "start": null,
+          "end": null,
+          "months": 4,
+          "outcome": "pass",
+          "reason": "The posting states 4 months. The profile allows up to 8 months.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "Expected duration: 4 months.",
+              "source_url": "https://example.com/internships/demo-08",
+              "context": "job_title"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "The available text did not establish a complete internship date range."
+      ],
+      "source_adjustments": []
+    },
+    {
+      "job_id": "demo-09",
+      "title": "Market Research Intern",
+      "source_url": "https://example.com/internships/demo-09",
+      "checked_on": "2030-11-30",
+      "coverage": "excerpts",
+      "employer": "Harbor Research",
+      "source_title": "Market Research Intern | Summer 2031",
+      "as_of": "2030-11-30",
+      "eligibility": "ineligible",
+      "resume": {
+        "status": "missing_resume",
+        "variant": "primary",
+        "graduation_month": "2032-12",
+        "file_verified": false,
+        "window_status": "known",
+        "windows": [
+          {
+            "min": "2031-12",
+            "max": null
+          }
+        ],
+        "candidates": [
+          {
+            "variant": "primary",
+            "graduation_month": "2032-12",
+            "eligibility": "eligible"
+          },
+          {
+            "variant": "alternate",
+            "graduation_month": "2032-05",
+            "eligibility": "eligible"
+          }
+        ],
+        "evidence": [
+          {
+            "line": 1,
+            "quote": "Applicants must currently be enrolled in a master’s program and graduate no earlier than December 2031.",
+            "source_url": "https://example.com/internships/demo-09",
+            "context": "graduation"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "kind": "masters_current",
+          "label": "Current master’s enrollment",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "fail",
+          "reason": "The profile does not meet the required enrollment or recent graduation status on the screening date.",
+          "evidence": [
+            {
+              "line": 1,
+              "quote": "Applicants must currently be enrolled in a master’s program and graduate no earlier than December 2031.",
+              "source_url": "https://example.com/internships/demo-09",
+              "context": "graduation"
+            }
+          ]
+        },
+        {
+          "kind": "term_dates",
+          "label": "Internship dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2031-05",
+          "end": "2031-08",
+          "months": null,
+          "outcome": "pass",
+          "reason": "2031-05 through 2031-08 falls within the availability window.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "Work term dates: May 2031 to August 2031.",
+              "source_url": "https://example.com/internships/demo-09",
+              "context": "work_term"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "source_adjustments": []
+    },
+    {
+      "job_id": "demo-10",
+      "title": "Applied Engineering Intern",
+      "source_url": "https://example.com/internships/demo-10",
+      "checked_on": "2030-11-30",
+      "coverage": "excerpts",
+      "employer": "Cedar Systems",
+      "source_title": "Applied Engineering Intern | Summer 2031 | 12 months",
+      "as_of": "2030-11-30",
+      "eligibility": "ineligible",
+      "resume": {
+        "status": "missing_resume",
+        "variant": "primary",
+        "graduation_month": "2032-12",
+        "file_verified": false,
+        "window_status": "unrestricted",
+        "windows": [],
+        "candidates": [
+          {
+            "variant": "primary",
+            "graduation_month": "2032-12",
+            "eligibility": "eligible"
+          },
+          {
+            "variant": "alternate",
+            "graduation_month": "2032-05",
+            "eligibility": "eligible"
+          }
+        ],
+        "evidence": [],
+        "note": "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
+      },
+      "checks": [
+        {
+          "kind": "term_months",
+          "label": "Stated internship duration",
+          "evidence_lines": [
+            1
+          ],
+          "start": null,
+          "end": null,
+          "months": 12,
+          "outcome": "fail",
+          "reason": "The posting states 12 months. The profile allows up to 8 months.",
+          "evidence": [
+            {
+              "line": 1,
+              "quote": "This student placement is listed as 12 months.",
+              "source_url": "https://example.com/internships/demo-10",
+              "context": "job_title"
+            }
+          ]
+        },
+        {
+          "kind": "term_dates",
+          "label": "Internship dates",
+          "evidence_lines": [
+            2
+          ],
+          "start": "2031-05",
+          "end": "2032-08",
+          "months": null,
+          "outcome": "fail",
+          "reason": "Ends after the latest available month (2031-12). Exceeds the 8-month availability limit.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "Term: May 2031 to August 2032.",
+              "source_url": "https://example.com/internships/demo-10",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
+          "kind": "postsecondary_current",
+          "label": "Current post-secondary enrollment",
+          "evidence_lines": [
+            3
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "pass",
+          "reason": "The profile supports the required enrollment or recent graduation status.",
+          "evidence": [
+            {
+              "line": 3,
+              "quote": "Candidates must be enrolled at a post-secondary institution.",
+              "source_url": "https://example.com/internships/demo-10",
+              "context": "enrollment"
+            }
+          ]
+        },
+        {
+          "kind": "supporting_material",
+          "label": "Resume and academic transcript",
+          "evidence_lines": [
+            4
+          ],
+          "start": null,
+          "end": null,
+          "months": null,
+          "outcome": "info",
+          "reason": "Application material.",
+          "evidence": [
+            {
+              "line": 4,
+              "quote": "Please provide a resume and academic transcript with your application.",
+              "source_url": "https://example.com/internships/demo-10",
+              "context": "requirements"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "The stated duration conflicts with the calendar range. Both source excerpts are retained."
+      ],
+      "source_adjustments": []
+    },
+    {
+      "job_id": "demo-11",
+      "title": "Product Operations Intern",
+      "source_url": "https://example.com/internships/demo-11",
+      "checked_on": "2030-11-30",
+      "coverage": "excerpts",
+      "employer": "Juniper Studio",
+      "source_title": "Product Operations Intern | Summer 2031",
+      "as_of": "2030-11-30",
+      "eligibility": "meets_checked_requirements",
+      "resume": {
+        "status": "missing_resume",
+        "variant": "primary",
+        "graduation_month": "2032-12",
+        "file_verified": false,
+        "window_status": "unrestricted",
+        "windows": [],
+        "candidates": [
+          {
+            "variant": "primary",
+            "graduation_month": "2032-12",
+            "eligibility": "eligible"
+          },
+          {
+            "variant": "alternate",
+            "graduation_month": "2032-05",
+            "eligibility": "eligible"
+          }
+        ],
+        "evidence": [],
+        "note": "The reviewed posting has no explicit graduation window. The recommendation follows the configured resume priority."
+      },
+      "checks": [
+        {
+          "kind": "term_dates",
+          "label": "Internship dates",
+          "evidence_lines": [
+            1
+          ],
+          "start": "2031-05-03",
+          "end": "2031-08-27",
+          "months": null,
+          "outcome": "pass",
+          "reason": "2031-05-03 through 2031-08-27 falls within the availability window.",
+          "evidence": [
+            {
+              "line": 1,
+              "quote": "Work term dates: May 3, 2031 to August 27, 2031.",
+              "source_url": "https://example.com/internships/demo-11",
+              "context": "work_term"
+            }
+          ]
+        },
+        {
+          "kind": "enrolled_or_recent",
+          "label": "Current enrollment or recent graduation",
+          "evidence_lines": [
+            2
+          ],
+          "start": null,
+          "end": null,
+          "months": 6,
+          "outcome": "pass",
+          "reason": "The profile supports the required enrollment or recent graduation status.",
+          "evidence": [
+            {
+              "line": 2,
+              "quote": "Applicants must be enrolled or have graduated within six months of the start date.",
+              "source_url": "https://example.com/internships/demo-11",
+              "context": "enrollment"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "source_adjustments": []
+    }
+  ],
+  "assume_masters_enrolled": false
+}

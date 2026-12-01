@@ -1,0 +1,364 @@
+{
+  "name": "Screening",
+  "compatibilityLevel": 1601,
+  "model": {
+    "culture": "en-US",
+    "sourceQueryCulture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [
+      {
+        "name": "Postings",
+        "columns": [
+          {
+            "name": "Job ID",
+            "dataType": "string",
+            "sourceColumn": "Job ID",
+            "summarizeBy": "none",
+            "isHidden": true,
+            "isKey": true
+          },
+          {
+            "name": "Posting",
+            "dataType": "string",
+            "sourceColumn": "Posting",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Employer",
+            "dataType": "string",
+            "sourceColumn": "Employer",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Screening status",
+            "dataType": "string",
+            "sourceColumn": "Screening status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Recommended graduation",
+            "dataType": "string",
+            "sourceColumn": "Recommended graduation",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Checked on",
+            "dataType": "dateTime",
+            "sourceColumn": "Checked on",
+            "summarizeBy": "none",
+            "formatString": "yyyy-MM-dd"
+          },
+          {
+            "name": "Posting URL",
+            "dataType": "string",
+            "sourceColumn": "Posting URL",
+            "summarizeBy": "none",
+            "dataCategory": "WebUrl"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Postings",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Payload = Text.Combine({",
+                "        \"W1siZGVtby0wMSIsICJQcm9kdWN0IEFuYWx5dGljcyBJbnRlcm4iLCAiTm9ydGhsaW5lIExhYnMiLCAiTWVldHMgY2hlY2tlZCBjb25kaXRpb25zIiwgIjIw\",",
+                "        \"MzItMTIiLCAiMjAzMC0xMS0zMCIsICJodHRwczovL2V4YW1wbGUuY29tL2ludGVybnNoaXBzL2RlbW8tMDEiXSwgWyJkZW1vLTAyIiwgIlRlY2huaWNhbCBP\",",
+                "        \"cGVyYXRpb25zIEludGVybiIsICJOb3J0aGxpbmUgTGFicyIsICJOZWVkcyByZXZpZXciLCAiMjAzMi0xMiIsICIyMDMwLTExLTMwIiwgImh0dHBzOi8vZXhh\",",
+                "        \"bXBsZS5jb20vaW50ZXJuc2hpcHMvZGVtby0wMiJdLCBbImRlbW8tMDMiLCAiRGF0YSBTY2llbmNlIEludGVybiIsICJBc3RlciBXb3JrcyIsICJNZWV0cyBj\",",
+                "        \"aGVja2VkIGNvbmRpdGlvbnMiLCAiMjAzMi0xMiIsICIyMDMwLTExLTMwIiwgImh0dHBzOi8vZXhhbXBsZS5jb20vaW50ZXJuc2hpcHMvZGVtby0wMyJdLCBb\",",
+                "        \"ImRlbW8tMDQiLCAiU29mdHdhcmUgRW5naW5lZXJpbmcgSW50ZXJuIiwgIkFzdGVyIFdvcmtzIiwgIk1lZXRzIGNoZWNrZWQgY29uZGl0aW9ucyIsICIyMDMy\",",
+                "        \"LTEyIiwgIjIwMzAtMTEtMzAiLCAiaHR0cHM6Ly9leGFtcGxlLmNvbS9pbnRlcm5zaGlwcy9kZW1vLTA0Il0sIFsiZGVtby0wNSIsICJEYXRhIEFuYWx5c3Qg\",",
+                "        \"SW50ZXJuIiwgIkFzdGVyIFdvcmtzIiwgIk1lZXRzIGNoZWNrZWQgY29uZGl0aW9ucyIsICIyMDMyLTEyIiwgIjIwMzAtMTEtMzAiLCAiaHR0cHM6Ly9leGFt\",",
+                "        \"cGxlLmNvbS9pbnRlcm5zaGlwcy9kZW1vLTA1Il0sIFsiZGVtby0wNiIsICJRdWFsaXR5IEFuYWx5dGljcyBJbnRlcm4iLCAiQXN0ZXIgV29ya3MiLCAiTmVl\",",
+                "        \"ZHMgcmV2aWV3IiwgIjIwMzItMTIiLCAiMjAzMC0xMS0zMCIsICJodHRwczovL2V4YW1wbGUuY29tL2ludGVybnNoaXBzL2RlbW8tMDYiXSwgWyJkZW1vLTA3\",",
+                "        \"IiwgIkJ1c2luZXNzIEludGVsbGlnZW5jZSBJbnRlcm4iLCAiQXN0ZXIgV29ya3MiLCAiTWVldHMgY2hlY2tlZCBjb25kaXRpb25zIiwgIjIwMzItMTIiLCAi\",",
+                "        \"MjAzMC0xMS0zMCIsICJodHRwczovL2V4YW1wbGUuY29tL2ludGVybnNoaXBzL2RlbW8tMDciXSwgWyJkZW1vLTA4IiwgIlJlc2VhcmNoIEFuYWx5dGljcyBJ\",",
+                "        \"bnRlcm4iLCAiQXN0ZXIgV29ya3MiLCAiSGFyZCBtaXNtYXRjaCIsICIyMDMyLTEyIiwgIjIwMzAtMTEtMzAiLCAiaHR0cHM6Ly9leGFtcGxlLmNvbS9pbnRl\",",
+                "        \"cm5zaGlwcy9kZW1vLTA4Il0sIFsiZGVtby0wOSIsICJNYXJrZXQgUmVzZWFyY2ggSW50ZXJuIiwgIkhhcmJvciBSZXNlYXJjaCIsICJIYXJkIG1pc21hdGNo\",",
+                "        \"IiwgIjIwMzItMTIiLCAiMjAzMC0xMS0zMCIsICJodHRwczovL2V4YW1wbGUuY29tL2ludGVybnNoaXBzL2RlbW8tMDkiXSwgWyJkZW1vLTEwIiwgIkFwcGxp\",",
+                "        \"ZWQgRW5naW5lZXJpbmcgSW50ZXJuIiwgIkNlZGFyIFN5c3RlbXMiLCAiSGFyZCBtaXNtYXRjaCIsICIyMDMyLTEyIiwgIjIwMzAtMTEtMzAiLCAiaHR0cHM6\",",
+                "        \"Ly9leGFtcGxlLmNvbS9pbnRlcm5zaGlwcy9kZW1vLTEwIl0sIFsiZGVtby0xMSIsICJQcm9kdWN0IE9wZXJhdGlvbnMgSW50ZXJuIiwgIkp1bmlwZXIgU3R1\",",
+                "        \"ZGlvIiwgIk1lZXRzIGNoZWNrZWQgY29uZGl0aW9ucyIsICIyMDMyLTEyIiwgIjIwMzAtMTEtMzAiLCAiaHR0cHM6Ly9leGFtcGxlLmNvbS9pbnRlcm5zaGlw\",",
+                "        \"cy9kZW1vLTExIl1d\"",
+                "    }),",
+                "    Rows = Json.Document(Binary.FromText(Payload, BinaryEncoding.Base64)),",
+                "    Source = Table.FromRows(Rows, {\"Job ID\", \"Posting\", \"Employer\", \"Screening status\", \"Recommended graduation\", \"Checked on\", \"Posting URL\"}),",
+                "    Typed = Table.TransformColumnTypes(Source, {{\"Job ID\", type text}, {\"Posting\", type text}, {\"Employer\", type text}, {\"Screening status\", type text}, {\"Recommended graduation\", type text}, {\"Checked on\", type date}, {\"Posting URL\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Postings screened",
+            "expression": "COALESCE(COUNTROWS(Postings), 0)",
+            "formatString": "0"
+          },
+          {
+            "name": "Meets checked conditions",
+            "formatString": "0",
+            "expression": "CALCULATE([Postings screened], KEEPFILTERS(Postings[Screening status] = \"Meets checked conditions\"))"
+          },
+          {
+            "name": "Needs review",
+            "formatString": "0",
+            "expression": "CALCULATE([Postings screened], KEEPFILTERS(Postings[Screening status] = \"Needs review\"))"
+          },
+          {
+            "name": "Hard mismatches",
+            "formatString": "0",
+            "expression": "CALCULATE([Postings screened], KEEPFILTERS(Postings[Screening status] = \"Hard mismatch\"))"
+          },
+          {
+            "name": "Extraction errors",
+            "formatString": "0",
+            "expression": "CALCULATE([Postings screened], KEEPFILTERS(Postings[Screening status] = \"Extraction error\"))"
+          }
+        ]
+      },
+      {
+        "name": "Audit",
+        "columns": [
+          {
+            "name": "Job ID",
+            "dataType": "string",
+            "sourceColumn": "Job ID",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Entry ID",
+            "dataType": "string",
+            "sourceColumn": "Entry ID",
+            "summarizeBy": "none",
+            "isHidden": true,
+            "isKey": true
+          },
+          {
+            "name": "Entry type",
+            "dataType": "string",
+            "sourceColumn": "Entry type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Outcome",
+            "dataType": "string",
+            "sourceColumn": "Outcome",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Requirement",
+            "dataType": "string",
+            "sourceColumn": "Requirement",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Source lines",
+            "dataType": "string",
+            "sourceColumn": "Source lines",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "JD excerpt",
+            "dataType": "string",
+            "sourceColumn": "JD excerpt",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Decision note",
+            "dataType": "string",
+            "sourceColumn": "Decision note",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Audit",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Payload = Text.Combine({",
+                "        \"W1siZGVtby0wMSIsICJkZW1vLTAxOjEiLCAiUmVxdWlyZW1lbnQiLCAiTWV0IiwgIkN1cnJlbnQgcG9zdC1zZWNvbmRhcnkgZW5yb2xsbWVudCIsICJMMiIs\",",
+                "        \"ICJBcHBsaWNhbnRzIG11c3QgYmUgZW5yb2xsZWQgaW4gYSBwb3N0LXNlY29uZGFyeSBwcm9ncmFtLiIsICJUaGUgcHJvZmlsZSBzdXBwb3J0cyB0aGUgcmVx\",",
+                "        \"dWlyZWQgZW5yb2xsbWVudCBvciByZWNlbnQgZ3JhZHVhdGlvbiBzdGF0dXMuIl0sIFsiZGVtby0wMSIsICJkZW1vLTAxOjIiLCAiUmVxdWlyZW1lbnQiLCAi\",",
+                "        \"TWV0IiwgIlJldHVybiB0byBzdHVkaWVzIG9yIG1hbmRhdG9yeSB3b3JrIHRlcm0iLCAiTDMsIEw0IiwgIkFwcGxpY2FudHMgbXVzdCByZXR1cm4gdG8gdGhl\",",
+                "        \"aXIgc3R1ZGllcyBhZnRlciB0aGUgcGxhY2VtZW50LFxub3IgY29tcGxldGUgdGhpcyBwbGFjZW1lbnQgYXMgYSBtYW5kYXRvcnkgcGFydCBvZiB0aGVpciBk\",",
+                "        \"ZWdyZWUuIiwgIlRoZSBwcm9maWxlIGxpc3RzIGEgZGVncmVlIHByb2dyYW0gZXhwZWN0ZWQgdG8gY29udGludWUgYWZ0ZXIgdGhlIGludGVybnNoaXAuIl0s\",",
+                "        \"IFsiZGVtby0wMSIsICJkZW1vLTAxOjMiLCAiUmVxdWlyZW1lbnQiLCAiTWV0IiwgIkludGVybnNoaXAgc3RhcnQgYW5kIGVuZCBkYXRlcyIsICJMMSIsICI0\",",
+                "        \"LW1vbnRoIHN0dWRlbnQgcGxhY2VtZW50IChNYXnigJNBdWd1c3QgMjAzMSkuIiwgIjIwMzEtMDUgdGhyb3VnaCAyMDMxLTA4IGZhbGxzIHdpdGhpbiB0aGUg\",",
+                "        \"YXZhaWxhYmlsaXR5IHdpbmRvdy4iXSwgWyJkZW1vLTAxIiwgImRlbW8tMDE6NCIsICJSZXF1aXJlbWVudCIsICJNZXQiLCAiU3RhdGVkIGludGVybnNoaXAg\",",
+                "        \"ZHVyYXRpb24iLCAiTDAsIEwxIiwgIlByb2R1Y3QgQW5hbHl0aWNzIEludGVybiB8IFN1bW1lciAyMDMxIHwgNCBtb250aHNcbjQtbW9udGggc3R1ZGVudCBw\",",
+                "        \"bGFjZW1lbnQgKE1heeKAk0F1Z3VzdCAyMDMxKS4iLCAiVGhlIHBvc3Rpbmcgc3RhdGVzIDQgbW9udGhzLiBUaGUgcHJvZmlsZSBhbGxvd3MgdXAgdG8gOCBt\",",
+                "        \"b250aHMuIl0sIFsiZGVtby0wMSIsICJkZW1vLTAxOjUiLCAiUnVsZSBhZGp1c3RtZW50IiwgIkFkanVzdGVkIiwgIlJlc3RvcmVkIGV4cGxpY2l0IHRlcm0g\",",
+                "        \"ZGF0ZXMiLCAiTDEiLCAiNC1tb250aCBzdHVkZW50IHBsYWNlbWVudCAoTWF54oCTQXVndXN0IDIwMzEpLiIsIG51bGxdLCBbImRlbW8tMDEiLCAiZGVtby0w\",",
+                "        \"MTo2IiwgIlJ1bGUgYWRqdXN0bWVudCIsICJBZGp1c3RlZCIsICJSZXN0b3JlZCBleHBsaWNpdCBkdXJhdGlvbiIsICJMMCwgTDEiLCAiUHJvZHVjdCBBbmFs\",",
+                "        \"eXRpY3MgSW50ZXJuIHwgU3VtbWVyIDIwMzEgfCA0IG1vbnRoc1xuNC1tb250aCBzdHVkZW50IHBsYWNlbWVudCAoTWF54oCTQXVndXN0IDIwMzEpLiIsIG51\",",
+                "        \"bGxdLCBbImRlbW8tMDEiLCAiZGVtby0wMTo3IiwgIkdyYWR1YXRpb24gd2luZG93IiwgIkluZm9ybWF0aW9uIiwgIkdyYWR1YXRpb24gd2luZG93IiwgbnVs\",",
+                "        \"bCwgbnVsbCwgIlRoZSByZXZpZXdlZCBwb3N0aW5nIGhhcyBubyBleHBsaWNpdCBncmFkdWF0aW9uIHdpbmRvdy4gVGhlIHJlY29tbWVuZGF0aW9uIGZvbGxv\",",
+                "        \"d3MgdGhlIGNvbmZpZ3VyZWQgcmVzdW1lIHByaW9yaXR5LiJdLCBbImRlbW8tMDIiLCAiZGVtby0wMjoxIiwgIlJlcXVpcmVtZW50IiwgIlJldmlldyIsICJJ\",",
+                "        \"bnRlcm5zaGlwIGRhdGVzIiwgIkwxIiwgIlN1bW1lciAyMDMxIiwgIlRoZSBzb3VyY2UgbGFja3MgYSBjb21wbGV0ZSwgdmVyaWZpYWJsZSBkYXRlIHJhbmdl\",",
+                "        \"LiJdLCBbImRlbW8tMDIiLCAiZGVtby0wMjoyIiwgIlJlcXVpcmVtZW50IiwgIk1ldCIsICJDdXJyZW50IHBvc3Qtc2Vjb25kYXJ5IGVucm9sbG1lbnQiLCAi\",",
+                "        \"TDIiLCAiQXBwbGljYW50cyBtdXN0IGJlIGVucm9sbGVkIGF0IGEgdW5pdmVyc2l0eSBvciBjb2xsZWdlLiIsICJUaGUgcHJvZmlsZSBzdXBwb3J0cyB0aGUg\",",
+                "        \"cmVxdWlyZWQgZW5yb2xsbWVudCBvciByZWNlbnQgZ3JhZHVhdGlvbiBzdGF0dXMuIl0sIFsiZGVtby0wMiIsICJkZW1vLTAyOjMiLCAiUmVxdWlyZW1lbnQi\",",
+                "        \"LCAiUmV2aWV3IiwgIlJldHVybiB0byBzdHVkaWVzIG9yIG1hbmRhdG9yeSB3b3JrIHRlcm0iLCAiTDMsIEw0IiwgIkFwcGxpY2FudHMgbXVzdCByZXN1bWUg\",",
+                "        \"dGhlaXIgc3R1ZGllcyBhZnRlciB0aGUgcGxhY2VtZW50LFxub3IgdXNlIHRoZSBwbGFjZW1lbnQgdG8gbWVldCBhIG1hbmRhdG9yeSBwcm9ncmFtIHJlcXVp\",",
+                "        \"cmVtZW50LiIsICJUaGUgaW50ZXJuc2hpcCBlbmQgbW9udGggaXMgbmVlZGVkIHRvIGNoZWNrIHJldHVybiB0byBzdHVkaWVzLiJdLCBbImRlbW8tMDIiLCAi\",",
+                "        \"ZGVtby0wMjo0IiwgIlJ1bGUgYWRqdXN0bWVudCIsICJBZGp1c3RlZCIsICJSZW1vdmVkIG1pc2NsYXNzaWZpZWQgZ3JhZHVhdGlvbiB3aW5kb3ciLCAiTDEi\",",
+                "        \"LCAiU3VtbWVyIDIwMzEiLCBudWxsXSwgWyJkZW1vLTAyIiwgImRlbW8tMDI6NSIsICJSdWxlIGFkanVzdG1lbnQiLCAiQWRqdXN0ZWQiLCAiS2VwdCBpbnRl\",",
+                "        \"cm5zaGlwIHNlYXNvbiB3aXRob3V0IGRhdGVzIiwgIkwxIiwgIlN1bW1lciAyMDMxIiwgbnVsbF0sIFsiZGVtby0wMiIsICJkZW1vLTAyOjYiLCAiR3JhZHVh\",",
+                "        \"dGlvbiB3aW5kb3ciLCAiSW5mb3JtYXRpb24iLCAiR3JhZHVhdGlvbiB3aW5kb3ciLCBudWxsLCBudWxsLCAiVGhlIHJldmlld2VkIHBvc3RpbmcgaGFzIG5v\",",
+                "        \"IGV4cGxpY2l0IGdyYWR1YXRpb24gd2luZG93LiBUaGUgcmVjb21tZW5kYXRpb24gZm9sbG93cyB0aGUgY29uZmlndXJlZCByZXN1bWUgcHJpb3JpdHkuIl0s\",",
+                "        \"IFsiZGVtby0wMiIsICJkZW1vLTAyOjciLCAiU2NyZWVuaW5nIG5vdGUiLCAiUmV2aWV3IiwgIlNjcmVlbmluZyBub3RlIiwgbnVsbCwgbnVsbCwgIlRoZSBh\",",
+                "        \"dmFpbGFibGUgdGV4dCBkaWQgbm90IGVzdGFibGlzaCBhIGNvbXBsZXRlIGludGVybnNoaXAgZGF0ZSByYW5nZS4iXSwgWyJkZW1vLTAzIiwgImRlbW8tMDM6\",",
+                "        \"MSIsICJSZXF1aXJlbWVudCIsICJNZXQiLCAiQ3VycmVudCBwb3N0LXNlY29uZGFyeSBlbnJvbGxtZW50IiwgIkwxIiwgIlN0dWRlbnRzIG11c3QgYmUgZW5y\",",
+                "        \"b2xsZWQgYW5kIHBsYW4gdG8gcmVzdW1lIGNsYXNzZXMgYWZ0ZXIgdGhlIHBsYWNlbWVudC4iLCAiVGhlIHByb2ZpbGUgc3VwcG9ydHMgdGhlIHJlcXVpcmVk\",",
+                "        \"IGVucm9sbG1lbnQgb3IgcmVjZW50IGdyYWR1YXRpb24gc3RhdHVzLiJdLCBbImRlbW8tMDMiLCAiZGVtby0wMzoyIiwgIlJlcXVpcmVtZW50IiwgIk1ldCIs\",",
+                "        \"ICJSZXR1cm4gdG8gc3R1ZGllcyIsICJMMSIsICJTdHVkZW50cyBtdXN0IGJlIGVucm9sbGVkIGFuZCBwbGFuIHRvIHJlc3VtZSBjbGFzc2VzIGFmdGVyIHRo\",",
+                "        \"ZSBwbGFjZW1lbnQuIiwgIlRoZSBwcm9maWxlIGxpc3RzIGEgZGVncmVlIHByb2dyYW0gZXhwZWN0ZWQgdG8gY29udGludWUgYWZ0ZXIgdGhlIGludGVybnNo\",",
+                "        \"aXAuIl0sIFsiZGVtby0wMyIsICJkZW1vLTAzOjMiLCAiUmVxdWlyZW1lbnQiLCAiTWV0IiwgIkludGVybnNoaXAgZGF0ZXMiLCAiTDIiLCAiVGhlIGludGVy\",",
+                "        \"bnNoaXAgcnVucyBmcm9tIE1heSAzLCAyMDMxIHRvIEF1Z3VzdCAxMywgMjAzMS4iLCAiMjAzMS0wNS0wMyB0aHJvdWdoIDIwMzEtMDgtMTMgZmFsbHMgd2l0\",",
+                "        \"aGluIHRoZSBhdmFpbGFiaWxpdHkgd2luZG93LiJdLCBbImRlbW8tMDMiLCAiZGVtby0wMzo0IiwgIlJlcXVpcmVtZW50IiwgIk1ldCIsICJTdGF0ZWQgaW50\",",
+                "        \"ZXJuc2hpcCBkdXJhdGlvbiIsICJMMCIsICJEYXRhIFNjaWVuY2UgSW50ZXJuIHwgU3VtbWVyIDIwMzEgfCA0IG1vbnRocyIsICJUaGUgcG9zdGluZyBzdGF0\",",
+                "        \"ZXMgNCBtb250aHMuIFRoZSBwcm9maWxlIGFsbG93cyB1cCB0byA4IG1vbnRocy4iXSwgWyJkZW1vLTAzIiwgImRlbW8tMDM6NSIsICJSdWxlIGFkanVzdG1l\",",
+                "        \"bnQiLCAiQWRqdXN0ZWQiLCAiUmVzdG9yZWQgZXhwbGljaXQgZHVyYXRpb24iLCAiTDAiLCAiRGF0YSBTY2llbmNlIEludGVybiB8IFN1bW1lciAyMDMxIHwg\",",
+                "        \"NCBtb250aHMiLCBudWxsXSwgWyJkZW1vLTAzIiwgImRlbW8tMDM6NiIsICJHcmFkdWF0aW9uIHdpbmRvdyIsICJJbmZvcm1hdGlvbiIsICJHcmFkdWF0aW9u\",",
+                "        \"IHdpbmRvdyIsIG51bGwsIG51bGwsICJUaGUgcmV2aWV3ZWQgcG9zdGluZyBoYXMgbm8gZXhwbGljaXQgZ3JhZHVhdGlvbiB3aW5kb3cuIFRoZSByZWNvbW1l\",",
+                "        \"bmRhdGlvbiBmb2xsb3dzIHRoZSBjb25maWd1cmVkIHJlc3VtZSBwcmlvcml0eS4iXSwgWyJkZW1vLTA0IiwgImRlbW8tMDQ6MSIsICJSZXF1aXJlbWVudCIs\",",
+                "        \"ICJNZXQiLCAiQ3VycmVudCBwb3N0LXNlY29uZGFyeSBlbnJvbGxtZW50IiwgIkwxIiwgIkEgY3VycmVudCBzdHVkZW50IG11c3QgcmV0dXJuIHRvIHRoZWly\",",
+                "        \"IGFjYWRlbWljIHByb2dyYW0gYWZ0ZXIgdGhlIGludGVybnNoaXAuIiwgIlRoZSBwcm9maWxlIHN1cHBvcnRzIHRoZSByZXF1aXJlZCBlbnJvbGxtZW50IG9y\",",
+                "        \"IHJlY2VudCBncmFkdWF0aW9uIHN0YXR1cy4iXSwgWyJkZW1vLTA0IiwgImRlbW8tMDQ6MiIsICJSZXF1aXJlbWVudCIsICJNZXQiLCAiUmV0dXJuIHRvIHN0\",",
+                "        \"dWRpZXMiLCAiTDEiLCAiQSBjdXJyZW50IHN0dWRlbnQgbXVzdCByZXR1cm4gdG8gdGhlaXIgYWNhZGVtaWMgcHJvZ3JhbSBhZnRlciB0aGUgaW50ZXJuc2hp\",",
+                "        \"cC4iLCAiVGhlIHByb2ZpbGUgbGlzdHMgYSBkZWdyZWUgcHJvZ3JhbSBleHBlY3RlZCB0byBjb250aW51ZSBhZnRlciB0aGUgaW50ZXJuc2hpcC4iXSwgWyJk\",",
+                "        \"ZW1vLTA0IiwgImRlbW8tMDQ6MyIsICJSZXF1aXJlbWVudCIsICJNZXQiLCAiSW50ZXJuc2hpcCBkYXRlcyIsICJMMiIsICJXb3JrIHRlcm0gZGF0ZXM6IE1h\",",
+                "        \"eSAzLCAyMDMxIHRvIEF1Z3VzdCAxMywgMjAzMS4iLCAiMjAzMS0wNS0wMyB0aHJvdWdoIDIwMzEtMDgtMTMgZmFsbHMgd2l0aGluIHRoZSBhdmFpbGFiaWxp\",",
+                "        \"dHkgd2luZG93LiJdLCBbImRlbW8tMDQiLCAiZGVtby0wNDo0IiwgIlJlcXVpcmVtZW50IiwgIk1ldCIsICJTdGF0ZWQgaW50ZXJuc2hpcCBkdXJhdGlvbiIs\",",
+                "        \"ICJMMCIsICJTb2Z0d2FyZSBFbmdpbmVlcmluZyBJbnRlcm4gfCBTdW1tZXIgMjAzMSB8IDQgbW9udGhzIiwgIlRoZSBwb3N0aW5nIHN0YXRlcyA0IG1vbnRo\",",
+                "        \"cy4gVGhlIHByb2ZpbGUgYWxsb3dzIHVwIHRvIDggbW9udGhzLiJdLCBbImRlbW8tMDQiLCAiZGVtby0wNDo1IiwgIlJ1bGUgYWRqdXN0bWVudCIsICJBZGp1\",",
+                "        \"c3RlZCIsICJSZXN0b3JlZCBleHBsaWNpdCBkdXJhdGlvbiIsICJMMCIsICJTb2Z0d2FyZSBFbmdpbmVlcmluZyBJbnRlcm4gfCBTdW1tZXIgMjAzMSB8IDQg\",",
+                "        \"bW9udGhzIiwgbnVsbF0sIFsiZGVtby0wNCIsICJkZW1vLTA0OjYiLCAiR3JhZHVhdGlvbiB3aW5kb3ciLCAiSW5mb3JtYXRpb24iLCAiR3JhZHVhdGlvbiB3\",",
+                "        \"aW5kb3ciLCBudWxsLCBudWxsLCAiVGhlIHJldmlld2VkIHBvc3RpbmcgaGFzIG5vIGV4cGxpY2l0IGdyYWR1YXRpb24gd2luZG93LiBUaGUgcmVjb21tZW5k\",",
+                "        \"YXRpb24gZm9sbG93cyB0aGUgY29uZmlndXJlZCByZXN1bWUgcHJpb3JpdHkuIl0sIFsiZGVtby0wNSIsICJkZW1vLTA1OjEiLCAiUmVxdWlyZW1lbnQiLCAi\",",
+                "        \"TWV0IiwgIkN1cnJlbnQgcG9zdC1zZWNvbmRhcnkgZW5yb2xsbWVudCIsICJMMSIsICJPbmx5IGVucm9sbGVkIHN0dWRlbnRzIHdobyB3aWxsIGNvbnRpbnVl\",",
+                "        \"IHRoZWlyIHN0dWRpZXMgYWZ0ZXJ3YXJkIGFyZSBlbGlnaWJsZS4iLCAiVGhlIHByb2ZpbGUgc3VwcG9ydHMgdGhlIHJlcXVpcmVkIGVucm9sbG1lbnQgb3Ig\",",
+                "        \"cmVjZW50IGdyYWR1YXRpb24gc3RhdHVzLiJdLCBbImRlbW8tMDUiLCAiZGVtby0wNToyIiwgIlJlcXVpcmVtZW50IiwgIk1ldCIsICJSZXR1cm4gdG8gc3R1\",",
+                "        \"ZGllcyIsICJMMSIsICJPbmx5IGVucm9sbGVkIHN0dWRlbnRzIHdobyB3aWxsIGNvbnRpbnVlIHRoZWlyIHN0dWRpZXMgYWZ0ZXJ3YXJkIGFyZSBlbGlnaWJs\",",
+                "        \"ZS4iLCAiVGhlIHByb2ZpbGUgbGlzdHMgYSBkZWdyZWUgcHJvZ3JhbSBleHBlY3RlZCB0byBjb250aW51ZSBhZnRlciB0aGUgaW50ZXJuc2hpcC4iXSwgWyJk\",",
+                "        \"ZW1vLTA1IiwgImRlbW8tMDU6MyIsICJSZXF1aXJlbWVudCIsICJNZXQiLCAiSW50ZXJuc2hpcCBkYXRlcyIsICJMMiIsICJUaGUgcGxhY2VtZW50IGJlZ2lu\",",
+                "        \"cyBNYXkgMywgMjAzMSBhbmQgZW5kcyBvbiBBdWd1c3QgMTMsIDIwMzEuIiwgIjIwMzEtMDUtMDMgdGhyb3VnaCAyMDMxLTA4LTEzIGZhbGxzIHdpdGhpbiB0\",",
+                "        \"aGUgYXZhaWxhYmlsaXR5IHdpbmRvdy4iXSwgWyJkZW1vLTA1IiwgImRlbW8tMDU6NCIsICJSZXF1aXJlbWVudCIsICJNZXQiLCAiU3RhdGVkIGludGVybnNo\",",
+                "        \"aXAgZHVyYXRpb24iLCAiTDAiLCAiRGF0YSBBbmFseXN0IEludGVybiB8IFN1bW1lciAyMDMxIHwgNCBtb250aHMiLCAiVGhlIHBvc3Rpbmcgc3RhdGVzIDQg\",",
+                "        \"bW9udGhzLiBUaGUgcHJvZmlsZSBhbGxvd3MgdXAgdG8gOCBtb250aHMuIl0sIFsiZGVtby0wNSIsICJkZW1vLTA1OjUiLCAiUnVsZSBhZGp1c3RtZW50Iiwg\",",
+                "        \"IkFkanVzdGVkIiwgIlJlc3RvcmVkIGV4cGxpY2l0IGR1cmF0aW9uIiwgIkwwIiwgIkRhdGEgQW5hbHlzdCBJbnRlcm4gfCBTdW1tZXIgMjAzMSB8IDQgbW9u\",",
+                "        \"dGhzIiwgbnVsbF0sIFsiZGVtby0wNSIsICJkZW1vLTA1OjYiLCAiR3JhZHVhdGlvbiB3aW5kb3ciLCAiSW5mb3JtYXRpb24iLCAiR3JhZHVhdGlvbiB3aW5k\",",
+                "        \"b3ciLCBudWxsLCBudWxsLCAiVGhlIHJldmlld2VkIHBvc3RpbmcgaGFzIG5vIGV4cGxpY2l0IGdyYWR1YXRpb24gd2luZG93LiBUaGUgcmVjb21tZW5kYXRp\",",
+                "        \"b24gZm9sbG93cyB0aGUgY29uZmlndXJlZCByZXN1bWUgcHJpb3JpdHkuIl0sIFsiZGVtby0wNiIsICJkZW1vLTA2OjEiLCAiUmVxdWlyZW1lbnQiLCAiUmV2\",",
+                "        \"aWV3IiwgIlByb2dyYW1tYXRpYyBBSSBwcm9tcHQgZXhwZXJpZW5jZSIsICJMMSIsICJBcHBsaWNhbnRzIG11c3QgaGF2ZSBleHBlcmllbmNlIHVzaW5nIEFJ\",",
+                "        \"IHByb21wdHMgcHJvZ3JhbW1hdGljYWxseSB0byBhdXRvbWF0ZSBhIHdvcmtmbG93LiIsICJUaGUgcHJvZmlsZSBoYXMgbm90IGNvbmZpcm1lZCBleHBlcmll\",",
+                "        \"bmNlIGludGVncmF0aW5nIEFJIHByb21wdHMgaW50byBjb2RlLiJdLCBbImRlbW8tMDYiLCAiZGVtby0wNjoyIiwgIlJlcXVpcmVtZW50IiwgIk1ldCIsICJJ\",",
+                "        \"bnRlcm5zaGlwIHN0YXJ0IGFuZCBlbmQgZGF0ZXMiLCAiTDIsIEwzIiwgIkludGVybnNoaXAgc3RhcnQgZGF0ZTogTWF5IDMsIDIwMzFcbkVuZCBkYXRlOiBB\",",
+                "        \"dWd1c3QgMTMsIDIwMzEiLCAiMjAzMS0wNS0wMyB0aHJvdWdoIDIwMzEtMDgtMTMgZmFsbHMgd2l0aGluIHRoZSBhdmFpbGFiaWxpdHkgd2luZG93LiJdLCBb\",",
+                "        \"ImRlbW8tMDYiLCAiZGVtby0wNjozIiwgIlJlcXVpcmVtZW50IiwgIk1ldCIsICJTdGF0ZWQgaW50ZXJuc2hpcCBkdXJhdGlvbiIsICJMMCIsICJRdWFsaXR5\",",
+                "        \"IEFuYWx5dGljcyBJbnRlcm4gfCBTdW1tZXIgMjAzMSB8IDQgbW9udGhzIiwgIlRoZSBwb3N0aW5nIHN0YXRlcyA0IG1vbnRocy4gVGhlIHByb2ZpbGUgYWxs\",",
+                "        \"b3dzIHVwIHRvIDggbW9udGhzLiJdLCBbImRlbW8tMDYiLCAiZGVtby0wNjo0IiwgIlJ1bGUgYWRqdXN0bWVudCIsICJBZGp1c3RlZCIsICJSZXN0b3JlZCBl\",",
+                "        \"eHBsaWNpdCB0ZXJtIGRhdGVzIiwgIkwyLCBMMyIsICJJbnRlcm5zaGlwIHN0YXJ0IGRhdGU6IE1heSAzLCAyMDMxXG5FbmQgZGF0ZTogQXVndXN0IDEzLCAy\",",
+                "        \"MDMxIiwgbnVsbF0sIFsiZGVtby0wNiIsICJkZW1vLTA2OjUiLCAiUnVsZSBhZGp1c3RtZW50IiwgIkFkanVzdGVkIiwgIlJlc3RvcmVkIGV4cGxpY2l0IGR1\",",
+                "        \"cmF0aW9uIiwgIkwwIiwgIlF1YWxpdHkgQW5hbHl0aWNzIEludGVybiB8IFN1bW1lciAyMDMxIHwgNCBtb250aHMiLCBudWxsXSwgWyJkZW1vLTA2IiwgImRl\",",
+                "        \"bW8tMDY6NiIsICJHcmFkdWF0aW9uIHdpbmRvdyIsICJJbmZvcm1hdGlvbiIsICJHcmFkdWF0aW9uIHdpbmRvdyIsIG51bGwsIG51bGwsICJUaGUgcmV2aWV3\",",
+                "        \"ZWQgcG9zdGluZyBoYXMgbm8gZXhwbGljaXQgZ3JhZHVhdGlvbiB3aW5kb3cuIFRoZSByZWNvbW1lbmRhdGlvbiBmb2xsb3dzIHRoZSBjb25maWd1cmVkIHJl\",",
+                "        \"c3VtZSBwcmlvcml0eS4iXSwgWyJkZW1vLTA3IiwgImRlbW8tMDc6MSIsICJSZXF1aXJlbWVudCIsICJNZXQiLCAiQ3VycmVudCBwb3N0LXNlY29uZGFyeSBl\",",
+                "        \"bnJvbGxtZW50IiwgIkwxIiwgIkNhbmRpZGF0ZXMgbXVzdCBiZSBjdXJyZW50IHN0dWRlbnRzIGFuZCByZXR1cm4gdG8gdGhlaXIgc3R1ZGllcyBhZnRlciB0\",",
+                "        \"aGUgdGVybS4iLCAiVGhlIHByb2ZpbGUgc3VwcG9ydHMgdGhlIHJlcXVpcmVkIGVucm9sbG1lbnQgb3IgcmVjZW50IGdyYWR1YXRpb24gc3RhdHVzLiJdLCBb\",",
+                "        \"ImRlbW8tMDciLCAiZGVtby0wNzoyIiwgIlJlcXVpcmVtZW50IiwgIk1ldCIsICJSZXR1cm4gdG8gc3R1ZGllcyIsICJMMSIsICJDYW5kaWRhdGVzIG11c3Qg\",",
+                "        \"YmUgY3VycmVudCBzdHVkZW50cyBhbmQgcmV0dXJuIHRvIHRoZWlyIHN0dWRpZXMgYWZ0ZXIgdGhlIHRlcm0uIiwgIlRoZSBwcm9maWxlIGxpc3RzIGEgZGVn\",",
+                "        \"cmVlIHByb2dyYW0gZXhwZWN0ZWQgdG8gY29udGludWUgYWZ0ZXIgdGhlIGludGVybnNoaXAuIl0sIFsiZGVtby0wNyIsICJkZW1vLTA3OjMiLCAiUmVxdWly\",",
+                "        \"ZW1lbnQiLCAiTWV0IiwgIkludGVybnNoaXAgZGF0ZXMiLCAiTDIiLCAiVGhlIHBsYWNlbWVudCBpcyBzY2hlZHVsZWQgZm9yIE1heSAzLCAyMDMxIHRocm91\",",
+                "        \"Z2ggQXVndXN0IDEzLCAyMDMxLiIsICIyMDMxLTA1LTAzIHRocm91Z2ggMjAzMS0wOC0xMyBmYWxscyB3aXRoaW4gdGhlIGF2YWlsYWJpbGl0eSB3aW5kb3cu\",",
+                "        \"Il0sIFsiZGVtby0wNyIsICJkZW1vLTA3OjQiLCAiUmVxdWlyZW1lbnQiLCAiTWV0IiwgIlN0YXRlZCBpbnRlcm5zaGlwIGR1cmF0aW9uIiwgIkwwIiwgIkJ1\",",
+                "        \"c2luZXNzIEludGVsbGlnZW5jZSBJbnRlcm4gfCBTdW1tZXIgMjAzMSB8IDQgbW9udGhzIiwgIlRoZSBwb3N0aW5nIHN0YXRlcyA0IG1vbnRocy4gVGhlIHBy\",",
+                "        \"b2ZpbGUgYWxsb3dzIHVwIHRvIDggbW9udGhzLiJdLCBbImRlbW8tMDciLCAiZGVtby0wNzo1IiwgIlJ1bGUgYWRqdXN0bWVudCIsICJBZGp1c3RlZCIsICJS\",",
+                "        \"ZXN0b3JlZCBleHBsaWNpdCBkdXJhdGlvbiIsICJMMCIsICJCdXNpbmVzcyBJbnRlbGxpZ2VuY2UgSW50ZXJuIHwgU3VtbWVyIDIwMzEgfCA0IG1vbnRocyIs\",",
+                "        \"IG51bGxdLCBbImRlbW8tMDciLCAiZGVtby0wNzo2IiwgIkdyYWR1YXRpb24gd2luZG93IiwgIkluZm9ybWF0aW9uIiwgIkdyYWR1YXRpb24gd2luZG93Iiwg\",",
+                "        \"bnVsbCwgbnVsbCwgIlRoZSByZXZpZXdlZCBwb3N0aW5nIGhhcyBubyBleHBsaWNpdCBncmFkdWF0aW9uIHdpbmRvdy4gVGhlIHJlY29tbWVuZGF0aW9uIGZv\",",
+                "        \"bGxvd3MgdGhlIGNvbmZpZ3VyZWQgcmVzdW1lIHByaW9yaXR5LiJdLCBbImRlbW8tMDgiLCAiZGVtby0wODoxIiwgIlJlcXVpcmVtZW50IiwgIk5vdCBtZXQi\",",
+                "        \"LCAiQ3VycmVudCBvciByZWNlbnQgZ3JhZHVhdGUgc3R1ZHkiLCAiTDEiLCAiQXBwbGljYW50cyBtdXN0IGJlIGVucm9sbGVkIGluIG9yIGhhdmUgcmVjZW50\",",
+                "        \"bHkgY29tcGxldGVkIGEgbWFzdGVy4oCZcyBvciBkb2N0b3JhbCBwcm9ncmFtLiIsICJUaGUgcHJvZmlsZSBkb2VzIG5vdCBtZWV0IHRoZSByZXF1aXJlZCBl\",",
+                "        \"bnJvbGxtZW50IG9yIHJlY2VudCBncmFkdWF0aW9uIHN0YXR1cyBvbiB0aGUgc2NyZWVuaW5nIGRhdGUuIl0sIFsiZGVtby0wOCIsICJkZW1vLTA4OjIiLCAi\",",
+                "        \"UmVxdWlyZW1lbnQiLCAiTWV0IiwgIlN0YXRlZCBpbnRlcm5zaGlwIGR1cmF0aW9uIiwgIkwyIiwgIkV4cGVjdGVkIGR1cmF0aW9uOiA0IG1vbnRocy4iLCAi\",",
+                "        \"VGhlIHBvc3Rpbmcgc3RhdGVzIDQgbW9udGhzLiBUaGUgcHJvZmlsZSBhbGxvd3MgdXAgdG8gOCBtb250aHMuIl0sIFsiZGVtby0wOCIsICJkZW1vLTA4OjMi\",",
+                "        \"LCAiR3JhZHVhdGlvbiB3aW5kb3ciLCAiSW5mb3JtYXRpb24iLCAiR3JhZHVhdGlvbiB3aW5kb3ciLCBudWxsLCBudWxsLCAiVGhlIHJldmlld2VkIHBvc3Rp\",",
+                "        \"bmcgaGFzIG5vIGV4cGxpY2l0IGdyYWR1YXRpb24gd2luZG93LiBUaGUgcmVjb21tZW5kYXRpb24gZm9sbG93cyB0aGUgY29uZmlndXJlZCByZXN1bWUgcHJp\",",
+                "        \"b3JpdHkuIl0sIFsiZGVtby0wOCIsICJkZW1vLTA4OjQiLCAiU2NyZWVuaW5nIG5vdGUiLCAiUmV2aWV3IiwgIlNjcmVlbmluZyBub3RlIiwgbnVsbCwgbnVs\",",
+                "        \"bCwgIlRoZSBhdmFpbGFibGUgdGV4dCBkaWQgbm90IGVzdGFibGlzaCBhIGNvbXBsZXRlIGludGVybnNoaXAgZGF0ZSByYW5nZS4iXSwgWyJkZW1vLTA5Iiwg\",",
+                "        \"ImRlbW8tMDk6MSIsICJSZXF1aXJlbWVudCIsICJOb3QgbWV0IiwgIkN1cnJlbnQgbWFzdGVy4oCZcyBlbnJvbGxtZW50IiwgIkwxIiwgIkFwcGxpY2FudHMg\",",
+                "        \"bXVzdCBjdXJyZW50bHkgYmUgZW5yb2xsZWQgaW4gYSBtYXN0ZXLigJlzIHByb2dyYW0gYW5kIGdyYWR1YXRlIG5vIGVhcmxpZXIgdGhhbiBEZWNlbWJlciAy\",",
+                "        \"MDMxLiIsICJUaGUgcHJvZmlsZSBkb2VzIG5vdCBtZWV0IHRoZSByZXF1aXJlZCBlbnJvbGxtZW50IG9yIHJlY2VudCBncmFkdWF0aW9uIHN0YXR1cyBvbiB0\",",
+                "        \"aGUgc2NyZWVuaW5nIGRhdGUuIl0sIFsiZGVtby0wOSIsICJkZW1vLTA5OjIiLCAiUmVxdWlyZW1lbnQiLCAiTWV0IiwgIkludGVybnNoaXAgZGF0ZXMiLCAi\",",
+                "        \"TDIiLCAiV29yayB0ZXJtIGRhdGVzOiBNYXkgMjAzMSB0byBBdWd1c3QgMjAzMS4iLCAiMjAzMS0wNSB0aHJvdWdoIDIwMzEtMDggZmFsbHMgd2l0aGluIHRo\",",
+                "        \"ZSBhdmFpbGFiaWxpdHkgd2luZG93LiJdLCBbImRlbW8tMDkiLCAiZGVtby0wOTozIiwgIkdyYWR1YXRpb24gd2luZG93IiwgIkluZm9ybWF0aW9uIiwgIkdy\",",
+                "        \"YWR1YXRpb24gd2luZG93IiwgIkwxIiwgIkFwcGxpY2FudHMgbXVzdCBjdXJyZW50bHkgYmUgZW5yb2xsZWQgaW4gYSBtYXN0ZXLigJlzIHByb2dyYW0gYW5k\",",
+                "        \"IGdyYWR1YXRlIG5vIGVhcmxpZXIgdGhhbiBEZWNlbWJlciAyMDMxLiIsIG51bGxdLCBbImRlbW8tMTAiLCAiZGVtby0xMDoxIiwgIlJlcXVpcmVtZW50Iiwg\",",
+                "        \"Ik5vdCBtZXQiLCAiU3RhdGVkIGludGVybnNoaXAgZHVyYXRpb24iLCAiTDEiLCAiVGhpcyBzdHVkZW50IHBsYWNlbWVudCBpcyBsaXN0ZWQgYXMgMTIgbW9u\",",
+                "        \"dGhzLiIsICJUaGUgcG9zdGluZyBzdGF0ZXMgMTIgbW9udGhzLiBUaGUgcHJvZmlsZSBhbGxvd3MgdXAgdG8gOCBtb250aHMuIl0sIFsiZGVtby0xMCIsICJk\",",
+                "        \"ZW1vLTEwOjIiLCAiUmVxdWlyZW1lbnQiLCAiTm90IG1ldCIsICJJbnRlcm5zaGlwIGRhdGVzIiwgIkwyIiwgIlRlcm06IE1heSAyMDMxIHRvIEF1Z3VzdCAy\",",
+                "        \"MDMyLiIsICJFbmRzIGFmdGVyIHRoZSBsYXRlc3QgYXZhaWxhYmxlIG1vbnRoICgyMDMxLTEyKS4gRXhjZWVkcyB0aGUgOC1tb250aCBhdmFpbGFiaWxpdHkg\",",
+                "        \"bGltaXQuIl0sIFsiZGVtby0xMCIsICJkZW1vLTEwOjMiLCAiUmVxdWlyZW1lbnQiLCAiTWV0IiwgIkN1cnJlbnQgcG9zdC1zZWNvbmRhcnkgZW5yb2xsbWVu\",",
+                "        \"dCIsICJMMyIsICJDYW5kaWRhdGVzIG11c3QgYmUgZW5yb2xsZWQgYXQgYSBwb3N0LXNlY29uZGFyeSBpbnN0aXR1dGlvbi4iLCAiVGhlIHByb2ZpbGUgc3Vw\",",
+                "        \"cG9ydHMgdGhlIHJlcXVpcmVkIGVucm9sbG1lbnQgb3IgcmVjZW50IGdyYWR1YXRpb24gc3RhdHVzLiJdLCBbImRlbW8tMTAiLCAiZGVtby0xMDo0IiwgIlJl\",",
+                "        \"cXVpcmVtZW50IiwgIkluZm9ybWF0aW9uIiwgIlJlc3VtZSBhbmQgYWNhZGVtaWMgdHJhbnNjcmlwdCIsICJMNCIsICJQbGVhc2UgcHJvdmlkZSBhIHJlc3Vt\",",
+                "        \"ZSBhbmQgYWNhZGVtaWMgdHJhbnNjcmlwdCB3aXRoIHlvdXIgYXBwbGljYXRpb24uIiwgIkFwcGxpY2F0aW9uIG1hdGVyaWFsLiJdLCBbImRlbW8tMTAiLCAi\",",
+                "        \"ZGVtby0xMDo1IiwgIkdyYWR1YXRpb24gd2luZG93IiwgIkluZm9ybWF0aW9uIiwgIkdyYWR1YXRpb24gd2luZG93IiwgbnVsbCwgbnVsbCwgIlRoZSByZXZp\",",
+                "        \"ZXdlZCBwb3N0aW5nIGhhcyBubyBleHBsaWNpdCBncmFkdWF0aW9uIHdpbmRvdy4gVGhlIHJlY29tbWVuZGF0aW9uIGZvbGxvd3MgdGhlIGNvbmZpZ3VyZWQg\",",
+                "        \"cmVzdW1lIHByaW9yaXR5LiJdLCBbImRlbW8tMTAiLCAiZGVtby0xMDo2IiwgIlNjcmVlbmluZyBub3RlIiwgIlJldmlldyIsICJTY3JlZW5pbmcgbm90ZSIs\",",
+                "        \"IG51bGwsIG51bGwsICJUaGUgc3RhdGVkIGR1cmF0aW9uIGNvbmZsaWN0cyB3aXRoIHRoZSBjYWxlbmRhciByYW5nZS4gQm90aCBzb3VyY2UgZXhjZXJwdHMg\",",
+                "        \"YXJlIHJldGFpbmVkLiJdLCBbImRlbW8tMTEiLCAiZGVtby0xMToxIiwgIlJlcXVpcmVtZW50IiwgIk1ldCIsICJJbnRlcm5zaGlwIGRhdGVzIiwgIkwxIiwg\",",
+                "        \"IldvcmsgdGVybSBkYXRlczogTWF5IDMsIDIwMzEgdG8gQXVndXN0IDI3LCAyMDMxLiIsICIyMDMxLTA1LTAzIHRocm91Z2ggMjAzMS0wOC0yNyBmYWxscyB3\",",
+                "        \"aXRoaW4gdGhlIGF2YWlsYWJpbGl0eSB3aW5kb3cuIl0sIFsiZGVtby0xMSIsICJkZW1vLTExOjIiLCAiUmVxdWlyZW1lbnQiLCAiTWV0IiwgIkN1cnJlbnQg\",",
+                "        \"ZW5yb2xsbWVudCBvciByZWNlbnQgZ3JhZHVhdGlvbiIsICJMMiIsICJBcHBsaWNhbnRzIG11c3QgYmUgZW5yb2xsZWQgb3IgaGF2ZSBncmFkdWF0ZWQgd2l0\",",
+                "        \"aGluIHNpeCBtb250aHMgb2YgdGhlIHN0YXJ0IGRhdGUuIiwgIlRoZSBwcm9maWxlIHN1cHBvcnRzIHRoZSByZXF1aXJlZCBlbnJvbGxtZW50IG9yIHJlY2Vu\",",
+                "        \"dCBncmFkdWF0aW9uIHN0YXR1cy4iXSwgWyJkZW1vLTExIiwgImRlbW8tMTE6MyIsICJHcmFkdWF0aW9uIHdpbmRvdyIsICJJbmZvcm1hdGlvbiIsICJHcmFk\",",
+                "        \"dWF0aW9uIHdpbmRvdyIsIG51bGwsIG51bGwsICJUaGUgcmV2aWV3ZWQgcG9zdGluZyBoYXMgbm8gZXhwbGljaXQgZ3JhZHVhdGlvbiB3aW5kb3cuIFRoZSBy\",",
+                "        \"ZWNvbW1lbmRhdGlvbiBmb2xsb3dzIHRoZSBjb25maWd1cmVkIHJlc3VtZSBwcmlvcml0eS4iXV0=\"",
+                "    }),",
+                "    Rows = Json.Document(Binary.FromText(Payload, BinaryEncoding.Base64)),",
+                "    Source = Table.FromRows(Rows, {\"Job ID\", \"Entry ID\", \"Entry type\", \"Outcome\", \"Requirement\", \"Source lines\", \"JD excerpt\", \"Decision note\"}),",
+                "    Typed = Table.TransformColumnTypes(Source, {{\"Job ID\", type text}, {\"Entry ID\", type text}, {\"Entry type\", type text}, {\"Outcome\", type text}, {\"Requirement\", type text}, {\"Source lines\", type text}, {\"JD excerpt\", type text}, {\"Decision note\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "7b405a05-04b6-4cb1-8cbe-1021410a27db",
+        "fromTable": "Audit",
+        "fromColumn": "Job ID",
+        "fromCardinality": "many",
+        "toTable": "Postings",
+        "toColumn": "Job ID",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection"
+      }
+    ],
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Postings\",\"Audit\"]"
+      },
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      }
+    ]
+  }
+}
